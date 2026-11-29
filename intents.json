@@ -225,7 +225,16 @@
         "Does staff review my application before preparing the document?",
         "What should I enter before submitting the document request form?",
         "How do I start a new document application in the portal?",
-        "What is the review process for a submitted document application?"
+        "What is the review process for a submitted document application?",
+        "how can i get a certificate online",
+        "how do i apply for a barangay document",
+        "how to request documents here",
+        "paano tanggihan ang document request",
+        "paano mag decline ng request ng residente",
+        "how do i reject a document request",
+        "paano palitan ang status para handa nang kunin",
+        "paano ilipat sa ready for release",
+        "how do i mark a request as ready"
       ],
       "responses": [
         "Maaaring magsumite online gamit ang approved resident account o magpa-encode ng walk-in request sa barangay hall. Dadaan ang request sa review at approval o rejection. Kapag approved, ihahanda muna ng staff ang dokumento. Hintayin ang Ready for release at basahin ang pickup instructions bago pumunta. Sa barangay office ginagawa ang printing at release."
@@ -703,7 +712,10 @@
         "paano maitala sa resident registry",
         "hindi pa ako nakarehistro bilang residente",
         "kailangan ko bang maging residente bago gumawa ng account",
-        "how do i get listed as a resident"
+        "how do i get listed as a resident",
+        "ano ang pagkakaiba ng resident record at online account",
+        "kailangan ko ba ng account para mapasama sa registry",
+        "is the resident record the same as my login"
       ],
       "responses": [
         "Magkaiba ang resident registry record at online account. Maaaring magdagdag ang authorized staff ng resident record kahit walang online account ang tao. Para magkaroon ng online access, gumawa ng resident account at kumpletuhin ang barangay verification."
@@ -756,7 +768,10 @@
         "anong impormasyon ang hinihingi sa resident registry",
         "ano ang kailangan para maitala bilang residente",
         "anong dokumento ang dadalhin para sa resident registration",
-        "what details are needed for the resident registry"
+        "what details are needed for the resident registry",
+        "ano ang mga kailangan para mapasama sa listahan ng residente",
+        "requirements para maging rehistradong residente",
+        "what do i need to be added to the resident registry"
       ],
       "responses": [
         "Nagtatala ang resident registry ng pangalan, birth date, sex, sitio, address, at contact number kung mayroon. Authorized staff ang nagve-verify ng impormasyon. Para sa eksaktong supporting documents na kailangan, makipag-ugnayan sa barangay office."
@@ -1276,7 +1291,10 @@
         "Sino ang magrereview pagkatapos maipasa ang identity evidence?",
         "I submitted all identity photos but my account is still pending",
         "Who approves the account after the verification pictures are submitted?",
-        "Does submitting the selfie automatically approve my account?"
+        "Does submitting the selfie automatically approve my account?",
+        "saan makikita ang mga bagong nag-sign up",
+        "listahan ng mga bagong account na naghihintay",
+        "where are the new sign ups"
       ],
       "responses": [
         "Secretary o Captain ang nagre-review ng resident account. Mag-sign in para makita ang Account Status at kumpletuhin ang hinihinging verification evidence kung kulang. Para sa follow-up, makipag-ugnayan sa barangay office. Hindi kayang mag-approve o tingnan ng chatbot ang inyong application."
@@ -1365,7 +1383,11 @@
         "How can an applicant without internet submit a document request?",
         "Can barangay staff encode a request for a resident without a login?",
         "Does an elderly applicant need an email for a walk-in certificate request?",
-        "Can my mother request indigency at the office without signing up?"
+        "Can my mother request indigency at the office without signing up?",
+        "may tao sa opisina na gustong humingi ng dokumento",
+        "walk in na residente gusto mag request paano",
+        "may nakapila sa hall na hihingi ng clearance",
+        "a resident is here at the office and wants a document"
       ],
       "responses": [
         "Puwedeng mag-walk-in document request kahit may online account o wala. Authorized staff ang magve-verify ng identity at maghahanap ng resident record. Kung wala pang record, kailangang mairehistro muna ang resident bago i-encode ang document request. Dadaan pa rin ito sa review at approval."
@@ -1405,7 +1427,15 @@
         "Where do I collect my approved and prepared clearance?",
         "How do I claim my certificate of indigency at the office?",
         "My residency certificate is ready for release where do I go?",
-        "Where are the collection instructions for my document?"
+        "Where are the collection instructions for my document?",
+        "ready na ang request ko paano kukunin",
+        "nakalagay ready for release ano ang susunod",
+        "ano gagawin pag ready for release na ang dokumento",
+        "approved na ang request pero wala pang ready",
+        "bakit approved pa lang at hindi pa pwedeng kunin",
+        "my request says ready for release what now",
+        "what does approved but not ready yet mean",
+        "ready na daw ang clearance ko saan kukunin"
       ],
       "responses": [
         "Ang Approved ay hindi pa nangangahulugang handa nang kunin ang dokumento; hintayin ang Ready for release. Kapag handa na, may pickup notice sa inyong request at sa email ng eligible na account. Maaari ring pumili ng pickup time sa request page. Pagpunta sa barangay office, magdala ng isang valid ID at ipakita ang QR code o reference number ng request (Show QR sa My Document Requests). Kung may bukas kang request, makikita sa ibaba ang status at pickup time nito."
@@ -1676,7 +1706,10 @@
         "can i save my qr code",
         "do i still need an id if i have the qr",
         "how does the qr scanning work",
-        "where can i find the claim qr"
+        "where can i find the claim qr",
+        "ayaw mabasa ng scanner ang qr",
+        "hindi ma-scan ang qr code ng residente",
+        "the qr code will not scan"
       ],
       "responses": [
         "Bawat bukas na document request ay may sariling QR code. Buksan ang My Document Requests at pindutin ang Show QR; maaari rin itong i-save bilang larawan gamit ang Save image. Ipakita ang QR sa barangay office at i-scan ito ng staff para mabuksan agad ang inyong request. May personal na barangay QR din sa My profile. Dalhin pa rin ang valid ID sa pagkuha ng dokumento, at huwag i-post online ang inyong QR."
@@ -1708,7 +1741,11 @@
         "request on behalf of my son",
         "request on behalf of my daughter",
         "can the guardian file the request for a minor",
-        "who links a parent to a child's record"
+        "who links a parent to a child's record",
+        "pwede ba ako humingi ng certificate para sa anak ko",
+        "certificate ng menor de edad gamit ang account ko",
+        "can i request a document for my daughter",
+        "my child is 12 can i request a clearance for him"
       ],
       "responses": [
         "Ang naka-link na magulang o guardian ay maaaring mag-request ng dokumento para sa batang wala pang 18 taong gulang na walang sariling account. Ang barangay staff ang nag-uugnay ng magulang o guardian sa record ng bata. Kapag naka-link na, piliin ang pangalan ng bata sa Request a document. Lalabas ito sa inyong My Document Requests na may tatak na para sa bata. Kapag 13 taong gulang na ang bata, maaari na siyang gumawa ng sariling account."
@@ -1742,7 +1779,11 @@
         "anong edad pwede mag sign up",
         "13 years old pwede na ba",
         "is there an age limit for signing up",
-        "how old do i need to be to register"
+        "how old do i need to be to register",
+        "elementary pa lang ako pwede na ba mag register",
+        "high school pa lang ako pwede ba gumawa ng account",
+        "bata pa ako pwede ba ako mag-account",
+        "i am still in grade school can i sign up"
       ],
       "responses": [
         "Kailangang 13 taong gulang pataas para gumawa ng sariling SMART MASIPIT account. Kung mas bata, ang naka-link na magulang o guardian ang maaaring mag-request ng dokumento para sa kanya. Kung naka-record na ang bata sa barangay at nag-register siya pagdating ng 13, iuugnay ng Secretary o Captain ang bagong account sa existing record habang nagve-verify."
@@ -1852,7 +1893,12 @@
         "is there a limit of people per pickup slot",
         "do i need to pick a time before claiming",
         "pickup slot schedule",
-        "schedule ng pagclaim ng certificate"
+        "schedule ng pagclaim ng certificate",
+        "saan ako pipili ng oras para kunin ang papel",
+        "paano pumili kung kailan kukunin ang dokumento",
+        "saan ilalagay ang petsa ng pickup",
+        "where can i set the day i will get my document",
+        "pano mamili ng araw ng kuha"
       ],
       "responses": [
         "Kapag Ready for release na ang request, buksan ito sa My Document Requests. Sa bahaging Pickup time, pumili ng petsa at oras mula sa mga bakanteng slot at pindutin ang Save pickup time. Maaari itong palitan gamit ang Change pickup time o alisin gamit ang Remove my pickup time. Sumusunod ang mga slot sa office days at oras na itinakda ng barangay; may limitadong bilang ng tao bawat slot, at walang slot sa mga araw na sarado ang tanggapan. Kung walang angkop na oras, makipag-ugnayan sa barangay office."
@@ -1956,7 +2002,12 @@
         "is there a community event this weekend",
         "where can i see barangay activities",
         "who posts the events",
-        "calendar of activities"
+        "calendar of activities",
+        "anong mga event ng barangay ngayong buwan",
+        "may palaro ba sa barangay ngayong buwan",
+        "may clean-up drive ba sa barangay",
+        "may pulong ba ang mga residente sa barangay",
+        "when is the next barangay activity"
       ],
       "responses": [
         "Makikita ang mga darating na public event ng Barangay Masipit sa landing page (Mga darating na event) at sa Events page. Kapag naka-sign in, buksan ang Calendar para makita ang mga event bawat buwan. Ang mga barangay official ang naglalagay ng events; may ilang event na para sa staff lamang. Makikita sa ibaba ang ilang paparating na event, kung mayroon."
@@ -1989,7 +2040,10 @@
         "who posts announcements",
         "are there emergency announcements",
         "how will i know about barangay news",
-        "barangay bulletin"
+        "barangay bulletin",
+        "paano mag post ng anunsyo",
+        "paano gumawa ng announcement para sa residente",
+        "how do i make an announcement"
       ],
       "responses": [
         "Makikita ang mga abiso ng barangay sa landing page (Mga abiso ng barangay) at sa Announcements page. Nakaayos ang mga ito ayon sa kategorya: General, Health, Event, Advisory, at Emergency; nauuna ang mga naka-pin. Ang Barangay Secretary, Captain, o administrator ang nagpo-post ng announcements. Makikita sa ibaba ang mga pinakabagong abiso, kung mayroon."
@@ -2024,7 +2078,17 @@
         "when is the next ayuda",
         "is there cash assistance from the barangay",
         "may ayuda ba ngayon",
-        "relief goods paano makakuha"
+        "relief goods paano makakuha",
+        "may ayuda ba ngayong buwan",
+        "may relief goods ba ngayon",
+        "may bigayan ba ng bigas sa barangay",
+        "is there any relief this month",
+        "will there be ayuda next week",
+        "may tulong ba galing barangay ngayon",
+        "nagkamali ako ng household sa ayuda paano itama",
+        "paano burahin ang maling entry sa ayuda tracker",
+        "undo ng ayuda na naitala sa maling pamilya",
+        "how do i remove a wrong ayuda entry"
       ],
       "responses": [
         "Ang ayuda o relief distribution ay itinatala ng authorized barangay staff bawat household, batay sa resident registry. Walang online na pag-apply ng ayuda. Makikita sa ibaba ang naitalang ayuda ng inyong household, kung mayroon. Para sa schedule at kung sino ang kasama, makipag-ugnayan sa barangay office o abangan ang Announcements. Huwag ipadala sa chat ang personal o household details."
