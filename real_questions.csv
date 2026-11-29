@@ -133,4 +133,7 @@ question,expected
 "sino po ang kapitan natin ngayon",barangay_officials
 "sino po ang mga kagawad ng masipit",barangay_officials
 "who is the punong barangay of masipit",barangay_officials
+"sino po ang secretary ng barangay natin",barangay_officials
+"sino po yung treasurer ng masipit",barangay_officials
+"who is our barangay secretary",barangay_officials
 "ano ang kaya mong gawin",chatbot_capabilities

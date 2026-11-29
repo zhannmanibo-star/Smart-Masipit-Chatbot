@@ -411,8 +411,9 @@ ENGLISH_RESPONSES = {
         "quick. If it says it is unavailable, wait a moment and try again."
     ),
     "barangay_officials": (
-        "The officials of Barangay Masipit are the Punong Barangay (Captain) and "
-        "the Kagawad (Sangguniang Barangay Members). The Punong Barangay's name "
+        "The officials of Barangay Masipit are the Punong Barangay (Captain), the "
+        "Kagawad (Sangguniang Barangay Members), the Barangay Secretary and the "
+        "Barangay Treasurer. The Punong Barangay's name "
         "is on the documents the barangay issues, and a Kagawad witnesses the "
         "Oath of Undertaking. Those currently recorded in SMART MASIPIT are "
         "shown below, if any."
