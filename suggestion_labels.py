@@ -52,4 +52,9 @@ SUGGESTION_LABELS = {
     "barangay_events": ("Saan makikita ang mga event?", "Where can I see the events?"),
     "barangay_announcements": ("Saan makikita ang mga anunsyo?", "Where are the announcements?"),
     "aid_programs": ("May ayuda ba?", "Is there any aid?"),
+    "notifications": ("Paano i-on ang phone notifications?", "How do I turn on phone notifications?"),
+    "privacy_my_data": ("Paano i-download ang data ko o isara ang account?", "How do I download my data or close my account?"),
+    "account_login_locked": ("Bakit hindi ako makapag-login (too many attempts)?", "Why am I locked out of signing in?"),
+    "treasury": ("Ano ang Cashbook ng barangay?", "What is the barangay Cashbook?"),
+    "witnessed_documents": ("Saan makikita ang mga sinaksihan kong Oath?", "Where are the oaths I witnessed?"),
 }

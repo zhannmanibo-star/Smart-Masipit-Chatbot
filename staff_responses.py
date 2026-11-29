@@ -174,6 +174,50 @@ STAFF_RESPONSES = {
             "program. You can undo an entry with a reason, close the program when done, and download the list."
         ),
     },
+    "notifications": {
+        "fil": (
+            "Sa My profile, sa Phone notifications, pindutin ang Turn on para makatanggap ng abiso sa phone o "
+            "computer kapag may bagong online document request o bagong account na kailangang i-verify (ayon sa "
+            "inyong role). Walang ipinapadala mula 8 PM hanggang 7 AM; isang buod ang darating sa umaga. I-on ito "
+            "sa bawat device. Lumalabas din sa pulang bilang sa menu ang mga naghihintay."
+        ),
+        "en": (
+            "In My profile, under Phone notifications, press Turn on to get a notice on your phone or computer "
+            "when a new online document request or a new account to verify comes in (depending on your role). "
+            "Nothing is sent between 8 PM and 7 AM; you get one summary in the morning. Turn it on on each "
+            "device. The red numbers in the menu also show what is waiting."
+        ),
+    },
+    "treasury": {
+        "fil": (
+            "Buksan ang Cashbook sa menu. Sa Record an entry, piliin ang Collection o Disbursement, ilagay ang "
+            "petsa, category, halaga, description, ang nagbayad o binayaran, at ang OR number, tapos Save entry. "
+            "Hindi na maaaring i-edit o burahin ang entry: kung nagkamali, i-void ito na may dahilan at itala "
+            "ulit. Treasurer lang ang nakakapagtala at nakakapag-void; nakikita ito ng Punong Barangay at "
+            "administrator. Ang buwanang buod ay nasa Financial report."
+        ),
+        "en": (
+            "Open Cashbook in the menu. Under Record an entry, choose Collection or Disbursement, enter the date, "
+            "category, amount, description, who paid or was paid, and the OR number, then Save entry. Entries "
+            "cannot be edited or deleted: if you make a mistake, void the entry with a reason and record it again. "
+            "Only the Treasurer can record and void entries; the Punong Barangay and administrator can view them. "
+            "The monthly summary is in Financial report."
+        ),
+    },
+    "witnessed_documents": {
+        "fil": (
+            "Buksan ang Witnessed documents sa menu. Nakalista doon ang mga Oath of Undertaking kung saan kayo "
+            "ang piniling Kagawad na saksi: reference number, pangalan ng first-time jobseeker, kailan inihanda, "
+            "at status. Para sa pagtingin lang ito. Kung may maling pangalan, sabihan ang Barangay Secretary. "
+            "Walang laman ang listahan hangga't hindi pa kayo napipiling saksi."
+        ),
+        "en": (
+            "Open Witnessed documents in the menu. It lists the Oaths of Undertaking where you were chosen as the "
+            "witnessing Kagawad: reference number, the first-time jobseeker's name, when it was prepared, and its "
+            "status. It is view-only. If a name is wrong, tell the Barangay Secretary. The list stays empty until "
+            "you are chosen as a witness."
+        ),
+    },
 }
 
 # Which part of the system each staff answer is about. The staff answer is
@@ -194,6 +238,9 @@ STAFF_AREAS = {
     "census_household_update": "households",
     "census_registration": "residents",
     "aid_programs": "households",
+    "notifications": "documents",
+    "treasury": "treasury",
+    "witnessed_documents": "witnessed",
 }
 
 KNOWN_AREAS = frozenset(STAFF_AREAS.values())

@@ -394,6 +394,56 @@ ENGLISH_RESPONSES = {
         "the Announcements. Do not send personal or household details in the "
         "chat."
     ),
+    "notifications": (
+        "SMART MASIPIT sends notices in three ways: the 🔔 at the top of the page, "
+        "email, and phone notifications (push). To turn on phone notifications, open "
+        "My profile, find Phone notifications, press Turn on, and choose Allow when "
+        "the browser asks. Turn it on on each phone you use. On iPhone, first tap "
+        "Share and \"Add to Home Screen\", then open SMART MASIPIT from the Home "
+        "Screen. You get a notice when your document is ready or not approved, when "
+        "the barangay posts an emergency announcement, and a reminder about a day "
+        "before your chosen pickup time (sent only between 7 AM and 8 PM). If nothing "
+        "arrives, check whether notifications are blocked in your browser settings "
+        "and check your email's Spam folder."
+    ),
+    "privacy_my_data": (
+        "Your rights under the Data Privacy Act are in My profile, under Data privacy. "
+        "Download my data gives you a file with your account, resident record, "
+        "household and document requests; you are asked for your password first. "
+        "Health records are not included; ask the Barangay Health Center for a copy. "
+        "To close your account, press Request to close my account, enter your "
+        "password (and a reason if you like), and send it. The barangay administrator "
+        "reviews it, and you can cancel it while it is pending. Once approved, you can "
+        "no longer sign in, and your email, password, profile photo and ID images are "
+        "removed. Your resident record, household, issued documents and health records "
+        "stay with the barangay as official records. The ID photos and selfie from "
+        "your account application are deleted automatically 6 months after it is "
+        "approved or rejected."
+    ),
+    "account_login_locked": (
+        "SMART MASIPIT briefly blocks sign-in after many wrong passwords, so no one "
+        "can guess their way into an account. After 5 wrong tries within a minute, "
+        "wait one minute. After 10 wrong tries within 15 minutes, wait up to 15 "
+        "minutes. The login page shows how many seconds are left before you can try "
+        "again. The block ends by itself; the barangay does not need to unlock it. If "
+        "you do not remember your password, use Forgot your password instead of "
+        "guessing. Do not share your password in the chat."
+    ),
+    "treasury": (
+        "The Barangay Treasurer records the barangay's collections (money received) "
+        "and disbursements (money paid out) in the SMART MASIPIT Cashbook, with the "
+        "Official Receipt (OR) number. Only the Treasurer, the Punong Barangay and the "
+        "administrator can see it; it is not part of a resident account. For document "
+        "fees, confirm the amount at the barangay office and ask for an Official "
+        "Receipt."
+    ),
+    "witnessed_documents": (
+        "The Oath of Undertaking is for First-Time Jobseekers and is sworn before a "
+        "Kagawad (SB Member) as witness. Request it in the document request form; "
+        "barangay staff choose the witnessing Kagawad when they prepare the document. "
+        "The chosen Kagawad can see the oaths they witnessed under Witnessed documents "
+        "in the menu."
+    ),
 }
 
 

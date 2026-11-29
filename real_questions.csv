@@ -110,3 +110,17 @@ question,expected
 "kailan kukunin ang basura",out_of_scope
 "may dentista ba sa barangay",out_of_scope
 "qwrtyp zxcv",out_of_scope
+"pano po makakuha ng notif sa cp ko pag ready na yung clearance",notifications
+"wala pong dumarating na notification sa phone ko",notifications
+"iphone gamit ko di ko ma turn on yung phone notifications",notifications
+"will you remind me the day before i pick up my document",notifications
+"gusto ko i delete na account ko",privacy_my_data
+"paano makuha lahat ng info ko na nasa system nyo",privacy_my_data
+"hanggang kelan nyo itatabi yung picture ng id ko",privacy_my_data
+"i want to close my smart masipit account",privacy_my_data
+"sabi ng login too many attempts ano po gagawin",account_login_locked
+"na lock yung login ko kasi mali password ilang minuto po hihintayin",account_login_locked
+"it says try again in 45 seconds when i log in",account_login_locked
+"sino nakakakita ng pondo ng barangay",treasury
+"pwede ko ba makita kung saan napupunta ang pera ng barangay",treasury
+"sino ang witness sa oath ng first time jobseeker",witnessed_documents

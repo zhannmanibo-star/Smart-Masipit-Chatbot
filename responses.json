@@ -136,5 +136,20 @@
   ],
   "aid_programs": [
     "Ang ayuda o relief distribution ay itinatala ng authorized barangay staff bawat household, batay sa resident registry. Walang online na pag-apply o listahan ng ayuda para sa resident account, at hindi kayang kumpirmahin ng chatbot kung kasama kayo o kung may ayuda ngayon. Para sa schedule at eligibility, makipag-ugnayan sa barangay office o abangan ang Announcements. Huwag ipadala sa chat ang personal o household details."
+  ],
+  "notifications": [
+    "May tatlong paraan ng abiso ang SMART MASIPIT: ang 🔔 sa itaas ng page, email, at phone notification (push). Para i-on ang phone notification, buksan ang My profile, hanapin ang Phone notifications, pindutin ang Turn on, at piliin ang Allow kapag nagtanong ang browser. I-on ito sa bawat phone na ginagamit. Sa iPhone, pindutin muna ang Share at \"Add to Home Screen\", tapos buksan ang SMART MASIPIT mula sa Home Screen. Makakatanggap kayo ng abiso kapag ready na o hindi naaprubahan ang dokumento, kapag may emergency announcement ang barangay, at isang paalala mga isang araw bago ang piniling pickup time (ipinapadala lang mula 7 AM hanggang 8 PM). Kung walang dumarating, tingnan kung naka-block ang notifications sa browser settings at ang Spam folder ng email."
+  ],
+  "privacy_my_data": [
+    "Nasa My profile, sa Data privacy, ang inyong mga karapatan sa ilalim ng Data Privacy Act. Download my data: makakakuha kayo ng file ng inyong account, resident record, household at document requests; hihingin muna ang password. Hindi kasama ang health records; humingi ng kopya sa Barangay Health Center. Close my account: pindutin ang Request to close my account, ilagay ang password (at dahilan kung gusto), at ipadala. Ire-review ito ng barangay administrator, at maaari itong i-cancel habang pending. Kapag naaprubahan, hindi na makakapag-sign in, at buburahin ang email, password, profile photo at ID images. Mananatili sa barangay ang resident record, household, mga naibigay na dokumento at health records bilang opisyal na rekord. Ang ID photos at selfie ng account application ay kusang binubura 6 na buwan matapos itong maaprubahan o ma-reject."
+  ],
+  "account_login_locked": [
+    "Pansamantalang hinaharang ng SMART MASIPIT ang pag-sign in kapag maraming maling password, para hindi mahulaan ng iba ang account. Pagkatapos ng 5 maling subok sa loob ng isang minuto, maghintay ng isang minuto. Pagkatapos ng 10 maling subok sa loob ng 15 minuto, maghintay ng hanggang 15 minuto. Makikita sa login page kung ilang segundo pa bago makasubok ulit. Kusang natatanggal ang harang; hindi ito kailangang ipa-unlock sa barangay. Kung hindi na maalala ang password, gamitin ang Forgot your password sa halip na manghula. Huwag ibigay ang password sa chat."
+  ],
+  "treasury": [
+    "Ang Barangay Treasurer ang nagtatala ng mga koleksyon (perang natanggap) at disbursement (perang ginastos) ng barangay sa Cashbook ng SMART MASIPIT, kasama ang Official Receipt (OR) number. Ang Treasurer, ang Punong Barangay at ang administrator lang ang nakakakita nito; hindi ito bahagi ng resident account. Para sa bayad ng dokumento, kumpirmahin sa barangay office ang halaga at humingi ng Official Receipt."
+  ],
+  "witnessed_documents": [
+    "Ang Oath of Undertaking ay para sa First-Time Jobseeker at ipinapanumpa sa harap ng isang Kagawad (SB Member) bilang saksi. I-request ito sa document request form; ang barangay staff ang pipili ng Kagawad na saksi kapag inihahanda ang dokumento. Makikita ng napiling Kagawad ang mga Oath na sinaksihan niya sa Witnessed documents sa menu."
   ]
 }

@@ -135,6 +135,8 @@ def main():
             check("API: context is used", ctx["intent"] == "document_pickup_time")
             staff = client.post("/chat", json={"message": "paano gamitin ang qr code", "staff_areas": ["documents"]}, headers=headers).json()
             check("API: staff answer", "Scan QR" in staff["reply"])
+            cashbook = client.post("/chat", json={"message": "paano mag void ng entry sa cashbook", "staff_areas": ["treasury"]}, headers=headers).json()
+            check("API: treasurer answer", "Record an entry" in cashbook["reply"])
             bad = client.post("/chat", json={"message": "hi", "staff_areas": ["admin"]}, headers=headers)
             check("API: unknown staff area refused", bad.status_code == 422)
             check("API: context is passed on", ctx["context"] == "paano pumili ng pickup time pano kung puno na lahat")
