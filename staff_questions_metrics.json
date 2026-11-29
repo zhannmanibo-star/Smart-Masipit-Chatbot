@@ -1,7 +1,7 @@
 {
   "questions": 51,
-  "answered_right": 0.7450980392156863,
-  "right_or_suggested": 0.9215686274509803,
-  "not_answered": 0.0392156862745098,
-  "wrong_answers": 2
+  "answered_right": 0.8823529411764706,
+  "right_or_suggested": 0.9607843137254902,
+  "not_answered": 0.0196078431372549,
+  "wrong_answers": 1
 }

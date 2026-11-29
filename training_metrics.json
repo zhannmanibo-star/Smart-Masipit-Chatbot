@@ -1,22 +1,22 @@
 {
   "evaluation": "three-fold development cross-validation",
-  "patterns": 2002,
+  "patterns": 2045,
   "intents": 54,
   "threshold": 0.4,
   "fold_accuracy": [
-    0.7380239520958084,
-    0.7496251874062968,
-    0.7571214392803598
+    0.7609970674486803,
+    0.7419354838709677,
+    0.7547723935389133
   ],
   "fold_macro_f1": [
-    0.7469634791801126,
-    0.7580400543592084,
-    0.7643453537544423
+    0.7662926936152549,
+    0.7572511546818727,
+    0.7656959743453682
   ],
-  "mean_accuracy": 0.748256859594155,
-  "mean_macro_f1": 0.7564496290979211,
-  "answer_coverage": 0.5659340659340659,
-  "accepted_intent_accuracy": 0.9020300088261254,
+  "mean_accuracy": 0.7525683149528538,
+  "mean_macro_f1": 0.7630799408808319,
+  "answer_coverage": 0.5515892420537898,
+  "accepted_intent_accuracy": 0.8980496453900709,
   "out_of_scope_false_answer_rate": 0.0898876404494382,
   "python_version": "3.13.18",
   "sklearn_version": "1.9.1",

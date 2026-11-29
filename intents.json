@@ -234,7 +234,13 @@
         "how do i reject a document request",
         "paano palitan ang status para handa nang kunin",
         "paano ilipat sa ready for release",
-        "how do i mark a request as ready"
+        "how do i mark a request as ready",
+        "paano hindi aprubahan ang request ng residente",
+        "saan pipindutin para tanggihan ang request",
+        "how do i decline a request with a reason",
+        "paano ilagay na handa na ang dokumento para kunin",
+        "paano gawing ready ang request matapos i-print",
+        "how do i set a request to ready for release"
       ],
       "responses": [
         "Maaaring magsumite online gamit ang approved resident account o magpa-encode ng walk-in request sa barangay hall. Dadaan ang request sa review at approval o rejection. Kapag approved, ihahanda muna ng staff ang dokumento. Hintayin ang Ready for release at basahin ang pickup instructions bago pumunta. Sa barangay office ginagawa ang printing at release."
@@ -300,7 +306,11 @@
         "naproseso na ba ang indigency ko",
         "has my request been approved",
         "what does under review mean",
-        "why was my request rejected"
+        "why was my request rejected",
+        "saan ko makikita ang mga bagong request",
+        "listahan ng mga naipasang request",
+        "where are the new document requests",
+        "saan nakalista ang mga submitted na request"
       ],
       "responses": [
         "Buksan ang My Document Requests para makita ang actual status ng inyong request. Maaaring Submitted, Under review, Approved, Rejected, Ready for release, Released, o Closed — Not released. Ang Approved ay para sa document preparation pa lamang. Kapag naka-sign in ka bilang resident, makikita sa ibaba ng sagot na ito ang mga bukas mong request."
@@ -1294,7 +1304,11 @@
         "Does submitting the selfie automatically approve my account?",
         "saan makikita ang mga bagong nag-sign up",
         "listahan ng mga bagong account na naghihintay",
-        "where are the new sign ups"
+        "where are the new sign ups",
+        "saan makikita ang mga bagong nagparehistro",
+        "listahan ng mga nag-sign up na hindi pa approved",
+        "where do i see people who just registered",
+        "sino ang mga bagong account na i-ve-verify"
       ],
       "responses": [
         "Secretary o Captain ang nagre-review ng resident account. Mag-sign in para makita ang Account Status at kumpletuhin ang hinihinging verification evidence kung kulang. Para sa follow-up, makipag-ugnayan sa barangay office. Hindi kayang mag-approve o tingnan ng chatbot ang inyong application."
@@ -1387,7 +1401,13 @@
         "may tao sa opisina na gustong humingi ng dokumento",
         "walk in na residente gusto mag request paano",
         "may nakapila sa hall na hihingi ng clearance",
-        "a resident is here at the office and wants a document"
+        "a resident is here at the office and wants a document",
+        "may residenteng nandito sa opisina gusto ng clearance",
+        "paano i-encode ang request ng taong nasa harap ko",
+        "resident at the counter wants to request a document",
+        "pwede ba humingi ng dokumento kahit walang online account",
+        "wala akong cellphone pwede pa rin ba mag request sa barangay",
+        "can i get a certificate at the office without an account"
       ],
       "responses": [
         "Puwedeng mag-walk-in document request kahit may online account o wala. Authorized staff ang magve-verify ng identity at maghahanap ng resident record. Kung wala pang record, kailangang mairehistro muna ang resident bago i-encode ang document request. Dadaan pa rin ito sa review at approval."
@@ -1435,7 +1455,13 @@
         "bakit approved pa lang at hindi pa pwedeng kunin",
         "my request says ready for release what now",
         "what does approved but not ready yet mean",
-        "ready na daw ang clearance ko saan kukunin"
+        "ready na daw ang clearance ko saan kukunin",
+        "paano itala na nakuha na ng residente ang papel",
+        "saan ilalagay kung sino ang kumuha ng dokumento",
+        "how do i record that the document was released",
+        "sino-sino ang kukuha ng dokumento ngayong araw",
+        "listahan ng pickup para sa araw na ito",
+        "where are today's pickups"
       ],
       "responses": [
         "Ang Approved ay hindi pa nangangahulugang handa nang kunin ang dokumento; hintayin ang Ready for release. Kapag handa na, may pickup notice sa inyong request at sa email ng eligible na account. Maaari ring pumili ng pickup time sa request page. Pagpunta sa barangay office, magdala ng isang valid ID at ipakita ang QR code o reference number ng request (Show QR sa My Document Requests). Kung may bukas kang request, makikita sa ibaba ang status at pickup time nito."
@@ -1709,7 +1735,11 @@
         "where can i find the claim qr",
         "ayaw mabasa ng scanner ang qr",
         "hindi ma-scan ang qr code ng residente",
-        "the qr code will not scan"
+        "the qr code will not scan",
+        "ayaw basahin ng camera ang qr code",
+        "malabo ang qr sa phone ng residente hindi ma scan",
+        "camera not reading the qr code",
+        "pano kung hindi gumagana ang scanner ng qr"
       ],
       "responses": [
         "Bawat bukas na document request ay may sariling QR code. Buksan ang My Document Requests at pindutin ang Show QR; maaari rin itong i-save bilang larawan gamit ang Save image. Ipakita ang QR sa barangay office at i-scan ito ng staff para mabuksan agad ang inyong request. May personal na barangay QR din sa My profile. Dalhin pa rin ang valid ID sa pagkuha ng dokumento, at huwag i-post online ang inyong QR."
@@ -2007,7 +2037,10 @@
         "may palaro ba sa barangay ngayong buwan",
         "may clean-up drive ba sa barangay",
         "may pulong ba ang mga residente sa barangay",
-        "when is the next barangay activity"
+        "when is the next barangay activity",
+        "paano maglagay ng bagong event sa calendar",
+        "paano mag schedule ng aktibidad ng barangay",
+        "how do i add an event to the calendar"
       ],
       "responses": [
         "Makikita ang mga darating na public event ng Barangay Masipit sa landing page (Mga darating na event) at sa Events page. Kapag naka-sign in, buksan ang Calendar para makita ang mga event bawat buwan. Ang mga barangay official ang naglalagay ng events; may ilang event na para sa staff lamang. Makikita sa ibaba ang ilang paparating na event, kung mayroon."
@@ -2043,7 +2076,11 @@
         "barangay bulletin",
         "paano mag post ng anunsyo",
         "paano gumawa ng announcement para sa residente",
-        "how do i make an announcement"
+        "how do i make an announcement",
+        "paano maglagay ng anunsyo para makita ng residente",
+        "paano mag publish ng paalala sa website",
+        "how do i publish a notice on the website",
+        "gumawa ng bagong anunsyo para sa landing page"
       ],
       "responses": [
         "Makikita ang mga abiso ng barangay sa landing page (Mga abiso ng barangay) at sa Announcements page. Nakaayos ang mga ito ayon sa kategorya: General, Health, Event, Advisory, at Emergency; nauuna ang mga naka-pin. Ang Barangay Secretary, Captain, o administrator ang nagpo-post ng announcements. Makikita sa ibaba ang mga pinakabagong abiso, kung mayroon."
@@ -2279,7 +2316,10 @@
         "transparency ng pera ng barangay",
         "mali ang halaga sa cashbook entry",
         "nagkamali ako sa amount ng collection",
-        "wrong amount in a cashbook entry"
+        "wrong amount in a cashbook entry",
+        "mali ang halagang na-encode ko sa cashbook",
+        "paano itama ang entry na mali ang amount",
+        "how do i fix a wrong amount in the cashbook"
       ],
       "responses": [
         "Ang Barangay Treasurer ang nagtatala ng mga koleksyon (perang natanggap) at disbursement (perang ginastos) ng barangay sa Cashbook ng SMART MASIPIT, kasama ang Official Receipt (OR) number. Ang Treasurer, ang Punong Barangay at ang administrator lang ang nakakakita nito; hindi ito bahagi ng resident account. Para sa bayad ng dokumento, kumpirmahin sa barangay office ang halaga at humingi ng Official Receipt."
@@ -2428,7 +2468,10 @@
         "who is the barangay treasurer",
         "name of the barangay treasurer",
         "sino secretary nyo",
-        "sino treasurer nyo"
+        "sino treasurer nyo",
+        "paano maglagay ng bagong kagawad",
+        "saan idadagdag ang pangalan ng kagawad",
+        "how do i add a new kagawad name"
       ],
       "responses": [
         "Ang mga opisyal ng Barangay Masipit ay ang Punong Barangay (Kapitan), ang mga Kagawad (Sangguniang Barangay Members), ang Barangay Secretary, at ang Barangay Treasurer. Ang pangalan ng Punong Barangay ang nakalagay sa mga dokumentong inilalabas ng barangay, at isang Kagawad ang saksi sa Oath of Undertaking. Makikita sa ibaba ang kasalukuyang nakatala sa SMART MASIPIT, kung mayroon."
