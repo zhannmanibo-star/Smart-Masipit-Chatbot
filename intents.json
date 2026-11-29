@@ -240,7 +240,13 @@
         "how do i decline a request with a reason",
         "paano ilagay na handa na ang dokumento para kunin",
         "paano gawing ready ang request matapos i-print",
-        "how do i set a request to ready for release"
+        "how do i set a request to ready for release",
+        "paano markahan na handa na ang request",
+        "paano i-mark ang request bilang handa nang kunin",
+        "i-mark as ready ang request ng residente",
+        "how do i mark a document ready for pickup",
+        "paano i-reject ang request ng residente",
+        "paano i-mark na rejected ang request"
       ],
       "responses": [
         "Maaaring magsumite online gamit ang approved resident account o magpa-encode ng walk-in request sa barangay hall. Dadaan ang request sa review at approval o rejection. Kapag approved, ihahanda muna ng staff ang dokumento. Hintayin ang Ready for release at basahin ang pickup instructions bago pumunta. Sa barangay office ginagawa ang printing at release."
@@ -781,7 +787,11 @@
         "what details are needed for the resident registry",
         "ano ang mga kailangan para mapasama sa listahan ng residente",
         "requirements para maging rehistradong residente",
-        "what do i need to be added to the resident registry"
+        "what do i need to be added to the resident registry",
+        "ano ang mga kailangan para ma-rehistro sa records ng barangay",
+        "anong impormasyon ang kailangan para mapasama sa resident registry",
+        "requirements to be registered in the resident registry",
+        "ano ang kailangang ibigay para ma-register bilang residente"
       ],
       "responses": [
         "Nagtatala ang resident registry ng pangalan, birth date, sex, sitio, address, at contact number kung mayroon. Authorized staff ang nagve-verify ng impormasyon. Para sa eksaktong supporting documents na kailangan, makipag-ugnayan sa barangay office."
@@ -1461,7 +1471,14 @@
         "how do i record that the document was released",
         "sino-sino ang kukuha ng dokumento ngayong araw",
         "listahan ng pickup para sa araw na ito",
-        "where are today's pickups"
+        "where are today's pickups",
+        "ano ibig sabihin kapag approved na pero hindi pa pwede kunin",
+        "approved na ang status pero wala pang abiso na ready",
+        "pagkakaiba ng approved at ready for release",
+        "what is the difference between approved and ready for release",
+        "approved na ba ibig sabihin pwede ko na kunin",
+        "ready for release na ang clearance ko ano na",
+        "nakalagay ready for release sa request ko ano gagawin"
       ],
       "responses": [
         "Ang Approved ay hindi pa nangangahulugang handa nang kunin ang dokumento; hintayin ang Ready for release. Kapag handa na, may pickup notice sa inyong request at sa email ng eligible na account. Maaari ring pumili ng pickup time sa request page. Pagpunta sa barangay office, magdala ng isang valid ID at ipakita ang QR code o reference number ng request (Show QR sa My Document Requests). Kung may bukas kang request, makikita sa ibaba ang status at pickup time nito."
@@ -1928,7 +1945,14 @@
         "paano pumili kung kailan kukunin ang dokumento",
         "saan ilalagay ang petsa ng pickup",
         "where can i set the day i will get my document",
-        "pano mamili ng araw ng kuha"
+        "pano mamili ng araw ng kuha",
+        "saan ko ilalagay ang araw na kukunin ko",
+        "saan ilalagay ang oras ng pagkuha ng clearance",
+        "paano itakda kung kailan ko kukunin ang certificate",
+        "where do i put the time i will pick it up",
+        "saan pipiliin ang schedule ng pagkuha",
+        "saan ko isusulat kung kailan ako kukuha ng papel",
+        "saan nakalagay ang pagpili ng petsa ng pagkuha"
       ],
       "responses": [
         "Kapag Ready for release na ang request, buksan ito sa My Document Requests. Sa bahaging Pickup time, pumili ng petsa at oras mula sa mga bakanteng slot at pindutin ang Save pickup time. Maaari itong palitan gamit ang Change pickup time o alisin gamit ang Remove my pickup time. Sumusunod ang mga slot sa office days at oras na itinakda ng barangay; may limitadong bilang ng tao bawat slot, at walang slot sa mga araw na sarado ang tanggapan. Kung walang angkop na oras, makipag-ugnayan sa barangay office."
@@ -2183,7 +2207,9 @@
         "notify me on my phone when a new account needs approval",
         "phone alerts for new requests",
         "alerts for new accounts to verify",
-        "paano malalaman agad kung may bagong request"
+        "paano malalaman agad kung may bagong request",
+        "paano malaman sa phone kapag handa na ang request",
+        "may abiso ba sa cellphone kapag ready na ang dokumento"
       ],
       "responses": [
         "May tatlong paraan ng abiso ang SMART MASIPIT: ang 🔔 sa itaas ng page, email, at phone notification (push). Para i-on ang phone notification, buksan ang My profile, hanapin ang Phone notifications, pindutin ang Turn on, at piliin ang Allow kapag nagtanong ang browser. I-on ito sa bawat phone na ginagamit. Sa iPhone, pindutin muna ang Share at \"Add to Home Screen\", tapos buksan ang SMART MASIPIT mula sa Home Screen. Makakatanggap kayo ng abiso kapag ready na o hindi naaprubahan ang dokumento, kapag may emergency announcement ang barangay, at isang paalala mga isang araw bago ang piniling pickup time (ipinapadala lang mula 7 AM hanggang 8 PM). Kung walang dumarating, tingnan kung naka-block ang notifications sa browser settings at ang Spam folder ng email."
