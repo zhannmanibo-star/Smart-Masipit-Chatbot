@@ -57,4 +57,7 @@ SUGGESTION_LABELS = {
     "account_login_locked": ("Bakit hindi ako makapag-login (too many attempts)?", "Why am I locked out of signing in?"),
     "treasury": ("Ano ang Cashbook ng barangay?", "What is the barangay Cashbook?"),
     "witnessed_documents": ("Saan makikita ang mga sinaksihan kong Oath?", "Where are the oaths I witnessed?"),
+    "ask_barangay_staff": ("Paano magtanong sa barangay staff?", "How do I ask barangay staff?"),
+    "assistant_sleeping": ("Bakit mabagal o natutulog ang assistant?", "Why is the assistant slow or asleep?"),
+    "barangay_officials": ("Sino ang mga opisyal ng barangay?", "Who are the barangay officials?"),
 }

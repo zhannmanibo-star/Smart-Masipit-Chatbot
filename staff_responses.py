@@ -218,6 +218,37 @@ STAFF_RESPONSES = {
             "you are chosen as a witness."
         ),
     },
+    "ask_barangay_staff": {
+        "fil": (
+            "Buksan ang Resident questions sa menu. Ang pulang bilang ay ang mga tanong na naghihintay. "
+            "I-type ang sagot at pindutin ang Send answer, o isara ito gamit ang Close with this reason "
+            "kung kailangang pumunta ang residente sa opisina. Makakatanggap ng abiso ang residente. "
+            "Huwag humingi o magsama ng password, ID number o detalye ng kalusugan. Kapag naka-on ang "
+            "Phone notifications sa My profile, may abiso rin kayo kapag may bagong tanong."
+        ),
+        "en": (
+            "Open Resident questions in the menu. The red number shows the questions waiting. Type the "
+            "answer and press Send answer, or close it with Close with this reason if the resident needs "
+            "to visit the office. The resident is notified. Do not ask for or include passwords, ID numbers "
+            "or health details. With Phone notifications on in My profile, you are also alerted when a new "
+            "question comes in."
+        ),
+    },
+    "barangay_officials": {
+        "fil": (
+            "Buksan ang Barangay officials sa menu (hihingin ulit ang password). Ilagay ang buong pangalan "
+            "ng Punong Barangay. Ginagamit ito sa mga dokumento kapag walang Captain account; kung meron, "
+            "ang pangalan sa account ang ginagamit. Idagdag din ang mga Kagawad para mapili sila bilang "
+            "saksi sa Oath of Undertaking. Hindi nagbabago ang mga naihanda nang dokumento kapag pinalitan "
+            "ang pangalan, at nakatala sa Audit log ang bawat pagbabago."
+        ),
+        "en": (
+            "Open Barangay officials in the menu (your password is asked again). Enter the Punong Barangay's "
+            "full name. It is used on documents while there is no Captain account; when there is one, the "
+            "account's name is used. Add the Kagawad too, so they can be chosen as the witness of an Oath of "
+            "Undertaking. Documents already prepared keep their names, and every change is in the Audit log."
+        ),
+    },
 }
 
 # Which part of the system each staff answer is about. The staff answer is
@@ -241,6 +272,8 @@ STAFF_AREAS = {
     "notifications": "documents",
     "treasury": "treasury",
     "witnessed_documents": "witnessed",
+    "ask_barangay_staff": "inquiries",
+    "barangay_officials": "officials",
 }
 
 KNOWN_AREAS = frozenset(STAFF_AREAS.values())

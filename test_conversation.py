@@ -137,6 +137,8 @@ def main():
             check("API: staff answer", "Scan QR" in staff["reply"])
             cashbook = client.post("/chat", json={"message": "paano mag void ng entry sa cashbook", "staff_areas": ["treasury"]}, headers=headers).json()
             check("API: treasurer answer", "Record an entry" in cashbook["reply"])
+            inbox = client.post("/chat", json={"message": "paano sagutin ang tanong ng residente", "staff_areas": ["inquiries"]}, headers=headers).json()
+            check("API: staff inbox answer", "Resident questions" in inbox["reply"])
             bad = client.post("/chat", json={"message": "hi", "staff_areas": ["admin"]}, headers=headers)
             check("API: unknown staff area refused", bad.status_code == 422)
             check("API: context is passed on", ctx["context"] == "paano pumili ng pickup time pano kung puno na lahat")

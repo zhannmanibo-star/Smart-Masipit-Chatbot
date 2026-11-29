@@ -124,3 +124,13 @@ question,expected
 "sino nakakakita ng pondo ng barangay",treasury
 "pwede ko ba makita kung saan napupunta ang pera ng barangay",treasury
 "sino ang witness sa oath ng first time jobseeker",witnessed_documents
+"pwede ko po bang makausap ang staff ng barangay dito",ask_barangay_staff
+"hindi mo alam sagot ko, pwede ipasa sa barangay",ask_barangay_staff
+"where will i see the reply of the barangay to my question",ask_barangay_staff
+"bakit po ang bagal ng sagot ng assistant",assistant_sleeping
+"tulog po ba yung robot",assistant_sleeping
+"why does it say waking up the assistant",assistant_sleeping
+"sino po ang kapitan natin ngayon",barangay_officials
+"sino po ang mga kagawad ng masipit",barangay_officials
+"who is the punong barangay of masipit",barangay_officials
+"ano ang kaya mong gawin",chatbot_capabilities

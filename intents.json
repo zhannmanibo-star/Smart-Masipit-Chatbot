@@ -1116,8 +1116,6 @@
         "Kailan ang hakot ng basura?",
         "Schedule ng basurero",
         "Paano mag-reserve ng covered court?",
-        "Sino ang kapitan ng Masipit?",
-        "Sino-sino ang mga kagawad?",
         "May dentista ba sa health center?",
         "Kailan ang libreng bunot ng ngipin?",
         "May libreng gamot ba sa health center?",
@@ -1642,7 +1640,7 @@
         "can you do the request on my behalf"
       ],
       "responses": [
-        "Gabay sa paggamit ng SMART MASIPIT ang maibibigay ko: accounts at verification, document requests at pickup time, walk-in services, resident registry, health modules, events, at announcements. Hindi ko nakikita ang health records at ibang personal records, pero ipinapakita sa ibaba ng sagot ang status ng sarili mong document request. Hindi ako nagsusumite, nag-eedit, o nag-aapprove ng records at requests. Gamitin ang kaukulang page o makipag-ugnayan sa authorized staff. Huwag ipadala dito ang password, code, valid ID, selfie, o clinical records."
+        "Gabay sa paggamit ng SMART MASIPIT ang maibibigay ko: accounts at verification, document requests at pickup time, walk-in services, resident registry, health modules, ayuda, events, announcements, at phone notifications. Ipinapakita sa ibaba ng sagot ang status ng sarili mong document request at ang naitalang ayuda ng inyong household. Kapag hindi ko masagot ang tanong, pwede mo itong ipasa sa barangay staff gamit ang \"Itanong sa barangay staff\". Hindi ko nakikita ang health records, at hindi ako nagsusumite, nag-eedit, o nag-aapprove ng records. Huwag ipadala dito ang password, code, valid ID, selfie, o clinical records."
       ]
     },
     {
@@ -2029,7 +2027,7 @@
         "relief goods paano makakuha"
       ],
       "responses": [
-        "Ang ayuda o relief distribution ay itinatala ng authorized barangay staff bawat household, batay sa resident registry. Walang online na pag-apply o listahan ng ayuda para sa resident account, at hindi kayang kumpirmahin ng chatbot kung kasama kayo o kung may ayuda ngayon. Para sa schedule at eligibility, makipag-ugnayan sa barangay office o abangan ang Announcements. Huwag ipadala sa chat ang personal o household details."
+        "Ang ayuda o relief distribution ay itinatala ng authorized barangay staff bawat household, batay sa resident registry. Walang online na pag-apply ng ayuda. Makikita sa ibaba ang naitalang ayuda ng inyong household, kung mayroon. Para sa schedule at kung sino ang kasama, makipag-ugnayan sa barangay office o abangan ang Announcements. Huwag ipadala sa chat ang personal o household details."
       ]
     },
     {
@@ -2136,7 +2134,10 @@
         "what are my rights under the data privacy act",
         "right to erasure",
         "pa delete ng account",
-        "pano mag download ng data ko"
+        "pano mag download ng data ko",
+        "how to close my account on smart masipit",
+        "i would like to delete my account",
+        "close account smart masipit"
       ],
       "responses": [
         "Nasa My profile, sa Data privacy, ang inyong mga karapatan sa ilalim ng Data Privacy Act. Download my data: makakakuha kayo ng file ng inyong account, resident record, household at document requests; hihingin muna ang password. Hindi kasama ang health records; humingi ng kopya sa Barangay Health Center. Close my account: pindutin ang Request to close my account, ilagay ang password (at dahilan kung gusto), at ipadala. Ire-review ito ng barangay administrator, at maaari itong i-cancel habang pending. Kapag naaprubahan, hindi na makakapag-sign in, at buburahin ang email, password, profile photo at ID images. Mananatili sa barangay ang resident record, household, mga naibigay na dokumento at health records bilang opisyal na rekord. Ang ID photos at selfie ng account application ay kusang binubura 6 na buwan matapos itong maaprubahan o ma-reject."
@@ -2248,6 +2249,109 @@
       ],
       "responses": [
         "Ang Oath of Undertaking ay para sa First-Time Jobseeker at ipinapanumpa sa harap ng isang Kagawad (SB Member) bilang saksi. I-request ito sa document request form; ang barangay staff ang pipili ng Kagawad na saksi kapag inihahanda ang dokumento. Makikita ng napiling Kagawad ang mga Oath na sinaksihan niya sa Witnessed documents sa menu."
+      ]
+    },
+    {
+      "tag": "ask_barangay_staff",
+      "patterns": [
+        "paano makausap ang barangay staff",
+        "pwede ko bang makausap ang tao",
+        "gusto ko makausap ang totoong tao",
+        "may staff ba akong pwedeng tanungin",
+        "paano magtanong sa secretary",
+        "paano magpadala ng tanong sa barangay",
+        "hindi mo masagot ang tanong ko sino pwedeng sumagot",
+        "ipasa mo sa staff ang tanong ko",
+        "pakipasa sa barangay ang tanong ko",
+        "saan ko makikita ang sagot ng barangay sa tanong ko",
+        "nasaan ang sagot sa tanong ko sa staff",
+        "kailan sasagutin ng staff ang tanong ko",
+        "ilang tanong ang pwede kong ipadala sa staff",
+        "para saan ang itanong sa barangay staff",
+        "ano ang itanong sa barangay staff na button",
+        "may live agent ba",
+        "pwede bang chat sa admin",
+        "can i talk to a real person",
+        "how do i ask barangay staff",
+        "can you pass my question to the staff",
+        "where do i see the answer from the barangay",
+        "how many questions can i send to the staff",
+        "is there a human agent",
+        "talk to staff",
+        "pa connect sa staff",
+        "tanong ko po sa staff",
+        "paano sagutin ang tanong ng residente",
+        "saan makikita ang mga tanong ng residente",
+        "paano isara ang tanong ng residente",
+        "how do i answer resident questions",
+        "where are the questions from residents"
+      ],
+      "responses": [
+        "Kapag hindi ko masagot ang tanong mo, may lalabas na button na \"Itanong sa barangay staff\" sa ilalim ng sagot. Pindutin ito, ayusin ang tanong kung kailangan, at ipadala. Makikita ito ng barangay staff at sasagutin nila. Makakatanggap ka ng abiso (🔔, email, at phone notification kung naka-on), at makikita ang sagot sa Assistant page, sa \"Mga tanong mo sa barangay\". Hanggang 3 tanong ang pwedeng naghihintay nang sabay. Huwag isama ang password, ID number o detalye ng kalusugan. Para sa agarang tulong, pumunta o tumawag sa barangay office."
+      ]
+    },
+    {
+      "tag": "assistant_sleeping",
+      "patterns": [
+        "bakit mabagal ang sagot mo",
+        "ang tagal mo sumagot",
+        "bakit natutulog ang assistant",
+        "bakit may zzz ang robot",
+        "bakit nakapikit ang robot",
+        "tulog ka ba",
+        "gising ka na ba",
+        "bakit ginigising pa ang assistant",
+        "ano ibig sabihin ng ginigising ang assistant",
+        "bakit natagalan ang unang sagot",
+        "bakit hindi available ang assistant",
+        "bakit laging loading ang chatbot",
+        "offline ba ang chatbot",
+        "sira ba ang chatbot",
+        "why are you so slow",
+        "why is the assistant sleeping",
+        "what does the zzz mean",
+        "why does the first answer take long",
+        "is the chatbot offline",
+        "why is the assistant waking up",
+        "bakit ang bagal ng chatbot",
+        "natutulog po ba kayo"
+      ],
+      "responses": [
+        "Kapag matagal walang gumagamit, natutulog ang assistant para makatipid. Makikita ito sa robot na nakapikit at may \"zzz\". Pagbukas ng chat, ginigising ito, at karaniwang handa na ito sa loob ng mga isang minuto. Kaya mabagal ang unang sagot, pero mabilis na ang mga kasunod. Kung lumabas ang \"hindi available\", maghintay sandali at subukan ulit."
+      ]
+    },
+    {
+      "tag": "barangay_officials",
+      "patterns": [
+        "Sino ang kapitan ng Masipit?",
+        "Sino-sino ang mga kagawad?",
+        "sino ang kapitan ngayon",
+        "sino ang punong barangay",
+        "ano pangalan ng kapitan",
+        "sino ang barangay captain",
+        "sino ang mga konsehal ng barangay",
+        "listahan ng mga kagawad",
+        "sino ang mga opisyal ng barangay",
+        "sino ang pumipirma sa clearance",
+        "kaninong pangalan ang nasa dokumento",
+        "sino ang nakapirma sa certificate",
+        "sino ang sb members",
+        "who is the barangay captain",
+        "who are the councilors",
+        "who are the barangay officials",
+        "who signs the barangay clearance",
+        "list of kagawad",
+        "kapitan sino po",
+        "officials ng masipit",
+        "paano ilagay ang pangalan ng kapitan sa dokumento",
+        "paano magdagdag ng kagawad",
+        "saan babaguhin ang pangalan ng punong barangay",
+        "walang captain account paano lalabas ang pangalan",
+        "how do i add the kagawad names",
+        "where do i set the punong barangay name"
+      ],
+      "responses": [
+        "Ang mga opisyal ng Barangay Masipit ay ang Punong Barangay (Kapitan) at ang mga Kagawad (Sangguniang Barangay Members). Ang pangalan ng Punong Barangay ang nakalagay sa mga dokumentong inilalabas ng barangay, at isang Kagawad ang saksi sa Oath of Undertaking. Makikita sa ibaba ang kasalukuyang nakatala sa SMART MASIPIT, kung mayroon."
       ]
     }
   ]

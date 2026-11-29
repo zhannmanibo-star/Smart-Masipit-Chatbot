@@ -102,7 +102,7 @@
     "Ang SMART MASIPIT ay isang web-based information system para sa Barangay Masipit. Sakop nito ang resident registry at household records, resident account registration at verification, document requests na may pickup time at QR code, health record management, announcements, at events calendar. Kasama sa health module ang consultations, blood pressure records, immunization, health history, at maternal records. Magkakaiba ang access ng residents at authorized staff ayon sa kanilang role."
   ],
   "chatbot_capabilities": [
-    "Gabay sa paggamit ng SMART MASIPIT ang maibibigay ko: accounts at verification, document requests at pickup time, walk-in services, resident registry, health modules, events, at announcements. Hindi ko nakikita ang health records at ibang personal records, pero ipinapakita sa ibaba ng sagot ang status ng sarili mong document request. Hindi ako nagsusumite, nag-eedit, o nag-aapprove ng records at requests. Gamitin ang kaukulang page o makipag-ugnayan sa authorized staff. Huwag ipadala dito ang password, code, valid ID, selfie, o clinical records."
+    "Gabay sa paggamit ng SMART MASIPIT ang maibibigay ko: accounts at verification, document requests at pickup time, walk-in services, resident registry, health modules, ayuda, events, announcements, at phone notifications. Ipinapakita sa ibaba ng sagot ang status ng sarili mong document request at ang naitalang ayuda ng inyong household. Kapag hindi ko masagot ang tanong, pwede mo itong ipasa sa barangay staff gamit ang \"Itanong sa barangay staff\". Hindi ko nakikita ang health records, at hindi ako nagsusumite, nag-eedit, o nag-aapprove ng records. Huwag ipadala dito ang password, code, valid ID, selfie, o clinical records."
   ],
   "document_qr_code": [
     "Bawat bukas na document request ay may sariling QR code. Buksan ang My Document Requests at pindutin ang Show QR; maaari rin itong i-save bilang larawan gamit ang Save image. Ipakita ang QR sa barangay office at i-scan ito ng staff para mabuksan agad ang inyong request. May personal na barangay QR din sa My profile. Dalhin pa rin ang valid ID sa pagkuha ng dokumento, at huwag i-post online ang inyong QR."
@@ -135,7 +135,7 @@
     "Makikita ang mga abiso ng barangay sa landing page (Mga abiso ng barangay) at sa Announcements page. Nakaayos ang mga ito ayon sa kategorya: General, Health, Event, Advisory, at Emergency; nauuna ang mga naka-pin. Ang Barangay Secretary, Captain, o administrator ang nagpo-post ng announcements. Makikita sa ibaba ang mga pinakabagong abiso, kung mayroon."
   ],
   "aid_programs": [
-    "Ang ayuda o relief distribution ay itinatala ng authorized barangay staff bawat household, batay sa resident registry. Walang online na pag-apply o listahan ng ayuda para sa resident account, at hindi kayang kumpirmahin ng chatbot kung kasama kayo o kung may ayuda ngayon. Para sa schedule at eligibility, makipag-ugnayan sa barangay office o abangan ang Announcements. Huwag ipadala sa chat ang personal o household details."
+    "Ang ayuda o relief distribution ay itinatala ng authorized barangay staff bawat household, batay sa resident registry. Walang online na pag-apply ng ayuda. Makikita sa ibaba ang naitalang ayuda ng inyong household, kung mayroon. Para sa schedule at kung sino ang kasama, makipag-ugnayan sa barangay office o abangan ang Announcements. Huwag ipadala sa chat ang personal o household details."
   ],
   "notifications": [
     "May tatlong paraan ng abiso ang SMART MASIPIT: ang 🔔 sa itaas ng page, email, at phone notification (push). Para i-on ang phone notification, buksan ang My profile, hanapin ang Phone notifications, pindutin ang Turn on, at piliin ang Allow kapag nagtanong ang browser. I-on ito sa bawat phone na ginagamit. Sa iPhone, pindutin muna ang Share at \"Add to Home Screen\", tapos buksan ang SMART MASIPIT mula sa Home Screen. Makakatanggap kayo ng abiso kapag ready na o hindi naaprubahan ang dokumento, kapag may emergency announcement ang barangay, at isang paalala mga isang araw bago ang piniling pickup time (ipinapadala lang mula 7 AM hanggang 8 PM). Kung walang dumarating, tingnan kung naka-block ang notifications sa browser settings at ang Spam folder ng email."
@@ -151,5 +151,14 @@
   ],
   "witnessed_documents": [
     "Ang Oath of Undertaking ay para sa First-Time Jobseeker at ipinapanumpa sa harap ng isang Kagawad (SB Member) bilang saksi. I-request ito sa document request form; ang barangay staff ang pipili ng Kagawad na saksi kapag inihahanda ang dokumento. Makikita ng napiling Kagawad ang mga Oath na sinaksihan niya sa Witnessed documents sa menu."
+  ],
+  "ask_barangay_staff": [
+    "Kapag hindi ko masagot ang tanong mo, may lalabas na button na \"Itanong sa barangay staff\" sa ilalim ng sagot. Pindutin ito, ayusin ang tanong kung kailangan, at ipadala. Makikita ito ng barangay staff at sasagutin nila. Makakatanggap ka ng abiso (🔔, email, at phone notification kung naka-on), at makikita ang sagot sa Assistant page, sa \"Mga tanong mo sa barangay\". Hanggang 3 tanong ang pwedeng naghihintay nang sabay. Huwag isama ang password, ID number o detalye ng kalusugan. Para sa agarang tulong, pumunta o tumawag sa barangay office."
+  ],
+  "assistant_sleeping": [
+    "Kapag matagal walang gumagamit, natutulog ang assistant para makatipid. Makikita ito sa robot na nakapikit at may \"zzz\". Pagbukas ng chat, ginigising ito, at karaniwang handa na ito sa loob ng mga isang minuto. Kaya mabagal ang unang sagot, pero mabilis na ang mga kasunod. Kung lumabas ang \"hindi available\", maghintay sandali at subukan ulit."
+  ],
+  "barangay_officials": [
+    "Ang mga opisyal ng Barangay Masipit ay ang Punong Barangay (Kapitan) at ang mga Kagawad (Sangguniang Barangay Members). Ang pangalan ng Punong Barangay ang nakalagay sa mga dokumentong inilalabas ng barangay, at isang Kagawad ang saksi sa Oath of Undertaking. Makikita sa ibaba ang kasalukuyang nakatala sa SMART MASIPIT, kung mayroon."
   ]
 }

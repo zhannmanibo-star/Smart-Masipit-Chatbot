@@ -287,12 +287,13 @@ ENGLISH_RESPONSES = {
     "chatbot_capabilities": (
         "I can guide you in using SMART MASIPIT: accounts and verification, "
         "document requests and pickup times, walk-in services, the resident "
-        "registry, health modules, events, and announcements. I cannot see "
-        "health records or other personal records, but the status of your "
-        "own document requests is shown below the answer. I do not submit, "
-        "edit or approve records and requests. Use the matching page or "
-        "contact authorized staff. Do not send passwords, codes, valid IDs, "
-        "selfies or clinical records here."
+        "registry, health modules, ayuda, events, announcements, and phone "
+        "notifications. The status of your own document requests and the ayuda "
+        "recorded for your household are shown below the answer. If I cannot "
+        "answer, you can pass the question on with \"Ask barangay staff\". I "
+        "cannot see health records, and I do not submit, edit or approve "
+        "records. Do not send passwords, codes, valid IDs, selfies or clinical "
+        "records here."
     ),
 
     "document_qr_code": (
@@ -388,11 +389,33 @@ ENGLISH_RESPONSES = {
     "aid_programs": (
         "Aid or relief distributions are recorded by authorized barangay staff "
         "for each household, based on the resident registry. There is no online "
-        "application or aid list for resident accounts, and the chatbot cannot "
-        "confirm whether you are included or whether aid is being given now. "
-        "For schedules and eligibility, contact the barangay office or watch "
-        "the Announcements. Do not send personal or household details in the "
-        "chat."
+        "application for aid. The aid recorded for your household is shown "
+        "below, if there is any. For schedules and who is included, contact the "
+        "barangay office or watch the Announcements. Do not send personal or "
+        "household details in the chat."
+    ),
+    "ask_barangay_staff": (
+        "When I cannot answer your question, an \"Ask barangay staff\" button "
+        "appears under the answer. Press it, edit the question if needed, and "
+        "send it. Barangay staff will see it and answer. You get a notice (🔔, "
+        "email, and a phone notification if turned on), and the answer is shown "
+        "on the Assistant page under \"Mga tanong mo sa barangay\". Up to 3 "
+        "questions can wait at a time. Do not include passwords, ID numbers or "
+        "health details. For urgent help, visit or call the barangay office."
+    ),
+    "assistant_sleeping": (
+        "When no one has used it for a while, the assistant goes to sleep to "
+        "save resources. You can tell by the robot with closed eyes and \"zzz\". "
+        "Opening the chat wakes it up, and it is usually ready in about a "
+        "minute. That is why the first answer is slow, but the next ones are "
+        "quick. If it says it is unavailable, wait a moment and try again."
+    ),
+    "barangay_officials": (
+        "The officials of Barangay Masipit are the Punong Barangay (Captain) and "
+        "the Kagawad (Sangguniang Barangay Members). The Punong Barangay's name "
+        "is on the documents the barangay issues, and a Kagawad witnesses the "
+        "Oath of Undertaking. Those currently recorded in SMART MASIPIT are "
+        "shown below, if any."
     ),
     "notifications": (
         "SMART MASIPIT sends notices in three ways: the 🔔 at the top of the page, "
