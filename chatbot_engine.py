@@ -107,6 +107,14 @@ SHORTCUTS = {
     "sched": "schedule", "bday": "birthday",
     "gud": "good", "eve": "evening", "morn": "morning",
     "thx": "thanks", "tnx": "thanks",
+    # Common Filipino text-speak (see the notes in add_question_styles.py).
+    "aq": "ako", "aku": "ako", "q": "ko", "cno": "sino", "kau": "kayo", "un": "yun",
+    "nlng": "na lang", "wla": "wala", "ngaun": "ngayon", "ngayun": "ngayon",
+    "nasan": "nasaan", "anu": "ano", "nde": "hindi", "hinde": "hindi", "pra": "para",
+    "mron": "meron", "sna": "sana", "tlaga": "talaga", "sge": "sige", "cge": "sige",
+    "reqs": "requirements", "reqts": "requirements", "rqst": "request",
+    "notif": "notification", "notifs": "notifications", "pic": "picture",
+    "hrs": "hours",
 }
 
 

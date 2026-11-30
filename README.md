@@ -135,14 +135,14 @@ be compared fairly.
 | `test_conversation.py` | Rules, language switch, the API (key, validation, staff answers) |
 | `train.py` / `evaluate_assistant.py` | Cross-validation of the model, and of the whole assistant with suggestions |
 
-Targets and results (November 29, 2026):
+Targets and results (November 30, 2026; 216 resident and 79 staff test questions):
 
 | Measure | Target | Residents | Staff |
 |---|---|---|---|
-| Wrong answer (answered with confidence but wrong) | ≤ 5% | 0% | 0% |
-| Right answer or right suggestion | ≥ 90% | 99.3% | 97.0% |
-| Right answer directly | ≥ 80% | 84.2% | 88.1% |
-| Not answered | ≤ 5% | 0.7% | 3.0% |
+| Wrong answer (answered with confidence but wrong) | ≤ 5% | 0.5% (1) | 1.3% (1) |
+| Right answer or right suggestion | ≥ 90% | 99.0% | 96.2% |
+| Right answer directly | ≥ 80% | 89.4% | 88.6% |
+| Not answered | ≤ 5% | 0.5% | 2.5% |
 | Out-of-scope questions refused | ≥ 95% | 100% | — |
 
 These test questions were written by the developers, so real use will score

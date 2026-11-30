@@ -154,3 +154,64 @@ can someone else claim my certificate for me,document_pickup_representative
 gusto kong palitan ang email ng account ko,account_change_email
 mali ang email na nailagay ko nung nag register,account_change_email
 how can i update my email address,account_change_email
+clearance requirements,document_clearance
+pano mag pa clearance online,document_clearance
+indigency,document_indigency
+need ko certificate of indigency pra sa scholarship,document_indigency
+residency cert,document_additional_types
+status ng request ko,document_status
+d2 ko b makikita kung ready na ung papel ko,document_status
+san ko makikita ang request ko,document_status
+ready na b,document_pickup
+pickup time,document_pickup_time
+pano pumili ng oras ng pag kuha,document_pickup_time
+qr code,document_qr_code
+nasan ung qr ng request ko,document_qr_code
+walk in,document_walk_in
+wla aq acc pde b mag walk in,document_walk_in
+anong documents pwede,document_list
+listahan ng papeles na pwede i-request,document_list
+para sa anak ko na menor,document_for_dependent
+pano mag register,account_access
+nag register na aq pero pending pa,account_pending
+bat d pa approve acc ko,account_pending
+nakalimutan pw ko pano na,account_password_reset
+nakalimutan q password ko,account_password_reset
+locked account,account_login_locked
+ayaw mag log in,account_access
+2fa,account_two_factor
+profile pic,account_profile_settings
+ilang taon pwede mag register,account_minimum_age
+id verification,account_identity_verification
+anong id ang tinatanggap,account_identity_verification
+census,census_registration
+pano magpa census,census_registration
+lumipat kami ng bahay pano update,census_household_update
+anong sitio namin,census_sitio
+ayuda,aid_programs
+may ayuda b ngaun,aid_programs
+events,barangay_events
+may event b this week,barangay_events
+announcement,barangay_announcements
+san po located ang brgy hall,barangay_location
+office hours,barangay_operating_hours
+bukas b kayo ng sabado,barangay_operating_hours
+health center,health_center_schedule
+bakuna ng baby,health_immunization_record
+prenatal checkup,health_maternal
+data privacy,data_privacy
+download my data,privacy_my_data
+notif,notifications
+ayaw lumabas ng notif sa phone ko,notifications
+install app,app_install
+ano kaya mong gawin,chatbot_capabilities
+ano tong system na to,system_overview
+bayad,payment_info
+magkano bayad sa indigency,payment_info
+pa cancel ng papel na ni request ko,document_cancel
+ipapakuha q sa kapatid ko,document_pickup_representative
+update email,account_change_email
+cedula,service_not_offered
+captain,barangay_officials
+cno ang kapitan d2,barangay_officials
+tulog b ang bot,assistant_sleeping
