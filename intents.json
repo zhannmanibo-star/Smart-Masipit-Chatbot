@@ -425,7 +425,14 @@
         "How is an existing resident linked to a patient profile?",
         "Where should I report incorrect patient registration details?",
         "How do staff find a patient's existing registration?",
-        "Who creates patient profiles in the health module?"
+        "Who creates patient profiles in the health module?",
+        "paano mag-register ng pasyente sa health records",
+        "saan ang register patient button",
+        "paano maglagay ng bagong pasyente sa health center records",
+        "how do i add a new patient record",
+        "paano hanapin ang residente bago gawing patient",
+        "bagong pasyente na wala pang record sa barangay",
+        "add patient sa health module"
       ],
       "responses": [
         "Maaaring mag-register ng patient ang authorized health staff kahit walang online resident account ang pasyente. Hahanapin muna ang existing resident record. Kung wala, maaaring magdagdag ng resident at patient record sa health registration flow matapos ma-verify ang impormasyon. Hindi ito awtomatikong gumagawa ng online account."
@@ -457,7 +464,15 @@
         "ano ang itinatala sa konsulta",
         "consultation entries",
         "paano makita ang health history ko",
-        "nakaraang konsulta ko"
+        "nakaraang konsulta ko",
+        "saan ilalagay ang check-up ng pasyente",
+        "paano mag save ng konsulta",
+        "paano mag-encode ng consultation sa system",
+        "nagkamali ako sa na-save na consultation",
+        "paano maglagay ng clarification sa consultation",
+        "how do i fix a wrong consultation entry",
+        "how to record a patient consultation",
+        "pwede bang burahin ang maling consultation"
       ],
       "responses": [
         "Authorized health staff ang nagtatala ng consultations at nagre-review ng consultation history. Ang corrections o clarifications ay itinatala bilang addendum upang mapanatili ang original entry. Para sa sariling record, makipag-ugnayan sa health staff. Hindi ito mababasa ng chatbot."
@@ -611,7 +626,12 @@
         "Are clinical records limited to authorized health personnel?",
         "Who has permission to view maternal health information?",
         "Can non-health staff access consultation records?",
-        "Are vaccination records visible to other resident accounts?"
+        "Are vaccination records visible to other resident accounts?",
+        "sino ang nag-open ng patient record",
+        "saan ang access history ng health records",
+        "may log ba kung sino tumingin sa record ng pasyente",
+        "who viewed this patient's record",
+        "activity history ng pasyente"
       ],
       "responses": [
         "Ang clinical records ay para lamang sa authorized health personnel. Ang resident account at ordinaryong barangay account ay hindi nagbibigay ng access sa clinical records. Hindi rin nakakabasa ang chatbot ng patient records."
@@ -923,7 +943,17 @@
         "Can authorized staff view resident counts by sitio?",
         "Where are the demographic summaries in the system?",
         "Does the census report show age group totals?",
-        "Who is allowed to access population summary reports?"
+        "Who is allowed to access population summary reports?",
+        "ilang dokumento ang na-release ngayong taon",
+        "bilang ng na-issue na clearance kada buwan",
+        "report ng certificates na nailabas",
+        "paano i-export ang report",
+        "download ng barangay report sa csv",
+        "how many documents were released this month",
+        "saan ang reports page",
+        "taunang report ng barangay",
+        "bilang ng registered residents ngayon",
+        "how many people are in the resident registry"
       ],
       "responses": [
         "Authorized barangay personnel ang nakakakita ng demographic summaries mula sa saved resident records. Para sa report inquiries, makipag-ugnayan sa barangay office. Hindi nakakakuha ng live census figures ang chatbot."

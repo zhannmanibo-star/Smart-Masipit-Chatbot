@@ -50,3 +50,14 @@ saan ko sasagutin ang mga tanong ng residente,ask_barangay_staff
 paano mag reply sa tanong ng residente,ask_barangay_staff
 saan ilalagay ang pangalan ng kapitan para sa clearance,barangay_officials
 paano idagdag ang bagong kagawad sa listahan,barangay_officials
+paano magdagdag ng bagong patient,health_patient_record
+walang resident record ang pasyente paano siya i-register,health_patient_record
+paano mag record ng consultation ng pasyente,health_consultation_history
+paano itama ang maling entry sa consultation,health_consultation_history
+saan ilalagay ang bakuna na ibinigay sa bata,health_immunization_record
+paano gumawa ng maternal record para sa buntis,health_maternal
+saan makikita kung sino ang nagbukas ng record ng pasyente,health_privacy_access
+saan makikita ang reports ng barangay,census_summary
+ilang clearance ang na-release ngayong buwan,census_summary
+paano i-download ang report sa excel,census_summary
+how many residents are registered,census_summary

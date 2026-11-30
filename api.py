@@ -118,7 +118,7 @@ class ChatInput(BaseModel):
     # Parts of the system a staff user works in, so staff get answers about
     # their own pages (see staff_responses.py). Empty for residents.
     staff_areas: list[
-        Literal["documents", "pickup_settings", "verification", "announcements", "events", "households", "residents", "treasury", "witnessed", "officials", "inquiries"]
+        Literal["documents", "pickup_settings", "verification", "announcements", "events", "households", "residents", "treasury", "witnessed", "officials", "inquiries", "health", "reports"]
     ] = Field(default_factory=list, max_length=10)
 
 

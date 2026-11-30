@@ -140,9 +140,9 @@ Targets and results (November 29, 2026):
 | Measure | Target | Residents | Staff |
 |---|---|---|---|
 | Wrong answer (answered with confidence but wrong) | ≤ 5% | 0% | 0% |
-| Right answer or right suggestion | ≥ 90% | 99.2% | 98.0% |
-| Right answer directly | ≥ 80% | 84.5% | 90.2% |
-| Not answered | ≤ 5% | 0.8% | 2.0% |
+| Right answer or right suggestion | ≥ 90% | 99.2% | 98.4% |
+| Right answer directly | ≥ 80% | 84.2% | 90.3% |
+| Not answered | ≤ 5% | 0.8% | 1.6% |
 | Out-of-scope questions refused | ≥ 95% | 100% | — |
 
 These test questions were written by the developers, so real use will score

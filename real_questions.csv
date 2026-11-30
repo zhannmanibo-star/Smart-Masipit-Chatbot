@@ -137,3 +137,7 @@ question,expected
 "sino po yung treasurer ng masipit",barangay_officials
 "who is our barangay secretary",barangay_officials
 "ano ang kaya mong gawin",chatbot_capabilities
+paano i-cancel ang pickup schedule ko,document_pickup_time
+di ako makakapunta sa pinili kong oras ng pagkuha,document_pickup_time
+can i move my pickup to another day,document_pickup_time
+ilang clearance na ang nailabas ng barangay ngayong taon,census_summary

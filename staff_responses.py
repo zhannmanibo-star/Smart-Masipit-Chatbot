@@ -249,6 +249,100 @@ STAFF_RESPONSES = {
             "Undertaking. Documents already prepared keep their names, and every change is in the Audit log."
         ),
     },
+    "health_patient_record": {
+        "fil": (
+            "Buksan ang Health Records sa menu at pindutin ang + Register patient. Hanapin muna ang residente sa "
+            "Find an existing resident at piliin siya para hindi madoble ang record. Kung wala siyang resident "
+            "record, gamitin ang Patient has no resident record? para idagdag ang resident at patient record matapos "
+            "i-verify ang detalye. Sa patient profile, gamitin ang mga tab sa itaas: Consultations & BP, Health "
+            "history, Immunizations at Maternal records."
+        ),
+        "en": (
+            "Open Health Records in the menu and press + Register patient. First look for the resident under Find "
+            "an existing resident and select them, so the record is not doubled. If they have no resident record, "
+            "use Patient has no resident record? to add the resident and patient record after checking the details. "
+            "On the patient profile, use the tabs at the top: Consultations & BP, Health history, Immunizations and "
+            "Maternal records."
+        ),
+    },
+    "health_consultation_history": {
+        "fil": (
+            "Buksan ang pasyente sa Health Records, tapos ang tab na Consultations & BP. Punan ang Record "
+            "consultation, lagyan ng check ang pagkumpirma, at pindutin ang Save consultation. Hindi binubura o "
+            "pinapalitan ang naka-save na consultation: para itama, magdagdag ng clarification sa entry na iyon, at "
+            "mananatiling nakikita ang original. Nasa tab na Health history ang buong timeline ng pasyente."
+        ),
+        "en": (
+            "Open the patient in Health Records, then the Consultations & BP tab. Fill in Record consultation, tick "
+            "the confirmation box and press Save consultation. A saved consultation is never erased or replaced: to "
+            "correct it, add a clarification to that entry, and the original stays visible. The Health history tab "
+            "shows the patient's whole timeline."
+        ),
+    },
+    "health_blood_pressure": {
+        "fil": (
+            "Sa tab na Consultations & BP ng pasyente, ilagay ang systolic at diastolic (mmHg) sa magkahiwalay na "
+            "field kasama ng consultation, tapos Save consultation. Kung hindi nasukat, iwanang blanko ang dalawa; "
+            "huwag maglagay ng hula. Hindi nagbibigay ang assistant ng interpretasyon ng reading."
+        ),
+        "en": (
+            "On the patient's Consultations & BP tab, enter the systolic and diastolic values (mmHg) in their own "
+            "fields with the consultation, then Save consultation. If it was not measured, leave both blank; do not "
+            "guess a reading. The assistant does not interpret readings."
+        ),
+    },
+    "health_immunization_record": {
+        "fil": (
+            "Buksan ang pasyente sa Health Records, tapos ang tab na Immunizations. Sa Record an administered "
+            "vaccine, ilagay ang bakuna at mga detalye nito, tapos Save immunization record. Para itama ang isang "
+            "record, gamitin ang correction form nito; naitatabi ang correction history at hindi nabubura ang "
+            "lumang entry."
+        ),
+        "en": (
+            "Open the patient in Health Records, then the Immunizations tab. Under Record an administered vaccine, "
+            "enter the vaccine and its details, then Save immunization record. To correct a record, use its "
+            "correction form; the correction history is kept and the old entry is not erased."
+        ),
+    },
+    "health_maternal": {
+        "fil": (
+            "Buksan ang pasyente sa Health Records, tapos ang tab na Maternal records (lumalabas lang ito sa babaeng "
+            "pasyente). Gumawa ng hiwalay na maternal record bawat pagbubuntis at pindutin ang Save maternal record. "
+            "Sa loob nito, idagdag ang bawat check-up sa Add antepartum visit, at ang mga pagtatama sa Corrections "
+            "and clarifications. May printable form, pero draft pa ito habang hinihintay ang official template."
+        ),
+        "en": (
+            "Open the patient in Health Records, then the Maternal records tab (it shows only for female patients). "
+            "Make a separate maternal record for each pregnancy and press Save maternal record. Inside it, add each "
+            "check-up under Add antepartum visit, and corrections under Corrections and clarifications. There is a "
+            "printable form, but it is still a draft until the official template is confirmed."
+        ),
+    },
+    "health_privacy_access": {
+        "fil": (
+            "Naitatala ang bawat pagbukas at pagbabago ng health record. Makikita ito sa Patient activity history "
+            "sa profile ng pasyente, at sa Access History sa menu para sa lahat ng pasyente (may filter). Health "
+            "staff lang ang may access sa clinical records; hindi kasama ang ibang barangay staff at ang assistant."
+        ),
+        "en": (
+            "Every time a health record is opened or changed, it is logged. See Patient activity history on the "
+            "patient's profile, or Access History in the menu for all patients (with filters). Only health staff "
+            "can open clinical records; other barangay staff and the assistant cannot."
+        ),
+    },
+    "census_summary": {
+        "fil": (
+            "Buksan ang Reports sa menu. Makikita doon ang na-release na dokumento bawat buwan at uri, ang mga "
+            "request ngayong taon ayon sa resulta, at ang aktibong residente bawat sitio at age group. Pumili ng "
+            "taon, at pindutin ang Download CSV para mabuksan sa Excel. Bilang lang ang laman, walang pangalan o "
+            "health information. Makikita sa ibaba ang ilang bilang ngayon."
+        ),
+        "en": (
+            "Open Reports in the menu. It shows documents released per month and type, this year's requests by "
+            "outcome, and active residents per sitio and age group. Choose a year, and press Download CSV to open "
+            "it in Excel. It has counts only, no names or health information. A few current numbers are shown below."
+        ),
+    },
 }
 
 # Which part of the system each staff answer is about. The staff answer is
@@ -274,6 +368,13 @@ STAFF_AREAS = {
     "witnessed_documents": "witnessed",
     "ask_barangay_staff": "inquiries",
     "barangay_officials": "officials",
+    "health_patient_record": "health",
+    "health_consultation_history": "health",
+    "health_blood_pressure": "health",
+    "health_immunization_record": "health",
+    "health_maternal": "health",
+    "health_privacy_access": "health",
+    "census_summary": "reports",
 }
 
 KNOWN_AREAS = frozenset(STAFF_AREAS.values())
