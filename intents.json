@@ -316,7 +316,9 @@
         "saan ko makikita ang mga bagong request",
         "listahan ng mga naipasang request",
         "where are the new document requests",
-        "saan nakalista ang mga submitted na request"
+        "saan nakalista ang mga submitted na request",
+        "ilang request ang naghihintay pa ng review",
+        "gaano karami ang pending na request"
       ],
       "responses": [
         "Buksan ang My Document Requests para makita ang actual status ng inyong request. Maaaring Submitted, Under review, Approved, Rejected, Ready for release, Released, o Closed — Not released. Ang Approved ay para sa document preparation pa lamang. Kapag naka-sign in ka bilang resident, makikita sa ibaba ng sagot na ito ang mga bukas mong request."
@@ -1163,14 +1165,9 @@
         "test",
         "sing a song",
         "ikaw ba ay robot",
-        "Paano kumuha ng Cedula?",
         "Magkano ang Community Tax Certificate?",
         "Paano kumuha ng Barangay Business Clearance?",
-        "Requirements para sa business permit",
-        "Permit para sa sari-sari store",
-        "Paano magpablotter?",
         "Saan ireport ang kapitbahay na maingay?",
-        "May reklamo ako sa barangay",
         "Paano kumuha ng Senior Citizen ID?",
         "Paano mag-register ng PWD ID?",
         "Paano mag-apply ng Solo Parent ID?",
@@ -1198,9 +1195,7 @@
         "paano mag-apply ng trabaho",
         "Paano magapply ng business clearance para sa tindahan?",
         "Barangay business clearance requirements para sa negosyo",
-        "Kailangan ko ng permit para magbukas ng sari sari store",
         "How do I obtain a business clearance for my shop?",
-        "Can I apply for a business operating permit here?",
         "Where do I pay my electricity bill?",
         "Pwede bang magbayad ng water bill dito?",
         "Paano bayaran ang internet bill sa website na ito?",
@@ -1210,7 +1205,6 @@
         "Paano magbayad ng internet subscription?",
         "Pwede ba akong magrenew ng passport sa portal?",
         "Saan kukuha ng driving license renewal?",
-        "Magkano ang business permit para sa bagong tindahan?",
         "Paano magapply ng mayor's permit para sa negosyo?",
         "Paano magbook ng dental extraction sa chatbot?",
         "May available bang laboratory package sa clinic?",
@@ -2021,7 +2015,9 @@
         "staff ako at may code na hinihingi tuwing mag sign in",
         "saan kukunin ang code na hinihingi sa login ng staff",
         "why does the staff login ask for a code",
-        "where do i get the sign in code for my staff account"
+        "where do i get the sign in code for my staff account",
+        "nawala ang phone ko paano ako makakapag sign in",
+        "wala na akong authenticator app"
       ],
       "responses": [
         "Ang two-factor sign-in ay required sa staff accounts ng SMART MASIPIT; password lang ang gamit ng resident accounts. I-set up ito sa My profile, sa Two-factor sign-in: i-scan ang QR gamit ang authenticator app (halimbawa Google o Microsoft Authenticator), ilagay ang code, at itabi ang recovery codes. Sa pag-sign in, ilagay ang 6-digit code mula sa app. Maaaring i-check ang Remember this device for 30 days sa sariling device lang; magagamit ang Forget all devices sa My profile. Kapag nawala ang phone, gumamit ng recovery code; kung wala, makipag-ugnayan sa administrator. Huwag ibigay ang code o recovery codes sa chatbot."
@@ -2294,7 +2290,9 @@
         "pano mag download ng data ko",
         "how to close my account on smart masipit",
         "i would like to delete my account",
-        "close account smart masipit"
+        "close account smart masipit",
+        "paano ma-download ang lahat ng data ko sa system",
+        "kopya ng lahat ng personal na impormasyon ko"
       ],
       "responses": [
         "Nasa My profile, sa Data privacy, ang inyong mga karapatan sa ilalim ng Data Privacy Act. Download my data: makakakuha kayo ng file ng inyong account, resident record, household at document requests; hihingin muna ang password. Hindi kasama ang health records; humingi ng kopya sa Barangay Health Center. Close my account: pindutin ang Request to close my account, ilagay ang password (at dahilan kung gusto), at ipadala. Ire-review ito ng barangay administrator, at maaari itong i-cancel habang pending. Kapag naaprubahan, hindi na makakapag-sign in, at buburahin ang email, password, profile photo at ID images. Mananatili sa barangay ang resident record, household, mga naibigay na dokumento at health records bilang opisyal na rekord. Ang ID photos at selfie ng account application ay kusang binubura 6 na buwan matapos itong maaprubahan o ma-reject."
@@ -2375,7 +2373,9 @@
         "wrong amount in a cashbook entry",
         "mali ang halagang na-encode ko sa cashbook",
         "paano itama ang entry na mali ang amount",
-        "how do i fix a wrong amount in the cashbook"
+        "how do i fix a wrong amount in the cashbook",
+        "sino ang may access sa pondo ng barangay",
+        "sino ang nakakakita ng cashbook"
       ],
       "responses": [
         "Ang Barangay Treasurer ang nagtatala ng mga koleksyon (perang natanggap) at disbursement (perang ginastos) ng barangay sa Cashbook ng SMART MASIPIT, kasama ang Official Receipt (OR) number. Ang Treasurer, ang Punong Barangay at ang administrator lang ang nakakakita nito; hindi ito bahagi ng resident account. Para sa bayad ng dokumento, kumpirmahin sa barangay office ang halaga at humingi ng Official Receipt."
@@ -2527,10 +2527,164 @@
         "sino treasurer nyo",
         "paano maglagay ng bagong kagawad",
         "saan idadagdag ang pangalan ng kagawad",
-        "how do i add a new kagawad name"
+        "how do i add a new kagawad name",
+        "magdagdag ng kagawad sa barangay officials",
+        "ilagay ang pangalan ng bagong kagawad"
       ],
       "responses": [
         "Ang mga opisyal ng Barangay Masipit ay ang Punong Barangay (Kapitan), ang mga Kagawad (Sangguniang Barangay Members), ang Barangay Secretary, at ang Barangay Treasurer. Ang pangalan ng Punong Barangay ang nakalagay sa mga dokumentong inilalabas ng barangay, at isang Kagawad ang saksi sa Oath of Undertaking. Makikita sa ibaba ang kasalukuyang nakatala sa SMART MASIPIT, kung mayroon."
+      ]
+    },
+    {
+      "tag": "service_not_offered",
+      "patterns": [
+        "Paano kumuha ng Cedula?",
+        "Requirements para sa business permit",
+        "Permit para sa sari-sari store",
+        "Paano magpablotter?",
+        "May reklamo ako sa barangay",
+        "Kailangan ko ng permit para magbukas ng sari sari store",
+        "Can I apply for a business operating permit here?",
+        "Magkano ang business permit para sa bagong tindahan?",
+        "pwede ba kumuha ng cedula dito",
+        "may cedula ba sa system",
+        "community tax certificate",
+        "saan nakakakuha ng sedula",
+        "paano magpa blotter",
+        "gusto kong mag blotter",
+        "magpapablotter ako",
+        "may kaso ako sa kapitbahay",
+        "magrereklamo ako sa kapitbahay namin",
+        "may away kami ng kapitbahay saan magrereklamo",
+        "paano mag file ng reklamo sa barangay",
+        "file a complaint against my neighbor",
+        "how do i file a barangay complaint",
+        "can i report my neighbor here",
+        "barangay business clearance",
+        "paano kumuha ng barangay clearance para sa negosyo",
+        "business permit sa barangay",
+        "permit para sa maliit na tindahan",
+        "how do i get a business clearance from the barangay",
+        "katarungang pambarangay",
+        "lupon tagapamayapa",
+        "paano mag patawag ng hearing sa barangay"
+      ],
+      "responses": [
+        "Hindi pa kasama sa SMART MASIPIT ang cedula (community tax certificate), blotter o reklamo, at barangay business clearance o permit. Pumunta sa barangay hall para dito. Para sa oras ng opisina at lokasyon, itanong lang sa akin. Kung may tanong kayo para sa barangay staff, pindutin ang \"Itanong sa barangay staff\" sa ilalim ng sagot."
+      ]
+    },
+    {
+      "tag": "document_cancel",
+      "patterns": [
+        "paano i-cancel ang document request",
+        "pwede bang i-cancel ang request",
+        "cancel request",
+        "i-cancel ko na lang ang clearance",
+        "ayoko na ituloy ang request ko",
+        "hindi ko na kailangan ang dokumento",
+        "paano bawiin ang request",
+        "wrong document na-request ko",
+        "nagkamali ako ng pinili na dokumento",
+        "paano burahin ang request ko",
+        "pwede bang i-delete ang document request",
+        "cancel my request",
+        "how to withdraw a document request",
+        "can i delete my request",
+        "i requested the wrong certificate",
+        "doble ang request ko paano tanggalin",
+        "napindot ko ng dalawang beses ang submit",
+        "paano i-undo ang request"
+      ],
+      "responses": [
+        "Hindi pa puwedeng i-cancel ang document request online. Makipag-ugnayan sa barangay office o gamitin ang \"Itanong sa barangay staff\"; kaya ng staff na isara ang request. Kung pickup time lang ang gusto ninyong alisin o palitan, buksan ang request sa My Document Requests at gamitin ang Change pickup time o Remove my pickup time. Kung mali ang na-request, puwede kayong mag-request ulit ng tamang dokumento."
+      ]
+    },
+    {
+      "tag": "document_pickup_representative",
+      "patterns": [
+        "pwede bang iba ang kumuha ng dokumento ko",
+        "pwede ba ipakuha ang clearance",
+        "ipapakuha ko na lang sa asawa ko",
+        "si nanay ang kukuha ng papel ko pwede ba",
+        "hindi ako makakapunta pwede bang representative",
+        "may representative ba sa pag claim",
+        "authorization letter",
+        "kailangan ba ng authorization letter",
+        "sulat ng pahintulot para kumuha ng dokumento",
+        "pwede bang ipa claim sa iba",
+        "can my wife pick up my clearance",
+        "can a family member claim my document",
+        "do i need an authorization letter",
+        "someone else will pick up my document",
+        "proxy pickup",
+        "anong dadalhin ng kukuha para sa akin",
+        "pwede bang ang anak ko ang kumuha ng certificate",
+        "pwede bang ibang miyembro ng pamilya ang mag claim"
+      ],
+      "responses": [
+        "Walang setting sa SMART MASIPIT para magtalaga ng ibang kukuha ng dokumento. Bago pumunta ang ibang tao, itanong muna sa barangay office (o sa \"Itanong sa barangay staff\") kung pinapayagan ito at ano ang kailangang dalhin, halimbawa authorization letter at ID. Hindi ko kayang kumpirmahin ang patakaran ng barangay para dito."
+      ]
+    },
+    {
+      "tag": "account_change_email",
+      "patterns": [
+        "paano palitan ang email",
+        "change email",
+        "palit email",
+        "mali ang email ko",
+        "maling email ang nailagay ko",
+        "typo sa email ko",
+        "bagong email na ang gamit ko",
+        "hindi ko na nagagamit ang dating email ko",
+        "paano i-update ang email address ko",
+        "pwede bang ibang email ang gamitin",
+        "change my email address",
+        "i entered the wrong email",
+        "my email is wrong",
+        "update email on my account",
+        "lumang email pa ang nasa account ko",
+        "saan papalitan ang email sa profile"
+      ],
+      "responses": [
+        "Kung hindi pa verified ang email ninyo (nasa Verify your email page pa kayo), puwede itong palitan doon: pindutin ang \"Wrong email address? Change it\", ilagay ang tamang email, at padadalhan kayo ng bagong code. Kapag verified na ang account, hindi ninyo ito mapapalitan nang mag-isa; makipag-ugnayan sa barangay office o gamitin ang \"Itanong sa barangay staff\"."
+      ]
+    },
+    {
+      "tag": "admin_tools",
+      "patterns": [
+        "paano mag backup",
+        "backup ng database",
+        "saan ang backups",
+        "paano mag back up now",
+        "download backup",
+        "paano i-restore ang backup",
+        "paano magdagdag ng staff",
+        "paano magbigay ng role",
+        "assign role sa staff",
+        "paano gawing treasurer ang user",
+        "paano tanggalin ang role ng staff",
+        "staff roles",
+        "saan ang audit log",
+        "sino ang gumawa ng pagbabago sa system",
+        "listahan ng nag sign in",
+        "failed sign ins",
+        "reset 2fa ng staff",
+        "nawalan ng phone ang secretary hindi maka 2fa",
+        "how do i add a staff member",
+        "how to make a backup",
+        "where is the audit log",
+        "how do i give someone the captain role",
+        "sino ang mga nag sign in ngayong araw",
+        "login history ng mga user",
+        "paano mag assign ng role na secretary",
+        "gawing kagawad ang account ng isang user",
+        "ibigay ang health staff role",
+        "i-reset ang 2fa ng isang staff",
+        "nawala ang cellphone ng staff paano ang two factor niya",
+        "staff lost phone reset two factor"
+      ],
+      "responses": [
+        "Para sa barangay administrator lamang ang Backups, Staff Roles at Audit Log. Kung kailangan ninyo ng tulong sa account o access, makipag-ugnayan sa administrator ng barangay."
       ]
     }
   ]

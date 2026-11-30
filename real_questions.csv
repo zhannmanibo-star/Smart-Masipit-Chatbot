@@ -141,3 +141,16 @@ paano i-cancel ang pickup schedule ko,document_pickup_time
 di ako makakapunta sa pinili kong oras ng pagkuha,document_pickup_time
 can i move my pickup to another day,document_pickup_time
 ilang clearance na ang nailabas ng barangay ngayong taon,census_summary
+saan ako kukuha ng cedula,service_not_offered
+gusto ko magreport ng kapitbahay na maingay,service_not_offered
+pwede bang mag file ng blotter online,service_not_offered
+need ko ng barangay business clearance para sa tindahan,service_not_offered
+gusto ko i-cancel yung request ko kasi hindi ko na kailangan,document_cancel
+mali ang na-request ko pwede bang bawiin,document_cancel
+how do i cancel my document request,document_cancel
+pwede bang kapatid ko ang kumuha ng clearance ko,document_pickup_representative
+may authorization letter ba para sa pag-claim,document_pickup_representative
+can someone else claim my certificate for me,document_pickup_representative
+gusto kong palitan ang email ng account ko,account_change_email
+mali ang email na nailagay ko nung nag register,account_change_email
+how can i update my email address,account_change_email

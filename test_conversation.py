@@ -104,7 +104,7 @@ def main():
     check("staff without that part get the usual answer", health_qr.reply == resident_qr.reply)
     english_staff = engine.get_response("english please", previous=staff_qr.key, staff_areas=["documents"])
     check("staff answer in English", "Start camera" in english_staff.reply)
-    check("unknown staff areas are ignored", engine.get_response("paano gamitin ang qr code", staff_areas=["admin"]).reply == resident_qr.reply)
+    check("unknown staff areas are ignored", engine.get_response("paano gamitin ang qr code", staff_areas=["superuser"]).reply == resident_qr.reply)
     picked = engine.answer_intent("account_pending", "pending", staff_areas=["verification"])
     check("picked topic gives the staff answer", "Account Approval" in picked.reply)
 
@@ -139,7 +139,7 @@ def main():
             check("API: treasurer answer", "Record an entry" in cashbook["reply"])
             inbox = client.post("/chat", json={"message": "paano sagutin ang tanong ng residente", "staff_areas": ["inquiries"]}, headers=headers).json()
             check("API: staff inbox answer", "Resident questions" in inbox["reply"])
-            bad = client.post("/chat", json={"message": "hi", "staff_areas": ["admin"]}, headers=headers)
+            bad = client.post("/chat", json={"message": "hi", "staff_areas": ["superuser"]}, headers=headers)
             check("API: unknown staff area refused", bad.status_code == 422)
             check("API: context is passed on", ctx["context"] == "paano pumili ng pickup time pano kung puno na lahat")
             thanks = client.post("/chat", json={"message": "salamat", "context": "paano pumili ng pickup time"}, headers=headers).json()

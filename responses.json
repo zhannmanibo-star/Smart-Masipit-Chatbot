@@ -160,5 +160,20 @@
   ],
   "barangay_officials": [
     "Ang mga opisyal ng Barangay Masipit ay ang Punong Barangay (Kapitan), ang mga Kagawad (Sangguniang Barangay Members), ang Barangay Secretary, at ang Barangay Treasurer. Ang pangalan ng Punong Barangay ang nakalagay sa mga dokumentong inilalabas ng barangay, at isang Kagawad ang saksi sa Oath of Undertaking. Makikita sa ibaba ang kasalukuyang nakatala sa SMART MASIPIT, kung mayroon."
+  ],
+  "service_not_offered": [
+    "Hindi pa kasama sa SMART MASIPIT ang cedula (community tax certificate), blotter o reklamo, at barangay business clearance o permit. Pumunta sa barangay hall para dito. Para sa oras ng opisina at lokasyon, itanong lang sa akin. Kung may tanong kayo para sa barangay staff, pindutin ang \"Itanong sa barangay staff\" sa ilalim ng sagot."
+  ],
+  "document_cancel": [
+    "Hindi pa puwedeng i-cancel ang document request online. Makipag-ugnayan sa barangay office o gamitin ang \"Itanong sa barangay staff\"; kaya ng staff na isara ang request. Kung pickup time lang ang gusto ninyong alisin o palitan, buksan ang request sa My Document Requests at gamitin ang Change pickup time o Remove my pickup time. Kung mali ang na-request, puwede kayong mag-request ulit ng tamang dokumento."
+  ],
+  "document_pickup_representative": [
+    "Walang setting sa SMART MASIPIT para magtalaga ng ibang kukuha ng dokumento. Bago pumunta ang ibang tao, itanong muna sa barangay office (o sa \"Itanong sa barangay staff\") kung pinapayagan ito at ano ang kailangang dalhin, halimbawa authorization letter at ID. Hindi ko kayang kumpirmahin ang patakaran ng barangay para dito."
+  ],
+  "account_change_email": [
+    "Kung hindi pa verified ang email ninyo (nasa Verify your email page pa kayo), puwede itong palitan doon: pindutin ang \"Wrong email address? Change it\", ilagay ang tamang email, at padadalhan kayo ng bagong code. Kapag verified na ang account, hindi ninyo ito mapapalitan nang mag-isa; makipag-ugnayan sa barangay office o gamitin ang \"Itanong sa barangay staff\"."
+  ],
+  "admin_tools": [
+    "Para sa barangay administrator lamang ang Backups, Staff Roles at Audit Log. Kung kailangan ninyo ng tulong sa account o access, makipag-ugnayan sa administrator ng barangay."
   ]
 }

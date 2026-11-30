@@ -62,6 +62,45 @@ ENGLISH_RESPONSES = {
         "in as a resident, your open requests are shown below this answer."
     ),
 
+    "service_not_offered": (
+        "SMART MASIPIT does not include the cedula (community tax "
+        "certificate), blotter or complaints, or the barangay business "
+        "clearance or permit yet. Please go to the barangay hall for these. "
+        "Ask me for the office hours and location. For a question for the "
+        "barangay staff, press \"Ask barangay staff\" below the answer."
+    ),
+
+    "document_cancel": (
+        "A document request cannot be cancelled online yet. Contact the "
+        "barangay office or use \"Ask barangay staff\"; staff can close the "
+        "request. To remove or change only the pickup time, open the request "
+        "in My Document Requests and use Change pickup time or Remove my "
+        "pickup time. If you requested the wrong document, you can request "
+        "the right one."
+    ),
+
+    "document_pickup_representative": (
+        "SMART MASIPIT has no setting for naming someone else to claim your "
+        "document. Before someone else goes, ask the barangay office (or use "
+        "\"Ask barangay staff\") whether it is allowed and what they must "
+        "bring, for example an authorization letter and IDs. I cannot confirm "
+        "the barangay's rule on this."
+    ),
+
+    "account_change_email": (
+        "If your email is not verified yet (you are still on the Verify your "
+        "email page), you can change it there: press \"Wrong email address? "
+        "Change it\", enter the right email, and a new code is sent. Once the "
+        "account is verified, you cannot change it yourself; contact the "
+        "barangay office or use \"Ask barangay staff\"."
+    ),
+
+    "admin_tools": (
+        "Backups, Staff Roles and the Audit Log are for the barangay "
+        "administrator only. For help with your account or access, contact "
+        "the barangay administrator."
+    ),
+
     "payment_info": (
         "SMART MASIPIT currently has no online payment feature. "
         "I cannot confirm the exact fee or exemption for each "

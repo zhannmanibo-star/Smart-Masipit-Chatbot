@@ -345,6 +345,31 @@ STAFF_RESPONSES = {
     },
 }
 
+STAFF_RESPONSES["admin_tools"] = {
+    "fil": (
+        "Nasa Administration sa menu ang tatlo. Backups: pindutin ang Back up now para "
+        "gumawa ng kopya ngayon (may awtomatiko rin araw-araw); hihingin ulit ang "
+        "password bago ang Download, at 🔒 encrypted ito kapag may BACKUP_KEY. Staff "
+        "Roles: hanapin ang approved na account sa Assign a role at piliin ang role; "
+        "Remove role para tanggalin, at Reset 2FA kapag nawalan ng phone ang staff "
+        "(magse-set up sila ulit sa susunod na sign-in). Audit Log: makikita kung sino "
+        "ang gumawa ng ano at kailan, kasama ang sign-ins at failed sign-ins; may filter "
+        "at Download CSV. Ang pag-restore ng backup ay ginagawa sa laptop gamit ang "
+        "php artisan db:restore (nasa Backups page ang mga hakbang)."
+    ),
+    "en": (
+        "All three are under Administration in the menu. Backups: press Back up now to "
+        "make a copy now (one is also made automatically each day); the password is "
+        "asked again before Download, and the file is 🔒 encrypted when BACKUP_KEY is "
+        "set. Staff Roles: find the approved account under Assign a role and choose the "
+        "role; Remove role takes it away, and Reset 2FA is for staff who lost their "
+        "phone (they set it up again at the next sign-in). Audit Log: who did what and "
+        "when, including sign-ins and failed sign-ins, with filters and Download CSV. "
+        "Restoring a backup is done on a laptop with php artisan db:restore (the steps "
+        "are on the Backups page)."
+    ),
+}
+
 # Which part of the system each staff answer is about. The staff answer is
 # used only when SMART MASIPIT says the user can work in that part; others
 # (for example health staff asking about document processing) get the
@@ -375,6 +400,7 @@ STAFF_AREAS = {
     "health_maternal": "health",
     "health_privacy_access": "health",
     "census_summary": "reports",
+    "admin_tools": "admin",
 }
 
 KNOWN_AREAS = frozenset(STAFF_AREAS.values())

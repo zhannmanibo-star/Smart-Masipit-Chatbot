@@ -61,3 +61,8 @@ saan makikita ang reports ng barangay,census_summary
 ilang clearance ang na-release ngayong buwan,census_summary
 paano i-download ang report sa excel,census_summary
 how many residents are registered,census_summary
+paano gumawa ng backup ng system,admin_tools
+saan ko makikita kung sino ang nag login,admin_tools
+paano gawing secretary ang isang account,admin_tools
+paano i-reset ang two factor ng staff na nawalan ng phone,admin_tools
+paano i-download ang backup,admin_tools
