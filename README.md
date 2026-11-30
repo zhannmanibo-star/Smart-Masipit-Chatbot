@@ -137,17 +137,21 @@ be compared fairly.
 | `test_followups.py` | Short follow-ups ("magkano naman?") alone and with the previous question |
 | `test_conversation.py` | Rules, language switch, the API (key, validation, staff answers) |
 | `train.py` / `evaluate_assistant.py` | Cross-validation of the model, and of the whole assistant with suggestions |
+| `confusion_report.py` | Which topics the model mixes up most, with example questions → `confusion_report.csv` |
+| `review_feedback.py` | Turns the Assistant Feedback CSV from SMART MASIPIT into a list for a person to label |
 
-Targets and results (November 30, 2026, evening; 216 resident and 79 staff test questions):
+Targets and results (November 30, 2026, night; 242 resident and 85 staff test questions):
 
 | Measure | Target | Residents | Staff |
 |---|---|---|---|
-| Wrong answer (answered with confidence but wrong) | ≤ 5% | 0% | 0% |
-| Right answer or right suggestion | ≥ 90% | 99.5% | 98.7% |
-| Right answer directly | ≥ 80% | 83.1% | 87.3% |
-| Not answered | ≤ 5% | 0.5% | 1.3% |
-| Out-of-scope questions refused | ≥ 95% | 100% | — |
+| Wrong answer (answered with confidence but wrong) | ≤ 5% | 0.4% | 0% |
+| Right answer or right suggestion | ≥ 90% | 99.6% | 98.8% |
+| Right answer directly | ≥ 80% | 83.3% | 83.5% |
+| Not answered | ≤ 5% | 0.4% | 1.2% |
+| Out-of-scope questions refused | ≥ 95% | 92.9% (13 of 14) | — |
 
+The one wrong answer is "dito ba magbabayad ng amilyar" (real property tax is
+paid to the municipality, but the model answers with document fees).
 These test questions were written by the developers, so real use will score
 lower. After deployment, measure real use in SMART MASIPIT (Administration →
 Assistant Feedback): 👍 rate ≥ 80% and not answered ≤ 10%.

@@ -136,7 +136,7 @@ question,expected
 "sino po ang secretary ng barangay natin",barangay_officials
 "sino po yung treasurer ng masipit",barangay_officials
 "who is our barangay secretary",barangay_officials
-"ano ang kaya mong gawin",chatbot_capabilities
+"anu-ano ang kaya mong itulong sa akin",chatbot_capabilities
 paano i-cancel ang pickup schedule ko,document_pickup_time
 di ako makakapunta sa pinili kong oras ng pagkuha,document_pickup_time
 can i move my pickup to another day,document_pickup_time
@@ -215,3 +215,29 @@ cedula,service_not_offered
 captain,barangay_officials
 cno ang kapitan d2,barangay_officials
 tulog b ang bot,assistant_sleeping
+sino ang pwedeng tumingin ng health record ko,health_privacy_access
+nakikita ba ng kapitbahay ko ang check up ko,health_privacy_access
+safe ba yung medical records ko,health_privacy_access
+magkano ang load ng globe,out_of_scope
+magkano ang kilo ng manok sa palengke,out_of_scope
+dito ba magbabayad ng amilyar,out_of_scope
+magkano ang barangay clearance,payment_info
+paano i-download lahat ng info ko,privacy_my_data
+gusto ko ng kopya ng data ko sa system,privacy_my_data
+protektado ba ang personal info ko dito,data_privacy
+saan pipili ng araw ng pagkuha,document_pickup_time
+paano ako makakakuha ng pickup slot,document_pickup_time
+ano dadalhin ko pag kukunin na ang certificate,document_pickup
+ikaw ba ay totoong tao,chatbot_capabilities
+gusto kong makausap ang staff mismo,ask_barangay_staff
+anong paborito mong pagkain,out_of_scope
+kakapanganak ko lang paano isama si baby sa household,census_household_update
+ayaw ko nang ituloy yung clearance na ni-request ko,document_cancel
+paano ko babawiin ang na-submit kong request,document_cancel
+nagkamali ako ng napiling dokumento,document_cancel
+anong ibang serbisyo ng smart masipit maliban sa certificate,system_overview
+anong mga dokumento ang pwede i-request,document_list
+pwede ko bang i-send dito ang selfie ko para sa verification,chatbot_capabilities
+paano kumuha ng business permit sa barangay,service_not_offered
+how do i get a business clearance,service_not_offered
+pano mag renew ng mayor's permit,out_of_scope

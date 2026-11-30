@@ -78,3 +78,9 @@ backup,admin_tools
 audit log,admin_tools
 register patient,health_patient_record
 reports,census_summary
+may audit ba kung sino tumingin sa patient record,health_privacy_access
+paano mag-add ng bagong pasyente,health_patient_record
+nasira ang phone ng health worker hindi maka-login sa 2fa,admin_tools
+paano palitan ang status sa ready for release,document_request_process
+listahan ng mga kukuha ng dokumento ngayong araw,document_pickup
+paano tingnan ang mga pickup na naka-schedule bukas,document_pickup
