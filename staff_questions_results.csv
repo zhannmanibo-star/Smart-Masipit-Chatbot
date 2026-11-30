@@ -1,80 +1,80 @@
 ﻿question,expected,got,confidence,suggestions,outcome
-paano mag scan ng qr ng residente,document_qr_code,document_qr_code,0.94,,right
-saan ko i-scan ang qr code ng request,document_qr_code,document_qr_code,0.98,,right
-hindi mabasa ng camera ang qr ano gagawin,document_qr_code,document_qr_code,0.48,,right
-how do i scan a resident qr,document_qr_code,document_qr_code,0.96,,right
-paano makita lahat ng pending na request,document_status,document_status,0.74,,right
-ilan na ang request na naghihintay,document_status,document_status,0.72,,right
-where do i see submitted requests,document_status,document_status,0.45,,right
-paano i-approve ang document request,document_request_process,document_request_process,0.93,,right
-paano reject request,document_request_process,document_request_process,0.75,,right
-paano mag release ng dokumento,document_request_process,document_request_process,0.52,,right
-paano i-mark na ready for release,document_request_process,document_request_process,0.75,,right
-how do i approve a certificate request,document_request_process,document_request_process,0.86,,right
-paano i-record na nakuha na ang dokumento,document_pickup,document_pickup,0.65,,right
-sino ang kukuha ng dokumento ngayon,document_pickup,document_pickup,0.78,,right
-saan makikita ang mga pickup ngayong araw,document_pickup,unknown,0.30,document_pickup | document_pickup_time,suggested
-paano mag encode ng walk in,document_walk_in,document_walk_in,0.92,,right
-may residente dito sa hall gusto mag request,document_walk_in,document_walk_in,0.54,,right
-how to create a walk-in request,document_walk_in,document_walk_in,0.79,,right
-paano baguhin ang oras ng pickup,document_pickup_time,document_pickup_time,0.88,,right
-paano isara ang pickup sa holiday,document_pickup_time,document_pickup_time,0.68,,right
+paano mag scan ng qr ng residente,document_qr_code,document_qr_code,0.97,,right
+saan ko i-scan ang qr code ng request,document_qr_code,document_qr_code,0.99,,right
+hindi mabasa ng camera ang qr ano gagawin,document_qr_code,document_qr_code,0.64,,right
+how do i scan a resident qr,document_qr_code,document_qr_code,0.98,,right
+paano makita lahat ng pending na request,document_status,document_status,0.84,,right
+ilan na ang request na naghihintay,document_status,document_status,0.78,,right
+where do i see submitted requests,document_status,unknown,0.47,document_status,suggested
+paano i-approve ang document request,document_request_process,document_request_process,0.97,,right
+paano reject request,document_request_process,document_request_process,0.89,,right
+paano mag release ng dokumento,document_request_process,document_request_process,0.71,,right
+paano i-mark na ready for release,document_request_process,document_request_process,0.82,,right
+how do i approve a certificate request,document_request_process,document_request_process,0.93,,right
+paano i-record na nakuha na ang dokumento,document_pickup,document_pickup,0.81,,right
+sino ang kukuha ng dokumento ngayon,document_pickup,document_pickup,0.85,,right
+saan makikita ang mga pickup ngayong araw,document_pickup,unknown,0.33,document_pickup_time | document_pickup,suggested
+paano mag encode ng walk in,document_walk_in,document_walk_in,0.97,,right
+may residente dito sa hall gusto mag request,document_walk_in,unknown,0.48,document_walk_in | document_request_process,suggested
+how to create a walk-in request,document_walk_in,document_walk_in,0.82,,right
+paano baguhin ang oras ng pickup,document_pickup_time,document_pickup_time,0.92,,right
+paano isara ang pickup sa holiday,document_pickup_time,document_pickup_time,0.75,,right
 ilang tao kada slot ng pickup,document_pickup_time,document_pickup_time,0.94,,right
-paano mag approve ng bagong account,account_pending,account_pending,0.94,,right
-saan makikita ang mga nag register,account_pending,unknown,0.22,account_pending,suggested
-paano i-reject ang account na malabo ang id,account_identity_verification,account_identity_verification,0.52,,right
-paano i-check ang selfie at valid id ng applicant,account_identity_verification,account_identity_verification,0.97,,right
-paano mag post ng announcement,barangay_announcements,barangay_announcements,0.97,,right
-paano maglagay ng anunsyo sa landing page,barangay_announcements,barangay_announcements,0.73,,right
-how do i post a notice for residents,barangay_announcements,unknown,0.10,,not answered
-paano magdagdag ng event,barangay_events,unknown,0.30,barangay_events,suggested
+paano mag approve ng bagong account,account_pending,account_pending,0.93,,right
+saan makikita ang mga nag register,account_pending,unknown,0.27,account_pending,suggested
+paano i-reject ang account na malabo ang id,account_identity_verification,account_identity_verification,0.72,,right
+paano i-check ang selfie at valid id ng applicant,account_identity_verification,account_identity_verification,0.99,,right
+paano mag post ng announcement,barangay_announcements,barangay_announcements,0.98,,right
+paano maglagay ng anunsyo sa landing page,barangay_announcements,barangay_announcements,0.83,,right
+how do i post a notice for residents,barangay_announcements,unknown,0.17,barangay_announcements,suggested
+paano magdagdag ng event,barangay_events,barangay_events,0.67,,right
 paano maglagay ng activity sa calendar,barangay_events,barangay_events,0.97,,right
-how to add an event to the calendar,barangay_events,barangay_events,0.96,,right
-paano gumawa ng bagong household,census_household_update,census_household_update,0.86,,right
+how to add an event to the calendar,barangay_events,barangay_events,0.98,,right
+paano gumawa ng bagong household,census_household_update,census_household_update,0.91,,right
 paano ilipat ang member sa ibang household,census_household_update,census_household_update,0.99,,right
-paano palitan ang head ng household,census_household_update,census_household_update,0.97,,right
-paano magdagdag ng bagong residente sa registry,census_registration,census_registration,0.95,,right
-paano mag encode ng resident record,census_registration,census_registration,0.77,,right
-paano mag record ng ayuda,aid_programs,aid_programs,0.91,,right
-paano gumawa ng programa ng relief,aid_programs,aid_programs,0.67,,right
-paano i-undo ang ayuda na mali ang household,aid_programs,aid_programs,0.71,,right
-how do i record relief distribution,aid_programs,aid_programs,0.61,,right
-paano ako makakatanggap ng notif pag may bagong request,notifications,notifications,0.95,,right
-i want alerts on my phone for new accounts to verify,notifications,notifications,0.79,,right
-paano mag lagay ng bagong collection sa cashbook,treasury,treasury,0.96,,right
-nagkamali ako ng amount sa entry pano ayusin,treasury,unknown,0.31,treasury | account_login_locked,suggested
-how do i add a disbursement,treasury,treasury,0.66,,right
-saan ko makikita yung mga oath na ako ang saksi,witnessed_documents,witnessed_documents,0.88,,right
-kagawad po ako saan ko makikita ang witnessed,witnessed_documents,witnessed_documents,0.97,,right
-saan ko sasagutin ang mga tanong ng residente,ask_barangay_staff,ask_barangay_staff,0.74,,right
-paano mag reply sa tanong ng residente,ask_barangay_staff,ask_barangay_staff,0.51,,right
-saan ilalagay ang pangalan ng kapitan para sa clearance,barangay_officials,barangay_officials,0.66,,right
-paano idagdag ang bagong kagawad sa listahan,barangay_officials,barangay_officials,0.42,,right
-paano magdagdag ng bagong patient,health_patient_record,unknown,0.32,health_patient_record | census_registration,suggested
-walang resident record ang pasyente paano siya i-register,health_patient_record,health_patient_record,0.73,,right
-paano mag record ng consultation ng pasyente,health_consultation_history,health_consultation_history,0.59,,right
-paano itama ang maling entry sa consultation,health_consultation_history,health_consultation_history,0.79,,right
-saan ilalagay ang bakuna na ibinigay sa bata,health_immunization_record,health_immunization_record,0.48,,right
-paano gumawa ng maternal record para sa buntis,health_maternal,health_maternal,0.97,,right
-saan makikita kung sino ang nagbukas ng record ng pasyente,health_privacy_access,health_privacy_access,0.50,,right
-saan makikita ang reports ng barangay,census_summary,census_summary,0.83,,right
-ilang clearance ang na-release ngayong buwan,census_summary,census_summary,0.60,,right
-paano i-download ang report sa excel,census_summary,census_summary,0.41,,right
-how many residents are registered,census_summary,census_summary,0.61,,right
-paano gumawa ng backup ng system,admin_tools,admin_tools,0.87,,right
-saan ko makikita kung sino ang nag login,admin_tools,unknown,0.16,data_privacy | account_login_locked,not answered
-paano gawing secretary ang isang account,admin_tools,unknown,0.34,admin_tools | account_pending,suggested
-paano i-reset ang two factor ng staff na nawalan ng phone,admin_tools,admin_tools,0.73,,right
-paano i-download ang backup,admin_tools,admin_tools,0.59,,right
+paano palitan ang head ng household,census_household_update,census_household_update,0.99,,right
+paano magdagdag ng bagong residente sa registry,census_registration,census_registration,0.99,,right
+paano mag encode ng resident record,census_registration,census_registration,0.80,,right
+paano mag record ng ayuda,aid_programs,aid_programs,0.94,,right
+paano gumawa ng programa ng relief,aid_programs,aid_programs,0.72,,right
+paano i-undo ang ayuda na mali ang household,aid_programs,aid_programs,0.84,,right
+how do i record relief distribution,aid_programs,aid_programs,0.68,,right
+paano ako makakatanggap ng notif pag may bagong request,notifications,notifications,0.98,,right
+i want alerts on my phone for new accounts to verify,notifications,notifications,0.91,,right
+paano mag lagay ng bagong collection sa cashbook,treasury,treasury,0.99,,right
+nagkamali ako ng amount sa entry pano ayusin,treasury,unknown,0.43,treasury | census_duplicate_check,suggested
+how do i add a disbursement,treasury,treasury,0.72,,right
+saan ko makikita yung mga oath na ako ang saksi,witnessed_documents,witnessed_documents,0.94,,right
+kagawad po ako saan ko makikita ang witnessed,witnessed_documents,witnessed_documents,0.98,,right
+saan ko sasagutin ang mga tanong ng residente,ask_barangay_staff,ask_barangay_staff,0.79,,right
+paano mag reply sa tanong ng residente,ask_barangay_staff,ask_barangay_staff,0.79,,right
+saan ilalagay ang pangalan ng kapitan para sa clearance,barangay_officials,barangay_officials,0.71,,right
+paano idagdag ang bagong kagawad sa listahan,barangay_officials,unknown,0.46,barangay_officials | census_household_update,suggested
+paano magdagdag ng bagong patient,health_patient_record,health_patient_record,0.64,,right
+walang resident record ang pasyente paano siya i-register,health_patient_record,health_patient_record,0.74,,right
+paano mag record ng consultation ng pasyente,health_consultation_history,health_consultation_history,0.66,,right
+paano itama ang maling entry sa consultation,health_consultation_history,health_consultation_history,0.80,,right
+saan ilalagay ang bakuna na ibinigay sa bata,health_immunization_record,health_immunization_record,0.74,,right
+paano gumawa ng maternal record para sa buntis,health_maternal,health_maternal,0.99,,right
+saan makikita kung sino ang nagbukas ng record ng pasyente,health_privacy_access,unknown,0.54,health_privacy_access | health_patient_record,suggested
+saan makikita ang reports ng barangay,census_summary,census_summary,0.88,,right
+ilang clearance ang na-release ngayong buwan,census_summary,census_summary,0.67,,right
+paano i-download ang report sa excel,census_summary,census_summary,0.63,,right
+how many residents are registered,census_summary,census_summary,0.85,,right
+paano gumawa ng backup ng system,admin_tools,admin_tools,0.95,,right
+saan ko makikita kung sino ang nag login,admin_tools,unknown,0.15,data_privacy | account_login_locked,not answered
+paano gawing secretary ang isang account,admin_tools,unknown,0.46,admin_tools | account_pending,suggested
+paano i-reset ang two factor ng staff na nawalan ng phone,admin_tools,admin_tools,0.87,,right
+paano i-download ang backup,admin_tools,admin_tools,0.82,,right
 scan qr,document_qr_code,document_qr_code,1.00,,right
-pending requests,document_status,document_status,0.90,,right
-reject request,document_request_process,document_status,0.49,,wrong answer
-pickup settings,document_pickup_time,document_pickup_time,0.83,,right
-add resident,census_registration,census_registration,0.57,,right
-duplicate na resident,census_duplicate_check,census_duplicate_check,0.94,,right
+pending requests,document_status,document_status,0.92,,right
+reject request,document_request_process,document_request_process,0.68,,right
+pickup settings,document_pickup_time,document_pickup_time,0.86,,right
+add resident,census_registration,census_registration,0.71,,right
+duplicate na resident,census_duplicate_check,census_duplicate_check,0.96,,right
 approve account,account_pending,account_pending,0.97,,right
-cashbook,treasury,treasury,0.94,,right
-backup,admin_tools,admin_tools,0.94,,right
-audit log,admin_tools,admin_tools,0.84,,right
-register patient,health_patient_record,health_patient_record,0.98,,right
-reports,census_summary,census_summary,0.97,,right
+cashbook,treasury,treasury,0.98,,right
+backup,admin_tools,admin_tools,0.98,,right
+audit log,admin_tools,admin_tools,0.91,,right
+register patient,health_patient_record,health_patient_record,0.99,,right
+reports,census_summary,census_summary,0.96,,right

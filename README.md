@@ -7,7 +7,10 @@ Filipino, English and Taglish.
 It is a small FastAPI service with a scikit-learn model (TF-IDF + logistic
 regression) that picks the **topic** of a question and returns that topic's
 written answer. It does not write new text, and it never sees names, accounts
-or records. SMART MASIPIT (Laravel) calls it and adds the live details under
+or records. The model reads letter pieces (so typos and text-speak still match)
+and whole words. It answers only when at least 58% sure (`THRESHOLD` in
+`chatbot_engine.py`); below that it shows up to three topic buttons, and for a
+short unclear message it asks back what the question is about. SMART MASIPIT (Laravel) calls it and adds the live details under
 the answer (the user's own requests, ayuda, events, officials).
 
 ```
@@ -135,14 +138,14 @@ be compared fairly.
 | `test_conversation.py` | Rules, language switch, the API (key, validation, staff answers) |
 | `train.py` / `evaluate_assistant.py` | Cross-validation of the model, and of the whole assistant with suggestions |
 
-Targets and results (November 30, 2026; 216 resident and 79 staff test questions):
+Targets and results (November 30, 2026, evening; 216 resident and 79 staff test questions):
 
 | Measure | Target | Residents | Staff |
 |---|---|---|---|
-| Wrong answer (answered with confidence but wrong) | ≤ 5% | 0.5% (1) | 1.3% (1) |
-| Right answer or right suggestion | ≥ 90% | 99.0% | 96.2% |
-| Right answer directly | ≥ 80% | 89.4% | 88.6% |
-| Not answered | ≤ 5% | 0.5% | 2.5% |
+| Wrong answer (answered with confidence but wrong) | ≤ 5% | 0% | 0% |
+| Right answer or right suggestion | ≥ 90% | 99.5% | 98.7% |
+| Right answer directly | ≥ 80% | 83.1% | 87.3% |
+| Not answered | ≤ 5% | 0.5% | 1.3% |
 | Out-of-scope questions refused | ≥ 95% | 100% | — |
 
 These test questions were written by the developers, so real use will score

@@ -7,7 +7,9 @@ import joblib
 
 
 BASE_DIR = Path(__file__).resolve().parent
-THRESHOLD = 0.40
+# Answer directly only from this confidence; below it, offer topics as buttons.
+# Raised from 0.40 when whole words were added to the model (see train.py).
+THRESHOLD = 0.58
 MAX_MESSAGE_LENGTH = 500
 
 FALLBACK = (
@@ -16,6 +18,15 @@ FALLBACK = (
     "Para sa fees, requirements, at schedules, "
     "makipag-ugnayan sa barangay office."
 )
+
+# Asked back for a short, unclear message, with up to three topic buttons:
+# the closest topics first, then these general ones.
+CLARIFY = (
+    "Tungkol saan po ang tanong ninyo? Pumili sa ibaba, o isulat nang mas "
+    "buo, halimbawa: \"Magkano ang barangay clearance?\""
+)
+CLARIFY_SUGGESTIONS = 3
+CLARIFY_DEFAULTS = ("document_list", "account_access", "chatbot_capabilities")
 
 SYSTEM_OVERVIEW = " ".join("""
 Ang SMART MASIPIT ay isang web-based information system para sa Barangay
@@ -499,8 +510,9 @@ class BaseChatbotEngine:
         except (OSError, ValueError, AttributeError):
             self.vocabulary = None  # no check: suggestions as before
 
-    def suggest(self, probabilities) -> tuple[str, ...]:
+    def suggest(self, probabilities, limit: int = None) -> tuple[str, ...]:
         """The closest in-scope topics, offered when the model is unsure."""
+        limit = limit or MAX_SUGGESTIONS
         order = probabilities.argsort()[::-1]
         picks = []
 
@@ -515,7 +527,7 @@ class BaseChatbotEngine:
 
             picks.append(label)
 
-            if len(picks) == MAX_SUGGESTIONS:
+            if len(picks) == limit:
                 break
 
         return tuple(picks)
@@ -590,6 +602,23 @@ class BaseChatbotEngine:
                 intent="unknown",
                 confidence=confidence,
                 source="model:not_understood",
+            )
+
+        if confidence < THRESHOLD and looks_like_followup(message):
+            # A short, unclear message with nothing before it ("saan ko
+            # makikita", "magkano"): ask what it is about, with buttons.
+            picks = list(self.suggest(probabilities, CLARIFY_SUGGESTIONS))
+            for tag in CLARIFY_DEFAULTS:
+                if len(picks) >= CLARIFY_SUGGESTIONS:
+                    break
+                if tag not in picks:
+                    picks.append(tag)
+            return ChatResult(
+                reply=CLARIFY,
+                intent="unknown",
+                confidence=confidence,
+                source="model:clarify",
+                suggestions=tuple(picks),
             )
 
         if confidence < THRESHOLD:
@@ -844,6 +873,8 @@ class ChatbotEngine(BaseChatbotEngine):
     def answer_key(result: ChatResult) -> str:
         if result.source in {"model:fallback", "model:out_of_scope"}:
             key = "fallback"
+        elif result.source == "model:clarify":
+            key = "clarify"
         elif result.source == "model:not_understood":
             key = "not_understood"
         elif result.source.startswith("rule:") and result.source != "rule:smalltalk":
@@ -880,6 +911,9 @@ class ChatbotEngine(BaseChatbotEngine):
 
         if main == "not_understood":
             return ENGLISH_SPECIAL["not_understood"] if lang == "en" else NOT_UNDERSTOOD
+
+        if main == "clarify":
+            return ENGLISH_SPECIAL["clarify"] if lang == "en" else CLARIFY
 
         raise ValueError("Unknown answer.")
 

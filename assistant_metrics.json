@@ -1,13 +1,13 @@
 {
   "evaluation": "three-fold cross-validation, repeated on five splits",
-  "threshold": 0.4,
+  "threshold": 0.58,
   "max_suggestions": 2,
   "min_suggestion_probability": 0.1,
-  "model_only_answered_right": 0.5718470301057771,
-  "answered_right_directly": 0.5777054515866558,
-  "answered_right_or_suggested": 0.8302685109845402,
-  "wrong_direct_answers": 150.2,
-  "out_of_scope_answered": 0.12727272727272726,
+  "model_only_answered_right": 0.49926769731489024,
+  "answered_right_directly": 0.5053702196908055,
+  "answered_right_or_suggested": 0.8546786004882018,
+  "wrong_direct_answers": 85.2,
+  "out_of_scope_answered": 0.12323232323232322,
   "python_version": "3.13.18",
   "sklearn_version": "1.9.1"
 }

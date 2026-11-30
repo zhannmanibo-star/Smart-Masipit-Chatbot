@@ -511,6 +511,10 @@ ENGLISH_RESPONSES = {
 
 
 ENGLISH_SPECIAL = {
+    "clarify": (
+        "What is your question about? Choose below, or write it out in "
+        "full, for example: \"How much is a barangay clearance?\""
+    ),
     "not_understood": (
         "Sorry, I did not understand the message. Try asking a full "
         "question, for example: \"How do I get a barangay clearance?\" or "

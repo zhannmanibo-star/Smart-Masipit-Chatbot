@@ -39,7 +39,7 @@ def main():
         check(f"'{text}' is a normal question", language_request(text) is None)
 
     # Tagalog question, then "english please": same answer in English.
-    first = engine.get_response("paano kunin ang barangay clearance")
+    first = engine.get_response("paano kumuha ng barangay clearance")
     check("first answer is in Tagalog", first.lang == "fil" and first.intent == "document_clearance")
     again = engine.get_response("english please", previous=first.key)
     check("english please repeats the same topic", again.intent == "document_clearance")
@@ -120,7 +120,7 @@ def main():
         import api
         headers = {"x-api-key": os.environ["CHATBOT_API_KEY"]}
         with TestClient(api.app) as client:
-            one = client.post("/chat", json={"message": "paano kunin ang barangay clearance"}, headers=headers).json()
+            one = client.post("/chat", json={"message": "paano kumuha ng barangay clearance"}, headers=headers).json()
             two = client.post("/chat", json={"message": "english please", "previous": one["answer_key"]}, headers=headers).json()
             check("API: english please", two["lang"] == "en" and two["chosen_lang"] == "en" and two["intent"] == "document_clearance")
             three = client.post("/chat", json={"message": "kailan ang bakuna", "lang": "en"}, headers=headers).json()
@@ -129,7 +129,7 @@ def main():
             check("API: invalid previous refused", bad.status_code == 422)
             bad = client.post("/chat", json={"message": "hi", "lang": "es"}, headers=headers)
             check("API: invalid language refused", bad.status_code == 422)
-            old = client.post("/chat", json={"message": "paano kunin ang barangay clearance"}, headers=headers)
+            old = client.post("/chat", json={"message": "paano kumuha ng barangay clearance"}, headers=headers)
             check("API: old clients still work", old.status_code == 200)
             ctx = client.post("/chat", json={"message": "pano kung puno na lahat", "context": "paano pumili ng pickup time"}, headers=headers).json()
             check("API: context is used", ctx["intent"] == "document_pickup_time")

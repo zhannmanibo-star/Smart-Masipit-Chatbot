@@ -23,7 +23,7 @@ from sklearn.metrics import (
     f1_score,
 )
 from sklearn.model_selection import StratifiedKFold
-from sklearn.pipeline import make_pipeline
+from sklearn.pipeline import FeatureUnion, make_pipeline
 
 from chatbot_engine import normalize_text
 
@@ -37,6 +37,26 @@ RANDOM_STATE = 42
 
 def duplicate_key(text):
     return " ".join(text.lower().split()).strip(" ?!.,")
+
+
+def build_model():
+    """
+    Letter pieces (1-4 letters, so typos and text-speak still match) together
+    with whole words, then logistic regression. Whole words made the model
+    surer of itself, so chatbot_engine.THRESHOLD was raised with it
+    (November 30, 2026: fewer wrong answers, more "did you mean" buttons).
+    """
+    return make_pipeline(
+        FeatureUnion([
+            ("letters", TfidfVectorizer(analyzer="char_wb", ngram_range=(1, 4), sublinear_tf=True)),
+            ("words", TfidfVectorizer(analyzer="word", ngram_range=(1, 1), sublinear_tf=True)),
+        ]),
+        LogisticRegression(
+            C=10,
+            max_iter=2000,
+            random_state=RANDOM_STATE,
+        ),
+    )
 
 
 def load_dataset():
@@ -139,17 +159,7 @@ def main():
     print(frame["label"].value_counts().to_string())
     print()
 
-    model = make_pipeline(
-        TfidfVectorizer(
-            analyzer="char_wb",
-            ngram_range=(2, 4),
-        ),
-        LogisticRegression(
-            C=10,
-            max_iter=2000,
-            random_state=RANDOM_STATE,
-        ),
-    )
+    model = build_model()
 
     texts = frame["text"].to_numpy()
     targets = frame["label"].to_numpy()

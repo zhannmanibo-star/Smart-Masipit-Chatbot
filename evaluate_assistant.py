@@ -31,7 +31,7 @@ from chatbot_engine import (
     is_meaningful,
     smalltalk_response,
 )
-from train import load_dataset
+from train import build_model, load_dataset
 
 BASE = Path(__file__).resolve().parent
 SEEDS = range(5)
@@ -39,10 +39,7 @@ SEEDS = range(5)
 
 def model():
     # Same model as train.py.
-    return make_pipeline(
-        TfidfVectorizer(analyzer="char_wb", ngram_range=(2, 4)),
-        LogisticRegression(C=10, max_iter=2000, random_state=42),
-    )
+    return build_model()
 
 
 def evaluate(texts, targets, seed):
