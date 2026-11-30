@@ -3,13 +3,11 @@
 
 ENGLISH_RESPONSES = {
     "greeting": (
-        "Good day! I am the SMART MASIPIT Virtual Assistant. I can help "
-        "with account registration and verification, document requests and "
-        "pickup times, walk-in services, the resident registry, health "
-        "records, events, announcements, and the barangay hall location. I "
-        "give guidance on using the system. I cannot see health records or "
-        "other personal records, but the status of your own document "
-        "requests is shown below the answer."
+        "Good day! I am the SMART MASIPIT Virtual Assistant.\n"
+        "\n"
+        "I can help with account registration and verification, document requests and pickup times, walk-in services, the resident registry, health records, events, announcements, and the barangay hall location.\n"
+        "\n"
+        "I give guidance on using the system. I cannot see health records or other personal records, but the status of your own document requests is shown below the answer."
     ),
 
     "goodbye": (
@@ -71,12 +69,11 @@ ENGLISH_RESPONSES = {
     ),
 
     "document_cancel": (
-        "A document request cannot be cancelled online yet. Contact the "
-        "barangay office or use \"Ask barangay staff\"; staff can close the "
-        "request. To remove or change only the pickup time, open the request "
-        "in My Document Requests and use Change pickup time or Remove my "
-        "pickup time. If you requested the wrong document, you can request "
-        "the right one."
+        "A document request cannot be cancelled online yet.\n"
+        "\n"
+        "• Contact the barangay office or use \"Ask barangay staff\"; staff can close the request.\n"
+        "• Only the pickup time? Open the request in My Document Requests → Change pickup time or Remove my pickup time.\n"
+        "• Requested the wrong document? You can request the right one."
     ),
 
     "document_pickup_representative": (
@@ -226,17 +223,13 @@ ENGLISH_RESPONSES = {
     ),
 
     "account_identity_verification": (
-        "Use the identity verification form to capture the front "
-        "and back of your valid ID and your selfie. Allow camera "
-        "access in your browser. If access is blocked, check the "
-        "site permissions, allow the camera, and reopen the "
-        "capture step. If a photo is blurry, use Retake before "
-        "submitting. The Secretary or Captain will review your "
-        "submission. Submit photos through the verification form, "
-        "not through this chatbot. "
-        "In the selfie, hold your valid ID and follow the random "
-        "instruction on screen, such as how many fingers to raise. "
-        "It proves the person in the photo is you, not an old picture."
+        "Use the identity verification form to capture the front and back of your valid ID and your selfie.\n"
+        "\n"
+        "1. Allow camera access in your browser. If it is blocked, allow it in the site permissions and reopen the capture step.\n"
+        "2. In the selfie, hold your valid ID and follow the random instruction on screen (such as how many fingers to raise). It proves the person in the photo is you, not an old picture.\n"
+        "3. If a photo is blurry, use Retake before submitting.\n"
+        "\n"
+        "The Secretary or Captain reviews it. Submit photos only through the verification form, not through this chatbot."
     ),
 
     "account_pending": (
@@ -248,12 +241,12 @@ ENGLISH_RESPONSES = {
     ),
 
     "account_password_reset": (
-        "On the login page, choose Forgot your password and enter your "
-        "registered email. The system sends a 6-digit code to that email; check "
-        "the Spam folder too. Enter the code and your new password (at least 12 "
-        "characters, with letters and numbers). The code works for 15 minutes; "
-        "you can ask for a new one after a minute, up to 5 codes a day. Never "
-        "give the code or your password to the chatbot."
+        "On the login page, choose Forgot your password.\n"
+        "\n"
+        "1. Enter your registered email. A 6-digit code is sent (check the Spam folder too).\n"
+        "2. Enter the code and your new password: at least 12 characters, with letters and numbers.\n"
+        "\n"
+        "The code works for 15 minutes. You can ask for a new one after a minute, up to 5 codes a day. Never give the code or your password to the chatbot."
     ),
 
     "document_walk_in": (
@@ -266,13 +259,13 @@ ENGLISH_RESPONSES = {
     ),
 
     "document_pickup": (
-        "Approved does not yet mean the document can be picked up; wait for "
-        "Ready for release. When it is ready, a pickup notice appears on "
-        "your request and is emailed to the eligible account. You can also "
-        "choose a pickup time on the request page. At the barangay office, "
-        "bring one valid ID and show the request's QR code or reference "
-        "number (Show QR in My Document Requests). If you have an open "
-        "request, its status and pickup time are shown below."
+        "Wait for Ready for release; Approved does not yet mean the document can be picked up.\n"
+        "\n"
+        "• When it is ready, a pickup notice appears on your request and is emailed to the eligible account.\n"
+        "• You can also choose a pickup time on the request page.\n"
+        "• At the barangay office: bring one valid ID and show the QR code or reference number (Show QR in My Document Requests).\n"
+        "\n"
+        "If you have an open request, its status and pickup time are shown below."
     ),
 
     "document_additional_types": (
@@ -295,13 +288,12 @@ ENGLISH_RESPONSES = {
     ),
 
     "health_blood_pressure": (
-        "Authorized health staff record blood pressure in the "
-        "consultation form using separate systolic and diastolic "
-        "fields in mmHg. When recording BP, enter both values. "
-        "If it was not measured, leave both fields blank; "
-        "do not invent a reading. Contact a health professional "
-        "for interpretation of the result. The chatbot does "
-        "not provide clinical interpretations."
+        "Authorized health staff record blood pressure in the consultation form.\n"
+        "\n"
+        "• Systolic and diastolic have separate fields, in mmHg. Enter both values.\n"
+        "• If it was not measured, leave both blank; do not invent a reading.\n"
+        "\n"
+        "Contact a health professional for interpretation of the result. The chatbot does not provide clinical interpretations."
     ),
 
     "barangay_location": (
@@ -313,46 +305,44 @@ ENGLISH_RESPONSES = {
     ),
 
     "system_overview": (
-        "SMART MASIPIT is a web-based information system for Barangay Masipit. "
-        "It covers the resident registry and household records, resident "
-        "account registration and verification, document requests with pickup "
-        "times and QR codes, health record management, announcements, and an "
-        "events calendar. The health module includes consultations, blood "
-        "pressure records, immunization, health history, and maternal records. "
-        "Residents and authorized staff have different access according to "
-        "their role."
+        "SMART MASIPIT is a web-based information system for Barangay Masipit. It covers:\n"
+        "\n"
+        "• the resident registry and household records\n"
+        "• resident account registration and verification\n"
+        "• document requests with pickup times and QR codes\n"
+        "• health records: consultations, blood pressure, immunization, health history and maternal records\n"
+        "• announcements and an events calendar\n"
+        "\n"
+        "Residents and authorized staff have different access according to their role."
     ),
 
     "chatbot_capabilities": (
-        "I can guide you in using SMART MASIPIT: accounts and verification, "
-        "document requests and pickup times, walk-in services, the resident "
-        "registry, health modules, ayuda, events, announcements, and phone "
-        "notifications. The status of your own document requests and the ayuda "
-        "recorded for your household are shown below the answer. If I cannot "
-        "answer, you can pass the question on with \"Ask barangay staff\". I "
-        "cannot see health records, and I do not submit, edit or approve "
-        "records. Do not send passwords, codes, valid IDs, selfies or clinical "
-        "records here."
+        "I guide you in using SMART MASIPIT: accounts and verification, document requests and pickup times, walk-in services, the resident registry, health modules, ayuda, events, announcements, and phone notifications.\n"
+        "\n"
+        "• Below the answer you see the status of your own document requests and the ayuda recorded for your household.\n"
+        "• If I cannot answer, you can pass the question on with \"Ask barangay staff\".\n"
+        "• I cannot see health records, and I do not submit, edit or approve records.\n"
+        "\n"
+        "Do not send passwords, codes, valid IDs, selfies or clinical records here."
     ),
 
     "document_qr_code": (
-        "Every open document request has its own QR code. Open My "
-        "Document Requests and select Show QR; you can also keep "
-        "it with Save image. Show the QR at the barangay office "
-        "and the staff will scan it to open your request right "
-        "away. There is also a personal barangay QR on My "
-        "profile. Still bring a valid ID when you pick up the "
-        "document, and do not post your QR online."
+        "Every open document request has its own QR code.\n"
+        "\n"
+        "1. Open My Document Requests and select Show QR (you can also keep it with Save image).\n"
+        "2. Show it at the barangay office; staff scan it to open your request right away.\n"
+        "\n"
+        "There is also a personal barangay QR on My profile. Still bring a valid ID when you pick up the document, and do not post your QR online."
     ),
 
     "document_for_dependent": (
-        "A linked parent or guardian can request documents for a "
-        "child under 18 who has no account of their own. Barangay "
-        "staff link the parent or guardian to the child's record. "
-        "Once linked, choose the child's name in Request a "
-        "document. The request appears in your My Document "
-        "Requests marked as being for the child. When the child "
-        "turns 13, they may create their own account."
+        "A linked parent or guardian can request documents for a child under 18 who has no account of their own.\n"
+        "\n"
+        "1. Barangay staff link the parent or guardian to the child's record.\n"
+        "2. Once linked, choose the child's name in Request a document.\n"
+        "3. The request appears in your My Document Requests marked as being for the child.\n"
+        "\n"
+        "When the child turns 13, they may create their own account."
     ),
 
     "account_minimum_age": (
@@ -383,33 +373,33 @@ ENGLISH_RESPONSES = {
         "barangay staff to update your record."
     ),
     "document_pickup_time": (
-        "When the request is Ready for release, open it in My Document "
-        "Requests. Under Pickup time, choose a date and time from the open "
-        "slots and press Save pickup time. You can change it with Change pickup "
-        "time or remove it with Remove my pickup time. Slots follow the office "
-        "days and hours set by the barangay; each slot takes a limited number "
-        "of people, and there are no slots on days the office is closed. If no "
-        "time fits, contact the barangay office."
+        "You can choose a pickup time once the request is Ready for release.\n"
+        "\n"
+        "1. Open the request in My Document Requests.\n"
+        "2. Under Pickup time, choose a date and time from the open slots, then Save pickup time.\n"
+        "3. To change or remove it: Change pickup time or Remove my pickup time.\n"
+        "\n"
+        "Slots follow the barangay's office days and hours, each slot takes a limited number of people, and there are no slots on days the office is closed. If no time fits, contact the barangay office."
     ),
     "account_two_factor": (
-        "Two-factor sign-in is required for SMART MASIPIT staff accounts; "
-        "resident accounts sign in with a password only. Set it up in My "
-        "profile under Two-factor sign-in: scan the QR code with an "
-        "authenticator app (for example Google or Microsoft Authenticator), "
-        "enter the code, and keep the recovery codes safe. When signing in, "
-        "enter the 6-digit code from the app. Tick Remember this device for 30 "
-        "days only on your own device; Forget all devices in My profile undoes "
-        "it. If you lose your phone, use a recovery code; if you have none, "
-        "contact the administrator. Never share codes or recovery codes with "
-        "the chatbot."
+        "Two-factor sign-in is required for staff accounts; resident accounts sign in with a password only.\n"
+        "\n"
+        "To set it up (My profile → Two-factor sign-in):\n"
+        "1. Scan the QR code with an authenticator app (for example Google or Microsoft Authenticator).\n"
+        "2. Enter the code from the app.\n"
+        "3. Keep the recovery codes safe.\n"
+        "\n"
+        "When signing in, enter the 6-digit code from the app. Tick Remember this device for 30 days only on your own device; Forget all devices in My profile undoes it.\n"
+        "\n"
+        "Lost your phone? Use a recovery code; if you have none, contact the administrator. Never share codes or recovery codes with the chatbot."
     ),
     "app_install": (
-        "You can install SMART MASIPIT on your phone or computer like an app; "
-        "there is no separate app in the Play Store or App Store. In Chrome or "
-        "Edge, press Install app (or I-install ang app on the landing page) "
-        "when it appears, or open the browser menu and choose Install app or "
-        "Add to Home screen. On iPhone, open it in Safari, press Share, and "
-        "choose Add to Home Screen. Your account and features stay the same."
+        "You can install SMART MASIPIT on your phone or computer like an app; there is no separate app in the Play Store or App Store.\n"
+        "\n"
+        "• Chrome or Edge: press Install app (or I-install ang app on the landing page) when it appears, or in the browser menu choose Install app or Add to Home screen.\n"
+        "• iPhone: open it in Safari → Share → Add to Home Screen.\n"
+        "\n"
+        "Your account and features stay the same."
     ),
     "barangay_events": (
         "Upcoming public events of Barangay Masipit are on the landing page "
@@ -434,13 +424,13 @@ ENGLISH_RESPONSES = {
         "household details in the chat."
     ),
     "ask_barangay_staff": (
-        "When I cannot answer your question, an \"Ask barangay staff\" button "
-        "appears under the answer. Press it, edit the question if needed, and "
-        "send it. Barangay staff will see it and answer. You get a notice (🔔, "
-        "email, and a phone notification if turned on), and the answer is shown "
-        "on the Assistant page under \"Mga tanong mo sa barangay\". Up to 3 "
-        "questions can wait at a time. Do not include passwords, ID numbers or "
-        "health details. For urgent help, visit or call the barangay office."
+        "When I cannot answer your question, an \"Ask barangay staff\" button appears under the answer.\n"
+        "\n"
+        "1. Press it, edit the question if needed, and send it.\n"
+        "2. Barangay staff will see it and answer.\n"
+        "3. You get a notice (🔔, email, and a phone notification if turned on), and the answer is on the Assistant page under \"Mga tanong mo sa barangay\".\n"
+        "\n"
+        "Up to 3 questions can wait at a time. Do not include passwords, ID numbers or health details. For urgent help, visit or call the barangay office."
     ),
     "assistant_sleeping": (
         "When no one has used it for a while, the assistant goes to sleep to "
@@ -458,47 +448,47 @@ ENGLISH_RESPONSES = {
         "shown below, if any."
     ),
     "notifications": (
-        "SMART MASIPIT sends notices in three ways: the 🔔 at the top of the page, "
-        "email, and phone notifications (push). To turn on phone notifications, open "
-        "My profile, find Phone notifications, press Turn on, and choose Allow when "
-        "the browser asks. Turn it on on each phone you use. On iPhone, first tap "
-        "Share and \"Add to Home Screen\", then open SMART MASIPIT from the Home "
-        "Screen. You get a notice when your document is ready or not approved, when "
-        "the barangay posts an emergency announcement, and a reminder about a day "
-        "before your chosen pickup time (sent only between 7 AM and 8 PM). If nothing "
-        "arrives, check whether notifications are blocked in your browser settings "
-        "and check your email's Spam folder."
+        "Notices come three ways: the 🔔 at the top of the page, email, and phone notifications (push).\n"
+        "\n"
+        "To turn on phone notifications:\n"
+        "1. Open My profile → Phone notifications.\n"
+        "2. Press Turn on, and choose Allow when the browser asks.\n"
+        "3. Do this on each phone you use.\n"
+        "On iPhone: first tap Share → \"Add to Home Screen\", then open SMART MASIPIT from the Home Screen.\n"
+        "\n"
+        "You get a notice when your document is ready or not approved, when the barangay posts an emergency announcement, and a reminder about a day before your chosen pickup time (sent only between 7 AM and 8 PM).\n"
+        "\n"
+        "If nothing arrives: check whether notifications are blocked in your browser settings, and your email's Spam folder."
     ),
     "privacy_my_data": (
-        "Your rights under the Data Privacy Act are in My profile, under Data privacy. "
-        "Download my data gives you a file with your account, resident record, "
-        "household and document requests; you are asked for your password first. "
-        "Health records are not included; ask the Barangay Health Center for a copy. "
-        "To close your account, press Request to close my account, enter your "
-        "password (and a reason if you like), and send it. The barangay administrator "
-        "reviews it, and you can cancel it while it is pending. Once approved, you can "
-        "no longer sign in, and your email, password, profile photo and ID images are "
-        "removed. Your resident record, household, issued documents and health records "
-        "stay with the barangay as official records. The ID photos and selfie from "
-        "your account application are deleted automatically 6 months after it is "
-        "approved or rejected."
+        "Your rights under the Data Privacy Act are in My profile → Data privacy.\n"
+        "\n"
+        "Download my data\n"
+        "• A file with your account, resident record, household and document requests. You are asked for your password first.\n"
+        "• Health records are not included: ask the Barangay Health Center for a copy.\n"
+        "\n"
+        "Close my account\n"
+        "1. Press Request to close my account.\n"
+        "2. Enter your password (and a reason if you like), and send it.\n"
+        "3. The barangay administrator reviews it. You can cancel it while it is pending.\n"
+        "Once approved: you can no longer sign in, and your email, password, profile photo and ID images are removed. Your resident record, household, issued documents and health records stay with the barangay as official records.\n"
+        "\n"
+        "The ID photos and selfie from your account application are deleted automatically 6 months after it is approved or rejected."
     ),
     "account_login_locked": (
-        "SMART MASIPIT briefly blocks sign-in after many wrong passwords, so no one "
-        "can guess their way into an account. After 5 wrong tries within a minute, "
-        "wait one minute. After 10 wrong tries within 15 minutes, wait up to 15 "
-        "minutes. The login page shows how many seconds are left before you can try "
-        "again. The block ends by itself; the barangay does not need to unlock it. If "
-        "you do not remember your password, use Forgot your password instead of "
-        "guessing. Do not share your password in the chat."
+        "Sign-in is blocked for a short time after many wrong passwords, so no one can guess their way into an account.\n"
+        "\n"
+        "• 5 wrong tries within a minute: wait one minute.\n"
+        "• 10 wrong tries within 15 minutes: wait up to 15 minutes.\n"
+        "• The login page shows how many seconds are left before you can try again.\n"
+        "\n"
+        "The block ends by itself; the barangay does not need to unlock it. If you do not remember your password, use Forgot your password instead of guessing. Do not share your password in the chat."
     ),
     "treasury": (
-        "The Barangay Treasurer records the barangay's collections (money received) "
-        "and disbursements (money paid out) in the SMART MASIPIT Cashbook, with the "
-        "Official Receipt (OR) number. Only the Treasurer, the Punong Barangay and the "
-        "administrator can see it; it is not part of a resident account. For document "
-        "fees, confirm the amount at the barangay office and ask for an Official "
-        "Receipt."
+        "The Barangay Treasurer records the barangay's collections (money received) and disbursements (money paid out) in the Cashbook, with the Official Receipt (OR) number.\n"
+        "\n"
+        "• Only the Treasurer, the Punong Barangay and the administrator can see it; it is not part of a resident account.\n"
+        "• For document fees, confirm the amount at the barangay office and ask for an Official Receipt."
     ),
     "witnessed_documents": (
         "The Oath of Undertaking is for First-Time Jobseekers and is sworn before a "

@@ -48,7 +48,7 @@ def main():
 
     # After choosing English, a Tagalog question is answered in English.
     next_one = engine.get_response("paano pumili ng oras ng pagkuha", lang="en")
-    check("chosen English stays for the next answer", next_one.lang == "en" and next_one.reply.startswith("When the request"))
+    check("chosen English stays for the next answer", next_one.lang == "en" and next_one.reply.startswith("You can choose a pickup time"))
 
     # And back to Tagalog.
     back = engine.get_response("tagalog po", lang="en", previous=next_one.key)
