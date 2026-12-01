@@ -283,12 +283,15 @@ STAFF_RESPONSES = {
         "fil": (
             "Sa tab na Consultations & BP ng pasyente, ilagay ang systolic at diastolic (mmHg) sa magkahiwalay na "
             "field kasama ng consultation, tapos Save consultation. Kung hindi nasukat, iwanang blanko ang dalawa; "
-            "huwag maglagay ng hula. Hindi nagbibigay ang assistant ng interpretasyon ng reading."
+            "huwag maglagay ng hula. Para sa papel na kopya, pindutin ang Print BP record sa itaas ng page: "
+            "lahat ng BP reading mula pinakaluma, may blangkong hilera at pirma. Hindi nagbibigay ang assistant "
+            "ng interpretasyon ng reading."
         ),
         "en": (
             "On the patient's Consultations & BP tab, enter the systolic and diastolic values (mmHg) in their own "
             "fields with the consultation, then Save consultation. If it was not measured, leave both blank; do not "
-            "guess a reading. The assistant does not interpret readings."
+            "guess a reading. For a paper copy, press Print BP record at the top of the page: every BP reading, "
+            "oldest first, with blank rows and signature lines. The assistant does not interpret readings."
         ),
     },
     "health_immunization_record": {
