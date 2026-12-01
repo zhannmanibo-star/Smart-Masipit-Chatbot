@@ -1,190 +1,186 @@
 ﻿question,expected,predicted,wrong_in_splits,highest_confidence
+ready na ba ang dokumento ko?,document_status,document_pickup,5,0.86
 price of good moral certificate,payment_info,document_additional_types,5,0.95
 saan makikita ang health record ko?,health_patient_record,health_privacy_access,5,0.82
-ligtas ba ang health data ko sa system,health_privacy_access,data_privacy,5,0.84
-ano ang ginagawa ninyo sa id at selfie ko,data_privacy,account_identity_verification,5,0.91
-lotto result,out_of_scope,health_no_advice,5,0.78
-i did not receive a ready for pickup notification,document_pickup,notifications,5,0.95
-pickup ng dokumento,document_pickup,document_pickup_time,5,0.83
-tao ba ang kausap ko,chatbot_capabilities,ask_barangay_staff,5,0.85
-paano bawiin ang request,document_cancel,document_request_process,5,0.81
-proxy pickup,document_pickup_representative,document_pickup_time,5,0.83
-is the indigency certificate free,payment_info,document_indigency,5,0.80
-sino ang nag-open ng patient record,health_privacy_access,health_patient_record,5,0.89
+anong araw ang bakuna ng baby,health_center_schedule,health_immunization_record,5,0.88
+ligtas ba ang health data ko sa system,health_privacy_access,data_privacy,5,0.81
+census para sa bagong tirahan,census_registration,census_household_update,5,0.75
+pwede bang resident record lang at walang online login?,census_registration,document_walk_in,5,0.86
+ano ang ginagawa ninyo sa id at selfie ko,data_privacy,account_identity_verification,5,0.88
+i did not receive a ready for pickup notification,document_pickup,notifications,5,0.97
+paano i-cancel ang request na isara ang account,privacy_my_data,document_cancel,5,0.84
+paano bawiin ang request,document_cancel,document_request_process,5,0.85
+proxy pickup,document_pickup_representative,document_pickup_time,5,0.92
+is the indigency certificate free,payment_info,document_indigency,5,0.83
+listahan ng pickup para sa araw na ito,document_pickup,document_pickup_time,5,0.75
+can i send my verification selfie here?,chatbot_capabilities,account_identity_verification,5,0.95
+tao ba ang kausap ko,chatbot_capabilities,ask_barangay_staff,5,0.83
+paano ilipat sa ready for release,document_request_process,document_pickup,5,0.73
+paano ilagay na handa na ang dokumento para kunin,document_request_process,document_pickup,5,0.90
 ano ang requirements sa census registration,census_registration,census_requirements,5,0.97
-ano ang kinokolekta ng system,census_requirements,system_overview,5,0.75
 sino ang kasama sa household membership,census_requirements,census_household_update,5,0.94
-"may bagong baby kami, paano idagdag sa census",census_household_update,census_registration,5,0.87
-can i send my verification selfie here?,chatbot_capabilities,account_identity_verification,5,0.96
-paano ilipat sa ready for release,document_request_process,document_pickup,5,0.84
-sino ang nag-e-encode ng health record,health_patient_record,health_privacy_access,5,0.83
-census para sa bagong tirahan,census_registration,census_household_update,5,0.82
 paano baguhin ang email ko,account_access,account_change_email,5,0.78
-may dentista ba sa health center?,out_of_scope,health_center_schedule,5,0.90
+may dentista ba sa health center?,out_of_scope,health_center_schedule,5,0.94
 magkano ang bayad sa nbi clearance,out_of_scope,payment_info,5,0.99
-ikaw na ba ang magsusubmit ng request ko?,chatbot_capabilities,document_status,5,0.77
-pwede kitang padalhan ng picture ng valid id?,chatbot_capabilities,account_identity_verification,5,0.85
-paano i-cancel ang request na isara ang account,privacy_my_data,document_cancel,5,0.87
-sino ang pumipili ng kagawad na witness,witnessed_documents,barangay_officials,5,0.88
-how to withdraw a document request,document_cancel,document_request_process,5,0.78
-pwede bang makita ng ibang account ang bakuna record ng anak ko?,health_privacy_access,health_immunization_record,4,0.69
-how do i apply for a mayor's business permit?,out_of_scope,service_not_offered,4,0.91
-ano ang hobby mo,out_of_scope,chatbot_capabilities,4,0.73
-bakit ayaw tanggapin ang bagong password ko,account_profile_settings,account_password_reset,4,0.77
-price ng indigency,payment_info,document_indigency,4,0.73
-magkano ang pamasahe?,out_of_scope,payment_info,4,0.74
-pickup schedule ng mga kukuha ngayon,document_pickup,document_pickup_time,4,0.77
-listahan ng pickup para sa araw na ito,document_pickup,document_pickup_time,4,0.77
-how do i mark a document ready for pickup,document_request_process,document_pickup,4,0.81
-what does my diastolic blood pressure result mean?,health_no_advice,health_blood_pressure,4,0.81
-pwede bang resident record lang at walang online login?,census_registration,document_walk_in,4,0.81
-requirements para sa resident registration,census_requirements,census_registration,4,0.83
-"nanganak ako, paano iregister sa census?",census_household_update,census_registration,4,0.67
-sino ang may access sa data ko,data_privacy,health_privacy_access,4,0.89
-anong araw ang bakuna ng baby,health_center_schedule,health_immunization_record,4,0.84
-may libreng gamot ba sa health center?,out_of_scope,health_center_schedule,4,0.93
-nawala ang cellphone ng staff paano ang two factor niya,admin_tools,account_two_factor,4,0.93
-ready na ba ang dokumento ko?,document_status,document_pickup,4,0.83
-may konsulta ba ngayon,health_center_schedule,health_consultation_history,3,0.64
-may nakakita na ba ng consultation ko,health_privacy_access,health_consultation_history,3,0.75
-paano mag-log out,account_access,account_profile_settings,3,0.77
-ano ang ulam mo,out_of_scope,chatbot_capabilities,3,0.78
-wrong document na-request ko,document_cancel,document_status,3,0.65
+sino ang pumipili ng kagawad na witness,witnessed_documents,barangay_officials,5,0.82
+how to withdraw a document request,document_cancel,document_request_process,5,0.96
+nawala ang cellphone ng staff paano ang two factor niya,admin_tools,account_two_factor,5,0.90
+what does my diastolic blood pressure result mean?,health_no_advice,health_blood_pressure,4,0.86
+"may bagong baby kami, paano idagdag sa census",census_household_update,census_registration,4,0.84
+ano ang ulam mo,out_of_scope,chatbot_capabilities,4,0.78
+may libreng gamot ba sa health center?,out_of_scope,health_center_schedule,4,0.92
+can you check my actual request status?,chatbot_capabilities,document_status,4,0.71
+bakit ayaw tanggapin ang bagong password ko,account_profile_settings,account_password_reset,4,0.75
+wrong document na-request ko,document_cancel,document_status,4,0.69
+price ng indigency,payment_info,document_indigency,4,0.74
+kasama ba ang mga bata sa census,census_registration,census_requirements,4,0.88
+magkano ang pamasahe?,out_of_scope,payment_info,4,0.69
+ikaw na ba ang magsusubmit ng request ko?,chatbot_capabilities,document_status,4,0.85
+gusto ko sanang may icon sa phone ko,app_install,notifications,4,0.81
+sino ang naglalagay ng health record sa system,health_patient_record,health_privacy_access,4,0.66
+pwede bang makita ng ibang account ang bakuna record ng anak ko?,health_privacy_access,health_immunization_record,4,0.83
+ano ang kinokolekta ng system,census_requirements,system_overview,4,0.88
+ilang dokumento ang na-release ngayong taon,census_summary,document_pickup,4,0.69
+magkano ang cash on hand,treasury,payment_info,4,0.91
+may nakakita na ba ng consultation ko,health_privacy_access,health_consultation_history,4,0.77
+how to record a patient consultation,health_consultation_history,health_patient_record,3,0.81
+who opened this patient's health record,health_privacy_access,health_patient_record,3,0.91
+is my id photo kept private,data_privacy,account_identity_verification,3,0.66
+how do i apply for a mayor's business permit?,out_of_scope,service_not_offered,3,0.85
 paano makita kung nireject ng staff ang document application?,document_status,document_request_process,3,0.74
-paano i-edit ang patient profile,health_patient_record,account_profile_settings,3,0.77
-how do i change a forgotten password,account_password_reset,account_profile_settings,3,0.82
-paano makuha ang dokumento pagkatapos maaprubahan,document_pickup,document_request_process,3,0.71
-kasama ba ang resident registry sa system?,system_overview,census_registration,3,0.82
-pwede ba clearance at indigency lang,document_list,payment_info,3,0.85
-paano ilagay na handa na ang dokumento para kunin,document_request_process,document_pickup,3,0.92
-who opened this patient's health record,health_privacy_access,health_patient_record,3,0.93
-kasama ba ang mga bata sa census,census_registration,census_requirements,3,0.87
-saan kukunin ang barangay clearance,document_pickup,document_clearance,3,0.66
-magkano ang cash on hand,treasury,payment_info,3,0.89
-hindi na itutuloy ang request,document_cancel,document_status,3,0.64
-tanong lang po,greeting,ask_barangay_staff,3,0.62
-safe ba ang health data ko,health_privacy_access,data_privacy,3,0.67
-ilang dokumento ang na-release ngayong taon,census_summary,document_pickup,3,0.81
-ready na ang request ko paano kukunin,document_pickup,document_status,3,0.64
-paano mag sign out,account_profile_settings,account_access,3,0.70
-saan ilalagay ang petsa na kukunin ko ang dokumento,document_pickup_time,document_pickup,3,0.83
-export ng personal data ko,privacy_my_data,data_privacy,3,0.74
-saksi ng first time jobseeker oath,witnessed_documents,document_additional_types,3,0.88
-is my document ready,document_status,document_pickup,3,0.85
-ayoko na ituloy ang request ko,document_cancel,document_status,3,0.71
-paano i-update ang email address ko,account_change_email,census_household_update,3,0.87
-paano i-edit ang census information,census_household_update,census_requirements,3,0.69
-registration ng account,account_access,account_pending,3,0.72
-ano ibig sabihin ng closed not released,document_status,document_pickup,2,0.66
-saan ang form para gumawa ng bagong resident account?,account_access,census_registration,2,0.60
-can you book my flight,out_of_scope,chatbot_capabilities,2,0.63
-saan ang change password,account_profile_settings,account_password_reset,2,0.70
-saan ko ilalagay ang araw na kukunin ko,document_pickup_time,document_pickup,2,0.74
-paano burahin ang request ko,document_cancel,privacy_my_data,2,0.63
-how to move an approved request to ready for release,document_request_process,document_pickup,2,0.74
-privacy ng patient record,health_privacy_access,health_patient_record,2,0.85
-register,account_access,account_minimum_age,2,0.79
-magkano ang community tax certificate?,out_of_scope,payment_info,2,0.70
-dito ba nagbabayad ng tuition fee?,out_of_scope,payment_info,2,0.69
-sino ang pumipirma sa clearance,barangay_officials,document_clearance,2,0.63
-pwede ba online ang clearance,document_clearance,payment_info,2,0.83
-paano i-mark na rejected ang request,document_request_process,document_status,2,0.65
-pwede ba walk-in sa health center,health_center_schedule,document_walk_in,2,0.68
+paano pinoprotektahan ang health data,health_privacy_access,data_privacy,3,0.70
+bagong tirahan sa loob ng masipit,census_household_update,census_registration,3,0.61
+sino ang may access sa data ko,data_privacy,health_privacy_access,3,0.87
+kasama ba ang resident registry sa system?,system_overview,census_requirements,3,0.82
+pwede kitang padalhan ng picture ng valid id?,chatbot_capabilities,account_identity_verification,3,0.83
+sino ang nag-e-encode ng health record,health_patient_record,health_privacy_access,3,0.82
+pwede ba walk-in sa health center,health_center_schedule,document_walk_in,3,0.73
+magkano ang lisensya sa lto,out_of_scope,payment_info,3,0.76
+schedule ng pagkuha ng basura,out_of_scope,document_pickup_time,3,0.83
+tanong lang po,greeting,ask_barangay_staff,3,0.68
+dengue ba ito,health_no_advice,census_not_official,3,0.73
+how can a health worker save a patient's measured bp?,health_blood_pressure,health_patient_record,3,0.70
+may abiso ba kapag may emergency sa barangay,notifications,barangay_announcements,3,0.68
+is my document ready,document_status,document_pickup,3,0.78
+lumipat kami ng sitio paano i-update,census_sitio,census_household_update,3,0.68
+export ng personal data ko,privacy_my_data,data_privacy,3,0.84
+how do i change a forgotten password,account_password_reset,account_profile_settings,3,0.71
+itatago niyo ba habambuhay ang id at selfie ko,privacy_my_data,account_identity_verification,3,0.65
+pwede ba ipakuha ang clearance,document_pickup_representative,document_clearance,3,0.82
+saksi ng first time jobseeker oath,witnessed_documents,document_additional_types,3,0.86
+sino ang pumipirma sa clearance,barangay_officials,document_clearance,3,0.62
+sino lang ang pwedeng mag-edit ng health record,health_privacy_access,health_patient_record,2,0.71
+sino ang nag-open ng patient record,health_privacy_access,health_patient_record,2,0.86
+register,account_access,account_minimum_age,2,0.85
+ano ang hobby mo,out_of_scope,chatbot_capabilities,2,0.75
+hindi bumubukas ang camera sa resident registration form,account_identity_verification,census_registration,2,0.71
+ano ang mga serbisyo sa portal?,system_overview,document_list,2,0.70
+karapatan ko sa data privacy act,privacy_my_data,data_privacy,2,0.89
+sira ba ang chatbot,assistant_sleeping,chatbot_capabilities,2,0.74
+paano i-edit ang patient profile,health_patient_record,account_profile_settings,2,0.78
+magkano ang community tax certificate?,out_of_scope,payment_info,2,0.66
+dito ba nagbabayad ng tuition fee?,out_of_scope,payment_info,2,0.71
+pwede mo bang i approve ang account ko,account_pending,chatbot_capabilities,2,0.70
+ano ang laman ng portal bukod sa request ng dokumento,system_overview,document_list,2,0.69
+saan ilalagay ang petsa na kukunin ko ang dokumento,document_pickup_time,document_pickup,2,0.80
+pwede ba clearance at indigency lang,document_list,payment_info,2,0.80
+pwede ba online ang clearance,document_clearance,payment_info,2,0.84
+paano i-mark na rejected ang request,document_request_process,document_status,2,0.67
+paano makita ang health history ko,health_consultation_history,health_privacy_access,2,0.66
+sino ang presidente?,out_of_scope,barangay_officials,2,0.60
 bitcoin price,out_of_scope,payment_info,2,0.75
-magkano ang lisensya sa lto,out_of_scope,payment_info,2,0.72
-what services are available in smart masipit?,system_overview,document_list,2,0.67
-gusto ko sanang may icon sa phone ko,app_install,notifications,2,0.74
-tao kausap ko,ask_barangay_staff,chatbot_capabilities,2,0.70
-magkano ang bayad sa passport application?,out_of_scope,payment_info,2,0.70
-lumipat kami ng sitio paano i-update,census_sitio,census_household_update,2,0.69
-how can i track my barangay clearance application?,document_status,document_clearance,2,0.59
-can staff register a resident without creating an online account?,census_registration,account_access,2,0.62
-ano ang mga serbisyo sa portal?,system_overview,document_list,2,0.67
-may abiso ba kapag may emergency sa barangay,notifications,barangay_announcements,2,0.62
-schedule ng pagkuha ng basura,out_of_scope,document_pickup_time,2,0.77
-staff lost phone reset two factor,admin_tools,account_two_factor,2,0.80
-how to record a patient consultation,health_consultation_history,health_patient_record,2,0.79
-paano pinoprotektahan ang health data,health_privacy_access,data_privacy,2,0.61
-ano ang laman ng portal bukod sa request ng dokumento,system_overview,document_list,2,0.66
-karapatan ko sa data privacy act,privacy_my_data,data_privacy,2,0.84
-can you help me find the way to the barangay office?,barangay_location,chatbot_capabilities,2,0.67
-paano mag-logout sa smart masipit,account_profile_settings,account_access,2,0.73
-anong oras na,out_of_scope,barangay_operating_hours,2,0.65
-sira ba ang chatbot,assistant_sleeping,chatbot_capabilities,2,0.69
-pwede bang makita ng kapitbahay ang consultation notes ko?,health_privacy_access,health_consultation_history,1,0.59
-kopya ng lahat ng personal na impormasyon ko,privacy_my_data,data_privacy,1,0.63
-health records module,health_patient_record,health_privacy_access,1,0.63
-magkano ang bilang ng household,census_summary,census_household_update,1,0.61
-walang smartphone ang aplikante paano magsubmit ng document request?,document_walk_in,document_request_process,1,0.71
-deactivate my account,privacy_my_data,account_pending,1,0.63
-gusto ko mag-request ng clearance online,document_clearance,document_walk_in,1,0.74
-paano makita ang health history ko,health_consultation_history,health_privacy_access,1,0.59
-may bayad ba ang konsultasyon?,health_center_schedule,payment_info,1,0.60
-who can see my health record,health_privacy_access,health_patient_record,1,0.59
-who viewed this patient's record,health_privacy_access,health_patient_record,1,0.74
-requirements para maging rehistradong residente,census_requirements,census_registration,1,0.67
-paano maglogout pagkatapos gamitin ang account?,account_access,account_pending,1,0.62
-sino ang presidente?,out_of_scope,barangay_officials,1,0.60
-magkano ang certificate of residency,payment_info,document_additional_types,1,0.61
-saan ang evacuation center kapag may bagyo?,out_of_scope,health_center_schedule,1,0.58
-pwede mo bang i approve ang account ko,account_pending,chatbot_capabilities,1,0.65
-can you check my actual request status?,chatbot_capabilities,document_status,1,0.58
-financial report,treasury,census_summary,1,0.69
-tracking ng document request,document_status,document_request_process,1,0.62
-requirements to be registered in the resident registry,census_requirements,census_registration,1,0.79
-census requirements,census_requirements,census_registration,1,0.68
-paano pumunta barangay hall,barangay_location,barangay_operating_hours,1,0.69
+kailan kukunin ang certificate,document_pickup,document_pickup_time,2,0.72
+saan kukunin ang barangay clearance,document_pickup,document_clearance,2,0.70
+ready na ang request ko paano kukunin,document_pickup,document_status,2,0.71
+hindi na itutuloy ang request,document_cancel,document_status,2,0.66
+paano makuha ang dokumento pagkatapos maaprubahan,document_pickup,document_request_process,2,0.74
+schedule ng bakuna ng bata,health_center_schedule,health_immunization_record,2,0.71
+magkano ang bayad sa passport application?,out_of_scope,payment_info,2,0.69
+pickup schedule ng mga kukuha ngayon,document_pickup,document_pickup_time,2,0.82
+what else can the system do besides certificates?,system_overview,document_list,2,0.64
+can staff register a resident without creating an online account?,census_registration,document_walk_in,2,0.72
+how do i mark a document ready for pickup,document_request_process,document_pickup,2,0.71
+safe ba ang health data ko,health_privacy_access,data_privacy,2,0.63
+registration ng account,account_access,account_pending,2,0.79
+ang bagal mo,assistant_sleeping,chatbot_capabilities,2,0.66
+past visits sa health center,health_consultation_history,health_center_schedule,2,0.68
+may konsulta ba ngayon,health_center_schedule,health_consultation_history,2,0.71
+pickup ng dokumento,document_pickup,document_pickup_time,2,0.84
+paano magpa-register sa health center,health_patient_record,health_center_schedule,1,0.59
+requirements para sa resident registration,census_requirements,census_registration,1,0.63
+nakalagay ready for release sa request ko ano gagawin,document_pickup,document_request_process,1,0.58
+are you a real person,chatbot_capabilities,ask_barangay_staff,1,0.67
+pumili ng araw kung kailan kukunin ang dokumento,document_pickup_time,document_pickup,1,0.61
+lumang email pa ang nasa account ko,account_change_email,account_access,1,0.59
+staff lost phone reset two factor,admin_tools,account_two_factor,1,0.66
+how to move an approved request to ready for release,document_request_process,document_pickup,1,0.64
+libreng konsulta,health_center_schedule,health_consultation_history,1,0.67
+what do i need to be added to the resident registry,census_requirements,census_registration,1,0.62
+requirements to be registered in the resident registry,census_requirements,census_registration,1,0.63
+oras,barangay_operating_hours,document_pickup_time,1,0.62
+magkwento ka,out_of_scope,chatbot_capabilities,1,0.69
+walang smartphone ang aplikante paano magsubmit ng document request?,document_walk_in,document_request_process,1,0.70
+gusto ko mag-request ng clearance online,document_clearance,document_walk_in,1,0.77
+census ng masipit lang ba,census_not_official,census_registration,1,0.58
+can you help me find the way to the barangay office?,barangay_location,chatbot_capabilities,1,0.76
+what services are available in smart masipit?,system_overview,document_list,1,0.76
+may ibang services ba bukod sa document requests?,system_overview,document_list,1,0.59
+kaya mo bang makita ang status ng application ko,chatbot_capabilities,document_status,1,0.61
+tao kausap ko,ask_barangay_staff,chatbot_capabilities,1,0.75
+anong button para ma-ready for release ang certificate,document_request_process,document_pickup,1,0.59
+magkano ang certificate of residency,payment_info,document_additional_types,1,0.63
+privacy ng patient record,health_privacy_access,health_patient_record,1,0.76
+saan ang form para gumawa ng bagong resident account?,account_access,census_registration,1,0.70
+how many sitios are there,census_sitio,census_summary,1,0.66
+bakit may countdown sa login page,account_login_locked,account_access,1,0.80
+pwede bang chat sa admin,ask_barangay_staff,chatbot_capabilities,1,0.58
+laboratory result ng buntis,health_maternal,health_no_advice,1,0.71
+paano pumunta barangay hall,barangay_location,barangay_operating_hours,1,0.63
+how can i track my barangay clearance application?,document_status,document_clearance,1,0.58
 impormasyon ng pamilya sa census,census_requirements,census_household_update,1,0.60
-schedule ng basurero,out_of_scope,health_center_schedule,1,0.65
-kailan kukunin ang certificate,document_pickup,document_pickup_time,1,0.65
-approve request,document_request_process,document_status,1,0.73
-anong button para ma-ready for release ang certificate,document_request_process,document_pickup,1,0.64
-how do i pay for my document,payment_info,document_request_process,1,0.66
-paano mag-apply ng nbi clearance?,out_of_scope,document_clearance,1,0.64
-paano magbayad ng kuryente?,out_of_scope,payment_info,1,0.72
-where should i submit my resident verification pictures?,account_identity_verification,account_pending,1,0.67
-pwede bang i-download ang system,app_install,privacy_my_data,1,0.65
-itatago niyo ba habambuhay ang id at selfie ko,privacy_my_data,account_identity_verification,1,0.69
-disable two-factor of a staff member,admin_tools,account_two_factor,1,0.70
-sino ang naglalagay ng health record sa system,health_patient_record,health_privacy_access,1,0.82
-hindi bumubukas ang camera sa resident registration form,account_identity_verification,census_registration,1,0.60
-nawala ang phone ko paano ako makakapag sign in,account_two_factor,account_access,1,0.62
-kailangan ko bang buksan ang app para malaman kung ready na,notifications,document_status,1,0.60
-what are my rights under the data privacy act,privacy_my_data,data_privacy,1,0.58
-rights ko sa ilalim ng data privacy act,privacy_my_data,data_privacy,1,0.87
-pwede ba ipakuha ang clearance,document_pickup_representative,document_clearance,1,0.70
-pwede bang ang anak ko ang kumuha ng certificate,document_pickup_representative,document_for_dependent,1,0.65
-failed sign ins,admin_tools,account_access,1,0.61
-past visits sa health center,health_consultation_history,health_center_schedule,1,0.68
-na-approve na ba,document_status,account_pending,1,0.59
-may record ba kung sino ang nagbukas ng patient file,health_privacy_access,health_patient_record,1,0.67
-how can a health worker save a patient's measured bp?,health_blood_pressure,health_patient_record,1,0.65
-paano magpa-appointment sa health center,health_center_schedule,health_patient_record,1,0.59
-ano ang pagkakaiba ng barangay census sa psa census,census_not_official,census_registration,1,0.73
-kailan maprove account ko,account_pending,privacy_my_data,1,0.74
+census requirements,census_requirements,census_registration,1,0.62
+released na b ang clearance ko,document_pickup,document_status,1,0.60
+wala sa playstore ang smart masipit,app_install,system_overview,1,0.58
+kailan mabubura ang litrato ng id ko,privacy_my_data,account_identity_verification,1,0.58
+can i request a clearance online,document_clearance,document_walk_in,1,0.62
+approve request,document_request_process,document_status,1,0.66
+how do i pay for my document,payment_info,document_request_process,1,0.58
+population by sitio,census_summary,census_sitio,1,0.67
+where should i submit my resident verification pictures?,account_identity_verification,account_pending,1,0.65
+i-withdraw ang request ko,document_cancel,document_status,1,0.64
+approved na ba ang certificate ko,document_status,document_pickup,1,0.68
+paano kumuha ng barangay clearance para sa negosyo,service_not_offered,document_clearance,1,0.88
+can this chatbot book a dental procedure?,out_of_scope,chatbot_capabilities,1,0.68
+can you book my flight,out_of_scope,chatbot_capabilities,1,0.65
+kasama ba ang resident registry sa system?,system_overview,census_registration,1,0.78
+pwedeng magtanong?,greeting,ask_barangay_staff,1,0.66
+ano ibig sabihin ng closed not released,document_status,document_pickup,1,0.64
+who viewed this patient's record,health_privacy_access,health_patient_record,1,0.71
 where are today's pickups,document_pickup,document_pickup_time,1,0.71
-pwede bang dito na lang ako magrequest ng certificate?,chatbot_capabilities,document_walk_in,1,0.59
-paano ang bayad kapag nag-request online,payment_info,document_request_process,1,0.70
-mali daw ang email o password ko,account_access,account_password_reset,1,0.69
-barangay hall schedule,barangay_operating_hours,barangay_location,1,0.69
-are you a real person,chatbot_capabilities,ask_barangay_staff,1,0.59
-kailangan bang naka install ang app para sa notification,notifications,app_install,1,0.61
-gusto kong isara ang account ko,privacy_my_data,account_access,1,0.64
-sino lang ang pwedeng mag-edit ng health record,health_privacy_access,health_patient_record,1,0.63
+saan kukumpirmahin ang maternal clinic schedule?,health_center_schedule,health_maternal,1,0.61
+requirements para maging rehistradong residente,census_requirements,census_registration,1,0.64
+palitan ang address sa census,census_household_update,census_requirements,1,0.67
+schedule ng basurero,out_of_scope,health_center_schedule,1,0.65
+paano magbayad ng kuryente?,out_of_scope,payment_info,1,0.77
+lotto result,out_of_scope,health_no_advice,1,0.66
+approved na ba ibig sabihin pwede ko na kunin,document_pickup,document_status,1,0.62
+can you submit a document request for me?,chatbot_capabilities,document_request_process,1,0.58
+can this chatbot approve my application?,chatbot_capabilities,account_pending,1,0.63
+pwede bang ang anak ko ang kumuha ng certificate,document_pickup_representative,document_for_dependent,1,0.66
+paano ang bayad kapag nag-request online,payment_info,document_request_process,1,0.63
+walang online account ang pasyente pwede bang mairegister?,health_patient_record,document_walk_in,1,0.68
+clearance ng anak ko na 16,document_for_dependent,document_clearance,1,0.62
+deactivate my account,privacy_my_data,account_pending,1,0.69
+can you process my driver's license application?,out_of_scope,chatbot_capabilities,1,0.66
 gawan mo ako ng tula,out_of_scope,chatbot_capabilities,1,0.61
-paano gamitin ang camera para sa account,account_identity_verification,account_access,1,0.58
-ang bagal mo,assistant_sleeping,chatbot_capabilities,1,0.66
-ano ang mga serbisyo ng document request?,document_list,document_request_process,1,0.62
-document request services,document_list,document_request_process,1,0.63
-mark as ready for release,document_request_process,document_pickup,1,0.59
-immunization schedule,health_center_schedule,health_immunization_record,1,0.59
-can staff register a resident without creating an online account?,census_registration,document_walk_in,1,0.59
-magkano ang singil sa tubig,out_of_scope,payment_info,1,0.59
-can this chatbot approve my application?,chatbot_capabilities,account_pending,1,0.60
-paano kumuha ng barangay clearance para sa negosyo,service_not_offered,document_clearance,1,0.76
-walang online account ang pasyente pwede bang mairegister?,health_patient_record,document_walk_in,1,0.66
-can a patient be registered without an online account?,health_patient_record,document_walk_in,1,0.64
-pwede ba hingin ang kopya ng consultation record,health_consultation_history,health_privacy_access,1,0.64
-ano ang mga kailangan para mapasama sa listahan ng residente,census_requirements,census_registration,1,0.63
-do you share my personal data,data_privacy,privacy_my_data,1,0.76
-what else can the system do besides certificates?,system_overview,document_list,1,0.65
+paano gamitin ang camera para sa account,account_identity_verification,account_access,1,0.60
+ano ang mga serbisyo ng document request?,document_list,document_request_process,1,0.59
+document request services,document_list,document_request_process,1,0.66
+who can see my health record,health_privacy_access,health_patient_record,1,0.59
+data privacy act,data_privacy,privacy_my_data,1,0.59
+paano magapply ng mayor's permit para sa negosyo?,out_of_scope,service_not_offered,1,0.69
+magkano ang singil sa tubig,out_of_scope,payment_info,1,0.58
+paano pumili kung kailan kukunin ang dokumento,document_pickup_time,document_pickup,1,0.58
+can a patient be registered without an online account?,health_patient_record,document_walk_in,1,0.60
+6 digit code,account_two_factor,account_password_reset,1,0.60
+disable two-factor of a staff member,admin_tools,account_two_factor,1,0.74

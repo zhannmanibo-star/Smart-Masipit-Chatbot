@@ -306,16 +306,32 @@ STAFF_RESPONSES = {
     },
     "health_maternal": {
         "fil": (
-            "Buksan ang pasyente sa Health Records, tapos ang tab na Maternal records (lumalabas lang ito sa babaeng "
-            "pasyente). Gumawa ng hiwalay na maternal record bawat pagbubuntis at pindutin ang Save maternal record. "
-            "Sa loob nito, idagdag ang bawat check-up sa Add antepartum visit, at ang mga pagtatama sa Corrections "
-            "and clarifications. May printable form, pero draft pa ito habang hinihintay ang official template."
+            "Buksan ang pasyente sa Health Records, tapos ang tab na Maternal records (sa babaeng pasyente lang).\n"
+            "\n"
+            "1. Gumawa ng hiwalay na maternal record bawat pagbubuntis at pindutin ang Save maternal record.\n"
+            "2. Sa loob nito:\n"
+            "• bawat check-up: Add antepartum visit\n"
+            "• Td, FeSO4, CaCO3, iodine, deworming: Supplements given\n"
+            "• ultrasound, CBC at blood type, urinalysis, RPR, HIV test, HBsAg: Laboratory and imaging tests\n"
+            "• panganganak: Record the delivery (isang beses lang; LBW kapag mas mababa sa 2.5 kg ang timbang)\n"
+            "• pagkatapos manganak: Add postpartum visit (lalabas lang kapag may delivery na)\n"
+            "3. Mga pagtatama: Corrections and clarifications. Hindi binubura ang orihinal.\n"
+            "\n"
+            "Ang Print preview ay 2 pahina na may pirma ng midwife at nurse. Draft pa ito habang hinihintay ang official template."
         ),
         "en": (
-            "Open the patient in Health Records, then the Maternal records tab (it shows only for female patients). "
-            "Make a separate maternal record for each pregnancy and press Save maternal record. Inside it, add each "
-            "check-up under Add antepartum visit, and corrections under Corrections and clarifications. There is a "
-            "printable form, but it is still a draft until the official template is confirmed."
+            "Open the patient in Health Records, then the Maternal records tab (female patients only).\n"
+            "\n"
+            "1. Make a separate maternal record for each pregnancy and press Save maternal record.\n"
+            "2. Inside it:\n"
+            "• each check-up: Add antepartum visit\n"
+            "• Td, FeSO4, CaCO3, iodine, deworming: Supplements given\n"
+            "• ultrasound, CBC and blood type, urinalysis, RPR, HIV test, HBsAg: Laboratory and imaging tests\n"
+            "• the birth: Record the delivery (once only; LBW when the weight is below 2.5 kg)\n"
+            "• after the birth: Add postpartum visit (shown only once a delivery is recorded)\n"
+            "3. Corrections: Corrections and clarifications. The original is kept.\n"
+            "\n"
+            "The Print preview has 2 pages with the midwife's and nurse's signatures. It is still a draft until the official template is confirmed."
         ),
     },
     "health_privacy_access": {

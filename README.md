@@ -140,14 +140,14 @@ be compared fairly.
 | `confusion_report.py` | Which topics the model mixes up most, with example questions → `confusion_report.csv` |
 | `review_feedback.py` | Turns the Assistant Feedback CSV from SMART MASIPIT into a list for a person to label |
 
-Targets and results (November 30, 2026, night; 242 resident and 85 staff test questions):
+Targets and results (December 1, 2026; 246 resident and 100 staff test questions):
 
 | Measure | Target | Residents | Staff |
 |---|---|---|---|
 | Wrong answer (answered with confidence but wrong) | ≤ 5% | 0.4% | 0% |
-| Right answer or right suggestion | ≥ 90% | 99.6% | 98.8% |
-| Right answer directly | ≥ 80% | 83.3% | 83.5% |
-| Not answered | ≤ 5% | 0.4% | 1.2% |
+| Right answer or right suggestion | ≥ 90% | 98.7% | 99.0% |
+| Right answer directly | ≥ 80% | 82.3% | 82.0% |
+| Not answered | ≤ 5% | 1.3% | 1.0% |
 | Out-of-scope questions refused | ≥ 95% | 92.9% (13 of 14) | — |
 
 The one wrong answer is "dito ba magbabayad ng amilyar" (real property tax is

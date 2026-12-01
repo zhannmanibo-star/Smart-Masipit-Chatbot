@@ -90,7 +90,7 @@
     "Piliin ang kaukulang certificate o permit sa document request form at kumpletuhin ang additional fields na ipinapakita. Para sa First-Time Jobseeker Certification, sinusuri rin ng staff ang signed oath at reference nito. Ang draft na hindi pa napipirmahan ay hindi signed oath. Kumpirmahin sa barangay ang eligibility at supporting requirements."
   ],
   "health_maternal": [
-    "May maternal records module para sa authorized health staff. Mula sa patient profile, maaaring gumawa ng hiwalay na record bawat pregnancy, magtala ng antepartum visits, at magdagdag ng correction notes. Draft pa ang printable maternal form habang hinihintay ang official template confirmation. Makipag-ugnayan sa health staff para sa registration; hindi nakikita ng chatbot ang clinical details."
+    "May maternal records module para sa authorized health staff.\n\n• Hiwalay na record bawat pagbubuntis, kasama ang antepartum visits, mga supplement na ibinigay (Td, iron, calcium, iodine, deworming), laboratory at ultrasound, panganganak (delivery) at postpartum visits.\n• May printable na form, pero draft pa ito habang hinihintay ang official template.\n\nMakipag-ugnayan sa health staff para sa registration o kopya. Hindi nakikita ng chatbot ang clinical details."
   ],
   "health_blood_pressure": [
     "Authorized health staff ang nag-eencode ng blood pressure sa consultation form.\n\n• Magkahiwalay ang systolic at diastolic fields, sa mmHg. Ilagay ang parehong values.\n• Kung hindi nasukat, iwanang blanko ang dalawa; huwag mag-imbento ng reading.\n\nPara sa interpretasyon ng resulta, makipag-ugnayan sa health professional. Hindi nagbibigay ng clinical interpretation ang chatbot."
@@ -114,7 +114,7 @@
     "Kailangang 13 taong gulang pataas para gumawa ng sariling SMART MASIPIT account. Kung mas bata, ang naka-link na magulang o guardian ang maaaring mag-request ng dokumento para sa kanya. Kung naka-record na ang bata sa barangay at nag-register siya pagdating ng 13, iuugnay ng Secretary o Captain ang bagong account sa existing record habang nagve-verify."
   ],
   "account_profile_settings": [
-    "Buksan ang My profile sa pamamagitan ng pag-click sa inyong avatar sa kanang itaas. Makikita rito ang inyong resident information, household, at account details. Maaaring mag-upload ng profile photo (JPG, PNG, o WebP, hanggang 4 MB) at magpalit ng password gamit ang Change password; hindi bababa sa 12 characters ang bagong password. Ang ibang resident details ay ina-update ng barangay staff."
+    "Buksan ang My profile sa pamamagitan ng pag-click sa inyong avatar sa kanang itaas. Makikita rito ang inyong resident information, household, at account details. Maaaring mag-upload ng profile photo (JPG, PNG, o WebP, hanggang 4 MB) at magpalit ng password gamit ang Change password; hindi bababa sa 12 characters ang bagong password. Ang ibang resident details ay ina-update ng barangay staff. Para mag-sign out, buksan ang parehong avatar menu at piliin ang Sign out (sa phone: Menu → Sign out)."
   ],
   "census_sitio": [
     "May pitong sitio ang Barangay Masipit: Balaasan, Mataas na Kahoy (Road I), Centro, Irrigation Site, Masitao, Pulapog, at Road II. Piliin ang sitio kung saan kayo kasalukuyang nakatira. Kung lumipat kayo sa ibang sitio, makipag-ugnayan sa barangay staff para ma-update ang inyong record."

@@ -278,13 +278,12 @@ ENGLISH_RESPONSES = {
     ),
 
     "health_maternal": (
-        "The maternal records module is for authorized health "
-        "staff. From a patient profile, staff can create a "
-        "separate record for each pregnancy, record antepartum "
-        "visits, and add correction notes. The printable maternal "
-        "form is still a draft pending confirmation of the "
-        "official template. Contact health staff for registration. "
-        "The chatbot cannot view clinical details."
+        "The maternal records module is for authorized health staff.\n"
+        "\n"
+        "• Each pregnancy has its own record, with antepartum visits, supplements given (Td, iron, calcium, iodine, deworming), laboratory and ultrasound results, the delivery and postpartum visits.\n"
+        "• There is a printable form, but it is still a draft until the official template is confirmed.\n"
+        "\n"
+        "Contact health staff for registration or a copy. The chatbot cannot view clinical details."
     ),
 
     "health_blood_pressure": (
@@ -362,7 +361,7 @@ ENGLISH_RESPONSES = {
         "with Change password; the new password must be at least "
         "12 characters. Other resident details are updated by "
         "barangay staff. To sign out, open the same avatar menu "
-        "and choose Sign out."
+        "and choose Sign out (on a phone: Menu → Sign out)."
     ),
 
     "census_sitio": (

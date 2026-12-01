@@ -84,3 +84,18 @@ nasira ang phone ng health worker hindi maka-login sa 2fa,admin_tools
 paano palitan ang status sa ready for release,document_request_process
 listahan ng mga kukuha ng dokumento ngayong araw,document_pickup
 paano tingnan ang mga pickup na naka-schedule bukas,document_pickup
+paano i-record ang panganganak ng pasyente,health_maternal
+saan ilalagay ang postpartum checkup,health_maternal
+saan itatala ang ultrasound ng buntis,health_maternal
+saan ilalagay ang ferrous sulfate na binigay sa buntis,health_maternal
+paano ilagay ang resulta ng hbsag at rpr,health_maternal
+how do i record the delivery of a patient,health_maternal
+where do i add postpartum visits,health_maternal
+saan ilalagay ang birth weight ng baby,health_maternal
+nanganak na yung pasyente saan ko ilalagay,health_maternal
+bakit hindi ako makapag add ng postpartum visit,health_maternal
+saan ilalagay ang td na binigay sa buntis,health_maternal
+pano ko mapi-print yung buong maternal form,health_maternal
+may pirma ba ng midwife sa maternal form,health_maternal
+saan ilalagay ang vitamin a pagkatapos manganak,health_maternal
+paano mag record ng bakuna ng bata,health_immunization_record
