@@ -15,16 +15,16 @@
     "Piliin ang Certificate of Indigency sa document request form at ilagay ang layunin ng request. Susuriin ng authorized barangay personnel ang eligibility at supporting information bago aprubahan. Para sa confirmed requirements at anumang bayad, makipag-ugnayan sa barangay office."
   ],
   "document_request_process": [
-    "Maaaring magsumite online gamit ang approved resident account o magpa-encode ng walk-in request sa barangay hall. Dadaan ang request sa review at approval o rejection. Kapag approved, ihahanda muna ng staff ang dokumento. Hintayin ang Ready for release at basahin ang pickup instructions bago pumunta. Sa barangay office ginagawa ang printing at release."
+    "Magsumite online gamit ang approved resident account, o magpa-encode ng walk-in request sa barangay hall.\n\n1. Piliin ang dokumento, ilang kopya, at ang layunin. Makikita ang bayad bago ipasa.\n2. Rereview-hin ito ng barangay at aaprubahan o tatanggihan.\n3. Kapag Approved, magbayad sa barangay hall kung may fee; ihahanda ng staff ang dokumento.\n4. Hintayin ang Ready for release, pumili ng pickup time, at dalhin ang valid ID.\n\nIsang bukas na request lang bawat dokumento. Para sa isa pang kopya ng na-release na, gamitin ang Request another copy."
   ],
   "document_status": [
-    "Buksan ang My Document Requests para makita ang actual status ng inyong request. Maaaring Submitted, Under review, Approved, Rejected, Ready for release, Released, o Closed — Not released. Ang Approved ay para sa document preparation pa lamang. Kapag naka-sign in ka bilang resident, makikita sa ibaba ng sagot na ito ang mga bukas mong request."
+    "Buksan ang My Document Requests para makita ang actual status ng inyong request: Submitted, Under review, Approved, Rejected, Ready for release, Released, Cancelled, o Closed — Not released. Ang Approved ay para sa document preparation pa lamang (at ito ang oras para magbayad kung may fee). Kapag naka-sign in ka bilang resident, makikita sa ibaba ng sagot na ito ang mga bukas mong request."
   ],
   "payment_info": [
-    "Walang online payment feature sa kasalukuyang SMART MASIPIT. Hindi rin ako makapagkukumpirma ng eksaktong fee o exemption para sa bawat certificate. Makipag-ugnayan sa barangay office para sa applicable fees at paraan ng pagbabayad."
+    "Ang bayad sa dokumento ay itinatakda ng barangay at makikita sa request form bago ipasa (bawat kopya). Kapag \"Free\" ang nakalagay, walang bayad.\n\n• Magbabayad lamang kapag Approved na ang request; may abiso kayo.\n• Sa barangay hall magbayad: cash, o GCash / Maya sa account ng barangay. Walang dagdag na singil.\n• Ang Treasurer ang magbibigay ng Official Receipt (OR). Hindi ire-release ang dokumento hangga't hindi bayad.\n\nKapag may bukas kang request, makikita sa ibaba kung may babayaran pa."
   ],
   "health_patient_record": [
-    "Maaaring mag-register ng patient ang authorized health staff kahit walang online resident account ang pasyente. Hahanapin muna ang existing resident record. Kung wala, maaaring magdagdag ng resident at patient record sa health registration flow matapos ma-verify ang impormasyon. Hindi ito awtomatikong gumagawa ng online account."
+    "Maaaring mag-register ng patient ang health worker (BHW), kahit sa pagbabahay-bahay at kahit walang online account ang pasyente. Hahanapin muna ang existing resident record; kung wala, idadagdag ang resident at patient record matapos ma-verify ang impormasyon. Hindi ito gagawa ng dobleng record, at sinusuri ito ng Secretary. Hindi rin ito awtomatikong gumagawa ng online account."
   ],
   "health_consultation_history": [
     "Authorized health staff ang nagtatala ng consultations at nagre-review ng consultation history. Ang corrections o clarifications ay itinatala bilang addendum upang mapanatili ang original entry. Para sa sariling record, makipag-ugnayan sa health staff. Hindi ito mababasa ng chatbot."
@@ -42,7 +42,7 @@
     "Ang chatbot na ito ay gabay sa paggamit ng SMART MASIPIT. Hindi ito nagbibigay ng diagnosis, interpretasyon ng clinical readings, reseta, o dosage ng gamot. Makipag-ugnayan sa qualified health professional para sa inyong health concern."
   ],
   "census_registration": [
-    "Magkaiba ang resident registry record at online account. Maaaring magdagdag ang authorized staff ng resident record kahit walang online account ang tao. Para magkaroon ng online access, gumawa ng resident account at kumpletuhin ang barangay verification."
+    "Magkaiba ang resident registry record at online account. Ang Secretary, ang barangay staff, at ang health worker (BHW) sa pagbabahay-bahay ay puwedeng magdagdag ng resident record kahit walang online account ang tao.\n\n• Isang record lang bawat tao: sinusuri ng system kung nasa listahan na kayo.\n• Kapag gumawa kayo ng account mamaya, iuugnay ito ng barangay sa parehong record pagkatapos ng verification.\n• May Suffix (Jr., Sr., III) sa form kung bahagi ito ng pangalan."
   ],
   "census_requirements": [
     "Nagtatala ang resident registry ng pangalan, birth date, sex, sitio, address, at contact number kung mayroon. Authorized staff ang nagve-verify ng impormasyon. Para sa eksaktong supporting documents na kailangan, makipag-ugnayan sa barangay office."
@@ -51,7 +51,7 @@
     "Authorized barangay staff ang namamahala sa household records, membership, at head assignment. Makipag-ugnayan sa staff para sa paglipat o pagwawasto. Walang self-service household editing ang resident account."
   ],
   "census_duplicate_check": [
-    "May duplicate checking sa resident registration. Kapag may posibleng kaparehong pangalan at birth date, kailangang i-review ng staff ang existing record. Huwag gumawa ng panibagong record para lamang malampasan ang duplicate warning."
+    "Isang record lang dapat bawat tao. Bago mag-save, hinahanap ng system ang kaparehong record kahit iba ang pagkakasulat: \"Ma.\" at \"Maria\", walang pangalawang pangalan, may Jr., o maliit na typo.\n\n• Kapag halos tiyak na pareho, hindi gagawa ng bagong record; ang dating record ang gagamitin.\n• Kapag na-register na kayo ng BHW at gumawa kayo ng account, iuugnay ang account sa parehong record.\n• May napansin kayong dalawang record ninyo? Sabihin sa barangay office para maayos ng Secretary."
   ],
   "census_summary": [
     "Authorized barangay personnel ang nakakakita ng demographic summaries mula sa saved resident records. Para sa report inquiries, makipag-ugnayan sa barangay office. Hindi nakakakuha ng live census figures ang chatbot."
@@ -165,7 +165,7 @@
     "Hindi pa kasama sa SMART MASIPIT ang cedula (community tax certificate), blotter o reklamo, at barangay business clearance o permit. Pumunta sa barangay hall para dito. Para sa oras ng opisina at lokasyon, itanong lang sa akin. Kung may tanong kayo para sa barangay staff, pindutin ang \"Itanong sa barangay staff\" sa ilalim ng sagot."
   ],
   "document_cancel": [
-    "Hindi pa puwedeng i-cancel ang document request online.\n\n• Makipag-ugnayan sa barangay office o gamitin ang \"Itanong sa barangay staff\"; kaya ng staff na isara ang request.\n• Pickup time lang ang aalisin o papalitan? Buksan ang request sa My Document Requests → Change pickup time o Remove my pickup time.\n• Mali ang na-request? Puwede kayong mag-request ulit ng tamang dokumento."
+    "Puwede ninyong i-cancel ang request habang Submitted o Under review pa ito.\n\n1. Buksan ang request sa My Document Requests.\n2. Pindutin ang Cancel this request at kumpirmahin.\n\n• Kapag Approved na, hindi na ito maka-cancel online; makipag-ugnayan sa barangay office o gamitin ang \"Itanong sa barangay staff\".\n• Pickup time lang ang papalitan? Change pickup time o Remove my pickup time sa parehong page.\n• Puwede kayong mag-request ulit anumang oras."
   ],
   "document_pickup_representative": [
     "Walang setting sa SMART MASIPIT para magtalaga ng ibang kukuha ng dokumento. Bago pumunta ang ibang tao, itanong muna sa barangay office (o sa \"Itanong sa barangay staff\") kung pinapayagan ito at ano ang kailangang dalhin, halimbawa authorization letter at ID. Hindi ko kayang kumpirmahin ang patakaran ng barangay para dito."
@@ -175,5 +175,8 @@
   ],
   "admin_tools": [
     "Para sa barangay administrator lamang ang Backups, Staff Roles at Audit Log. Kung kailangan ninyo ng tulong sa account o access, makipag-ugnayan sa administrator ng barangay."
+  ],
+  "document_copies": [
+    "Puwedeng humingi ng higit sa isang kopya sa iisang request.\n\n• Sa request form, ilagay ang bilang sa Ilang kopya (1 kung wala). May hangganan na itinakda ng barangay; kung mas marami ang kailangan, sa barangay hall na mag-request.\n• Ang bayad ay bawat kopya, halimbawa ₱50 × 3 = ₱150. Lalabas ang kabuuan bago ipasa.\n• Kapag nakuha na ang dokumento at kailangan pa ng isa, buksan ito sa My Document Requests at pindutin ang Humingi ng isa pang kopya. Bagong request ito na pareho ang detalye; susuriin at babayaran ulit.\n• Kailangang baguhin ang bilang bago magbayad? Sabihin sa barangay staff."
   ]
 }

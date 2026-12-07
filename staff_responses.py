@@ -39,16 +39,20 @@ STAFF_RESPONSES = {
     },
     "document_request_process": {
         "fil": (
-            "Sa Document Processing, buksan ang request at sundan ang mga hakbang: Start review, saka "
-            "Approval decision (approve o reject na may dahilan), Prepare certificate, Mark ready for release, "
-            "at Record actual release kapag nakuha na. Naitatala ang bawat hakbang sa Request history. "
-            "Para sa residenteng pumunta sa barangay hall, gamitin ang walk-in request."
+            "Sa Document Processing, buksan ang request at sundan ang mga hakbang: Start review, Approval decision (approve o reject na may dahilan), Prepare certificate, Mark ready for release, at Record actual release. Para sa residenteng pumunta sa barangay hall, gamitin ang walk-in request.\n"
+            "\n"
+            "• Copies: kung iba ang kailangang bilang, gamitin ang Change copies bago magbayad (sumusunod ang fee).\n"
+            "• Ang printout ay may \"Copy 1 of N\" sa bawat kopya.\n"
+            "• Pagkatapos ng release, File copy na lang ang mabubuksan (hindi valid; nakatala ang pagbukas).\n"
+            "• Kailangan ng residente ng isa pang kopya? Another copy → New walk-in request with the same details."
         ),
         "en": (
-            "In Document Processing, open the request and follow the steps: Start review, then the Approval "
-            "decision (approve, or reject with a reason), Prepare certificate, Mark ready for release, and "
-            "Record actual release once it is picked up. Every step is saved in the Request history. "
-            "For residents who come to the barangay hall, use a walk-in request."
+            "In Document Processing, open the request and follow the steps: Start review, the Approval decision (approve, or reject with a reason), Prepare certificate, Mark ready for release, and Record actual release. For residents who come to the barangay hall, use a walk-in request.\n"
+            "\n"
+            "• Copies: if a different number is needed, use Change copies before payment (the fee follows).\n"
+            "• The printout has \"Copy 1 of N\" on each copy.\n"
+            "• After release only the File copy opens (not valid; opening it is logged).\n"
+            "• The resident needs another copy? Another copy → New walk-in request with the same details."
         ),
     },
     "document_walk_in": {
@@ -151,14 +155,20 @@ STAFF_RESPONSES = {
     },
     "census_registration": {
         "fil": (
-            "Buksan ang Residents sa menu at piliin ang pagdagdag ng resident record. Ilagay ang pangalan, "
-            "birth date, sex, sitio at address. Babalaan ka ng system kapag may posibleng kaparehong record "
-            "(parehong pangalan at birth date) para hindi magdoble. Makikita ang buod sa Resident Census."
+            "Buksan ang Residents at piliin ang pagdagdag ng resident record. Ilagay ang pangalan, Suffix kung meron, birth date, sex, sitio at address.\n"
+            "\n"
+            "• Kapag halos tiyak na pareho ang tao, hindi ito ise-save; buksan ang lumang record. Kambal o talagang ibang tao? Secretary o Captain lang ang makakapagpatuloy, may dahilan na nakatala sa audit log.\n"
+            "• Kapag posibleng pareho lang, i-check muna at lagyan ng tsek bago i-save.\n"
+            "• Ang mga record na idinagdag ng BHW ay may Added by BHW · needs review: i-check at pindutin ang Mark reviewed.\n"
+            "• Ang mga dating doble ay nasa Possible duplicates."
         ),
         "en": (
-            "Open Residents in the menu and add a resident record. Enter the name, birth date, sex, sitio and "
-            "address. The system warns you about a possible existing record (same name and birth date) so it "
-            "is not entered twice. The summary is in Resident Census."
+            "Open Residents and add a resident record. Enter the name, a Suffix if any, birth date, sex, sitio and address.\n"
+            "\n"
+            "• When it is almost surely the same person, it is not saved; open the existing record. Twins or really someone else? Only the Secretary or Captain can continue, with a reason kept in the audit log.\n"
+            "• When it is only possibly the same, check first and tick the box before saving.\n"
+            "• Records added by a BHW show Added by BHW · needs review: check them and press Mark reviewed.\n"
+            "• Older doubles are listed under Possible duplicates."
         ),
     },
     "aid_programs": {
@@ -190,18 +200,18 @@ STAFF_RESPONSES = {
     },
     "treasury": {
         "fil": (
-            "Buksan ang Cashbook sa menu. Sa Record an entry, piliin ang Collection o Disbursement, ilagay ang "
-            "petsa, category, halaga, description, ang nagbayad o binayaran, at ang OR number, tapos Save entry. "
-            "Hindi na maaaring i-edit o burahin ang entry: kung nagkamali, i-void ito na may dahilan at itala "
-            "ulit. Treasurer lang ang nakakapagtala at nakakapag-void; nakikita ito ng Punong Barangay at "
-            "administrator. Ang buwanang buod ay nasa Financial report."
+            "Buksan ang Cashbook sa menu. Sa Record an entry, piliin ang Collection o Disbursement, ilagay ang petsa, category, halaga, description, ang nagbayad o binayaran, at ang OR number, tapos Save entry. Hindi na maaaring i-edit o burahin ang entry: kung nagkamali, i-void ito na may dahilan at itala ulit. Treasurer lang ang nakakapagtala at nakakapag-void; nakikita ito ng Punong Barangay at administrator.\n"
+            "\n"
+            "• Bayad sa dokumento: itala sa Document payments; kusa itong pumapasok sa Cashbook.\n"
+            "• Halaga bawat dokumento at bilang ng kopya: Document fees.\n"
+            "• Buwanang buod: Financial report."
         ),
         "en": (
-            "Open Cashbook in the menu. Under Record an entry, choose Collection or Disbursement, enter the date, "
-            "category, amount, description, who paid or was paid, and the OR number, then Save entry. Entries "
-            "cannot be edited or deleted: if you make a mistake, void the entry with a reason and record it again. "
-            "Only the Treasurer can record and void entries; the Punong Barangay and administrator can view them. "
-            "The monthly summary is in Financial report."
+            "Open Cashbook in the menu. Under Record an entry, choose Collection or Disbursement, enter the date, category, amount, description, who paid or was paid, and the OR number, then Save entry. Entries cannot be edited or deleted: if you make a mistake, void the entry with a reason and record it again. Only the Treasurer can record and void entries; the Punong Barangay and administrator can view them.\n"
+            "\n"
+            "• Document fees paid: record them in Document payments; they go into the Cashbook by themselves.\n"
+            "• Fee per document and the copies limit: Document fees.\n"
+            "• Monthly summary: Financial report."
         ),
     },
     "witnessed_documents": {
@@ -251,18 +261,18 @@ STAFF_RESPONSES = {
     },
     "health_patient_record": {
         "fil": (
-            "Buksan ang Health Records sa menu at pindutin ang + Register patient. Hanapin muna ang residente sa "
-            "Find an existing resident at piliin siya para hindi madoble ang record. Kung wala siyang resident "
-            "record, gamitin ang Patient has no resident record? para idagdag ang resident at patient record matapos "
-            "i-verify ang detalye. Sa patient profile, gamitin ang mga tab sa itaas: Consultations & BP, Health "
-            "history, Immunizations at Maternal records."
+            "Buksan ang Health Records at pindutin ang + Register patient. Hanapin muna ang residente sa Find an existing resident.\n"
+            "\n"
+            "• Wala pang resident record (halimbawa sa pagbabahay-bahay)? Gamitin ang Patient has no resident record? Sinusuri ng system kung nasa listahan na ang tao; kapag halos tiyak na pareho, hindi ito ise-save.\n"
+            "• Ang bagong record ay may marka para i-check ng Secretary; kapag gumawa ng account ang residente, iuugnay ito sa parehong record.\n"
+            "• Sa patient profile: Consultations & BP, Health history, Immunizations at Maternal records."
         ),
         "en": (
-            "Open Health Records in the menu and press + Register patient. First look for the resident under Find "
-            "an existing resident and select them, so the record is not doubled. If they have no resident record, "
-            "use Patient has no resident record? to add the resident and patient record after checking the details. "
-            "On the patient profile, use the tabs at the top: Consultations & BP, Health history, Immunizations and "
-            "Maternal records."
+            "Open Health Records and press + Register patient. First look for the resident under Find an existing resident.\n"
+            "\n"
+            "• No resident record yet (for example on a house visit)? Use Patient has no resident record? The system checks whether the person is already listed; when it is almost surely the same person, it is not saved.\n"
+            "• The new record is marked for the Secretary to check; if the resident later makes an account, it is linked to that same record.\n"
+            "• On the patient profile: Consultations & BP, Health history, Immunizations and Maternal records."
         ),
     },
     "health_consultation_history": {
@@ -362,6 +372,56 @@ STAFF_RESPONSES = {
             "it in Excel. It has counts only, no names or health information. A few current numbers are shown below."
         ),
     },
+    "document_copies": {
+        "fil": (
+            "Makikita sa request ang Copies at ang badge na Print N copies.\n"
+            "\n"
+            "• Change copies: puwede habang bukas ang request at hindi pa bayad. Ang fee ay sumusunod sa dating presyo bawat kopya; kinakansela ang hindi pa bayad na QR.\n"
+            "• Ang hangganan para sa online request ay nasa Document fees → Copies per request (Secretary o Treasurer); sa walk-in, mas marami ang puwede.\n"
+            "• Sa released na request: Another copy → New walk-in request with the same details."
+        ),
+        "en": (
+            "The request shows Copies and a Print N copies badge.\n"
+            "\n"
+            "• Change copies: possible while the request is open and not paid. The fee follows the price per copy from when it was sent; an unpaid QR is cancelled.\n"
+            "• The limit for online requests is in Document fees → Copies per request (Secretary or Treasurer); walk-ins may ask for more.\n"
+            "• On a released request: Another copy → New walk-in request with the same details."
+        ),
+    },
+    "payment_info": {
+        "fil": (
+            "Itinatakda ang fee sa Document fees (bawat kopya; Secretary o Treasurer). Binabayaran ito pagkatapos ng approval.\n"
+            "\n"
+            "1. Buksan ang Document payments. Nandoon ang mga approved na hindi pa bayad.\n"
+            "2. Piliin ang paraan: Cash, GCash o Maya (ilagay ang reference number mula sa app ng barangay).\n"
+            "3. Ilagay ang OR number at petsa, tapos i-save. Kusa itong naitatala sa Cashbook.\n"
+            "\n"
+            "Puwedeng gawing libre na may dahilan (Free of charge). Hindi mare-release ang dokumentong hindi pa bayad."
+        ),
+        "en": (
+            "The fee is set in Document fees (per copy; Secretary or Treasurer). It is paid after approval.\n"
+            "\n"
+            "1. Open Document payments. Approved requests that are not paid are listed there.\n"
+            "2. Choose how it was paid: Cash, GCash or Maya (enter the reference number from the barangay's app).\n"
+            "3. Enter the OR number and date, then save. It is recorded in the Cashbook by itself.\n"
+            "\n"
+            "It can be given free with a reason (Free of charge). A document that is not paid cannot be released."
+        ),
+    },
+    "census_duplicate_check": {
+        "fil": (
+            "Iisang duplicate check ang gamit ng Residents, ng BHW at ng Account Approval: parehong birth date at apelyido, at tugmang pangalan (\"Ma.\"/\"Maria\", walang pangalawang pangalan, Jr., maliit na typo).\n"
+            "\n"
+            "• Para sa mga dating doble: Residents → Possible duplicates. Buksan ang dalawa, piliin ang itatabi, ilipat ang household o account, at hilingin sa Administrator na alisin ang isa.\n"
+            "• Sa Account Approval, nasa itaas ng suggestions ang Very likely the same person; i-link ito imbes na gumawa ng bago."
+        ),
+        "en": (
+            "Residents, the BHW and Account Approval use one duplicate check: same birth date and last name, and a matching first name (\"Ma.\"/\"Maria\", a missing second name, Jr., a small typo).\n"
+            "\n"
+            "• For older doubles: Residents → Possible duplicates. Open both, choose the one to keep, move the household or account, and ask the Administrator to remove the other.\n"
+            "• In Account Approval, Very likely the same person is at the top of the suggestions; link it instead of making a new one."
+        ),
+    },
 }
 
 STAFF_RESPONSES["admin_tools"] = {
@@ -394,6 +454,9 @@ STAFF_RESPONSES["admin_tools"] = {
 # (for example health staff asking about document processing) get the
 # usual answer.
 STAFF_AREAS = {
+    "census_duplicate_check": "residents",
+    "payment_info": "treasury",
+    "document_copies": "documents",
     "document_qr_code": "documents",
     "document_status": "documents",
     "document_request_process": "documents",

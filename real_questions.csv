@@ -245,3 +245,13 @@ may record ba ng panganganak ko sa health center,health_maternal
 naitatala ba ang postpartum checkup ko,health_maternal
 ano ang pwedeng vitamins sa nagbubuntis,health_no_advice
 normal ba ang timbang ng baby ko na 2.3 kg,health_no_advice
+"pwede ba dalawang kopya ng barangay clearance",document_copies
+"magkano po kung apat na kopya",document_copies
+"kailangan ko pa ng isang kopya ng residency na nakuha ko na",document_copies
+"how do i get an extra copy of my certificate",document_copies
+"ilang copies ang max sa online request",document_copies
+"pwede ba magbayad gcash sa barangay",payment_info
+"kailan po magbabayad ng fee",payment_info
+"pano po i cancel yung request ko kanina",document_cancel
+"bhw nag register sakin dati, pag gumawa ako account madodoble ba",census_duplicate_check
+"where do i put jr in my name when registering",census_registration

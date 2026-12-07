@@ -42,22 +42,18 @@ ENGLISH_RESPONSES = {
     ),
 
     "document_request_process": (
-        "You may submit a request online using an approved resident "
-        "account or ask staff to encode a walk-in request at the "
-        "barangay hall. The request will be reviewed and approved "
-        "or rejected. After approval, staff must prepare the document. "
-        "Wait until its status is Ready for release and read the "
-        "pickup instructions before visiting. Printing and release "
-        "are handled at the barangay office."
+        "Submit online with an approved resident account, or ask staff to encode a walk-in request at the barangay hall.\n"
+        "\n"
+        "1. Choose the document, how many copies, and the purpose. The fee is shown before you submit.\n"
+        "2. The barangay reviews it and approves or rejects it.\n"
+        "3. Once Approved, pay at the barangay hall if there is a fee; staff prepare the document.\n"
+        "4. Wait for Ready for release, choose a pickup time, and bring a valid ID.\n"
+        "\n"
+        "One open request per document. For another copy of a released document, use Request another copy."
     ),
 
     "document_status": (
-        "Open My Document Requests to view your actual request status. "
-        "Statuses include Submitted, Under review, Approved, Rejected, "
-        "Ready for release, Released, and Closed — Not released. Approved "
-        "means the request is approved for document preparation; it does "
-        "not yet mean the document is ready for pickup. When you are signed "
-        "in as a resident, your open requests are shown below this answer."
+        "Open My Document Requests to view your actual request status: Submitted, Under review, Approved, Rejected, Ready for release, Released, Cancelled, or Closed — Not released. Approved means the request is approved for document preparation (and it is time to pay if there is a fee); it does not yet mean the document is ready for pickup. When you are signed in as a resident, your open requests are shown below this answer."
     ),
 
     "service_not_offered": (
@@ -69,11 +65,23 @@ ENGLISH_RESPONSES = {
     ),
 
     "document_cancel": (
-        "A document request cannot be cancelled online yet.\n"
+        "You can cancel a request while it is still Submitted or Under review.\n"
         "\n"
-        "• Contact the barangay office or use \"Ask barangay staff\"; staff can close the request.\n"
-        "• Only the pickup time? Open the request in My Document Requests → Change pickup time or Remove my pickup time.\n"
-        "• Requested the wrong document? You can request the right one."
+        "1. Open the request in My Document Requests.\n"
+        "2. Press Cancel this request and confirm.\n"
+        "\n"
+        "• Once it is Approved, it can no longer be cancelled online; contact the barangay office or use \"Ask barangay staff\".\n"
+        "• Only the pickup time? Use Change pickup time or Remove my pickup time on the same page.\n"
+        "• You can file a new request anytime."
+    ),
+
+    "document_copies": (
+        "You can ask for more than one copy in one request.\n"
+        "\n"
+        "• On the request form, enter the number under Number of copies (1 if you need one). The barangay sets a limit; for more, request at the barangay hall.\n"
+        "• The fee is per copy, for example ₱50 × 3 = ₱150. The total is shown before you submit.\n"
+        "• If you already received the document and need another, open it in My Document Requests and press Request another copy. It is a new request with the same details; it is checked and paid again.\n"
+        "• Need a different number before paying? Tell the barangay staff."
     ),
 
     "document_pickup_representative": (
@@ -99,19 +107,17 @@ ENGLISH_RESPONSES = {
     ),
 
     "payment_info": (
-        "SMART MASIPIT currently has no online payment feature. "
-        "I cannot confirm the exact fee or exemption for each "
-        "certificate. Contact the barangay office for applicable "
-        "fees and payment instructions."
+        "The document fee is set by the barangay and is shown on the request form before you submit (per copy). \"Free\" means there is no fee.\n"
+        "\n"
+        "• Pay only once the request is Approved; you will be notified.\n"
+        "• Pay at the barangay hall: in cash, or by GCash / Maya to the barangay's account. No extra fee.\n"
+        "• The Treasurer gives you an Official Receipt (OR). The document is not released until it is paid.\n"
+        "\n"
+        "If you have an open request, what you still have to pay is shown below."
     ),
 
     "health_patient_record": (
-        "Authorized health staff can register a patient even without "
-        "an online resident account. Staff first look for an existing "
-        "resident record. If none exists, they can add a resident "
-        "and patient record through the health registration workflow "
-        "after verifying the information. This does not automatically "
-        "create an online account."
+        "The health worker (BHW) can register a patient, including on house visits and even without an online resident account. They first look for an existing resident record; if there is none, they add the resident and patient record after verifying the information. It does not make a second record of the same person, and the Secretary checks it. It does not create an online account."
     ),
 
     "health_consultation_history": (
@@ -151,11 +157,11 @@ ENGLISH_RESPONSES = {
     ),
 
     "census_registration": (
-        "A resident registry record and an online account are "
-        "different. Authorized staff can add a resident record "
-        "even if the person has no online account. To access "
-        "online resident services, create a resident account "
-        "and complete barangay verification."
+        "A resident registry record and an online account are different. The Secretary, barangay staff, and the health worker (BHW) on house visits can add a resident record even if the person has no online account.\n"
+        "\n"
+        "• One record per person: the system checks whether you are already listed.\n"
+        "• If you make an account later, the barangay links it to that same record after verification.\n"
+        "• There is a Suffix field (Jr., Sr., III) on the form if it is part of the name."
     ),
 
     "census_requirements": (
@@ -173,10 +179,11 @@ ENGLISH_RESPONSES = {
     ),
 
     "census_duplicate_check": (
-        "Resident registration includes duplicate checking. "
-        "When a possible match in name and birth date is found, "
-        "staff must review the existing record. Do not create "
-        "another record just to bypass a duplicate warning."
+        "There should be one record per person. Before saving, the system looks for the same person even when the name is written differently: \"Ma.\" and \"Maria\", a missing second name, a Jr., or a small typo.\n"
+        "\n"
+        "• When it is almost surely the same person, no new record is made; the existing one is used.\n"
+        "• If a BHW already registered you and you make an account, the account is linked to that same record.\n"
+        "• Noticed two records of yours? Tell the barangay office so the Secretary can fix it."
     ),
 
     "census_summary": (

@@ -99,3 +99,8 @@ pano ko mapi-print yung buong maternal form,health_maternal
 may pirma ba ng midwife sa maternal form,health_maternal
 saan ilalagay ang vitamin a pagkatapos manganak,health_maternal
 paano mag record ng bakuna ng bata,health_immunization_record
+"paano palitan ang number of copies ng request",document_copies
+"saan itatakda ang max na kopya",document_copies
+"paano itala ang bayad ng residente sa gcash",payment_info
+"saan makikita ang mga record na idinagdag ng bhw",census_registration
+"may doble na residente paano ayusin",census_duplicate_check

@@ -282,7 +282,7 @@
         "how to move an approved request to ready for release"
       ],
       "responses": [
-        "Maaaring magsumite online gamit ang approved resident account o magpa-encode ng walk-in request sa barangay hall. Dadaan ang request sa review at approval o rejection. Kapag approved, ihahanda muna ng staff ang dokumento. Hintayin ang Ready for release at basahin ang pickup instructions bago pumunta. Sa barangay office ginagawa ang printing at release."
+        "Magsumite online gamit ang approved resident account, o magpa-encode ng walk-in request sa barangay hall.\n\n1. Piliin ang dokumento, ilang kopya, at ang layunin. Makikita ang bayad bago ipasa.\n2. Rereview-hin ito ng barangay at aaprubahan o tatanggihan.\n3. Kapag Approved, magbayad sa barangay hall kung may fee; ihahanda ng staff ang dokumento.\n4. Hintayin ang Ready for release, pumili ng pickup time, at dalhin ang valid ID.\n\nIsang bukas na request lang bawat dokumento. Para sa isa pang kopya ng na-release na, gamitin ang Request another copy."
       ]
     },
     {
@@ -364,7 +364,7 @@
         "may update na ba sa certificate ko"
       ],
       "responses": [
-        "Buksan ang My Document Requests para makita ang actual status ng inyong request. Maaaring Submitted, Under review, Approved, Rejected, Ready for release, Released, o Closed — Not released. Ang Approved ay para sa document preparation pa lamang. Kapag naka-sign in ka bilang resident, makikita sa ibaba ng sagot na ito ang mga bukas mong request."
+        "Buksan ang My Document Requests para makita ang actual status ng inyong request: Submitted, Under review, Approved, Rejected, Ready for release, Released, Cancelled, o Closed — Not released. Ang Approved ay para sa document preparation pa lamang (at ito ang oras para magbayad kung may fee). Kapag naka-sign in ka bilang resident, makikita sa ibaba ng sagot na ito ang mga bukas mong request."
       ]
     },
     {
@@ -428,10 +428,15 @@
         "price of good moral certificate",
         "magkano ang certificate of residency",
         "magkano ang certificate of indigency",
-        "libre ba ang indigency"
+        "libre ba ang indigency",
+        "tumatanggap ba ng e-wallet ang treasurer",
+        "maya payment para sa clearance",
+        "may official receipt ba pag nagbayad",
+        "kailan ako magbabayad pagka approved",
+        "can i pay with gcash at the counter"
       ],
       "responses": [
-        "Walang online payment feature sa kasalukuyang SMART MASIPIT. Hindi rin ako makapagkukumpirma ng eksaktong fee o exemption para sa bawat certificate. Makipag-ugnayan sa barangay office para sa applicable fees at paraan ng pagbabayad."
+        "Ang bayad sa dokumento ay itinatakda ng barangay at makikita sa request form bago ipasa (bawat kopya). Kapag \"Free\" ang nakalagay, walang bayad.\n\n• Magbabayad lamang kapag Approved na ang request; may abiso kayo.\n• Sa barangay hall magbayad: cash, o GCash / Maya sa account ng barangay. Walang dagdag na singil.\n• Ang Treasurer ang magbibigay ng Official Receipt (OR). Hindi ire-release ang dokumento hangga't hindi bayad.\n\nKapag may bukas kang request, makikita sa ibaba kung may babayaran pa."
       ]
     },
     {
@@ -504,7 +509,7 @@
         "paano i-edit ang patient profile"
       ],
       "responses": [
-        "Maaaring mag-register ng patient ang authorized health staff kahit walang online resident account ang pasyente. Hahanapin muna ang existing resident record. Kung wala, maaaring magdagdag ng resident at patient record sa health registration flow matapos ma-verify ang impormasyon. Hindi ito awtomatikong gumagawa ng online account."
+        "Maaaring mag-register ng patient ang health worker (BHW), kahit sa pagbabahay-bahay at kahit walang online account ang pasyente. Hahanapin muna ang existing resident record; kung wala, idadagdag ang resident at patient record matapos ma-verify ang impormasyon. Hindi ito gagawa ng dobleng record, at sinusuri ito ng Secretary. Hindi rin ito awtomatikong gumagawa ng online account."
       ]
     },
     {
@@ -867,10 +872,17 @@
         "add new resident",
         "encode resident",
         "bagong residente d2",
-        "register resident record"
+        "register resident record",
+        "junior ako saan ko isusulat",
+        "may suffix na sr o iii sa sign up",
+        "listahan ng residenteng idinagdag ng health worker na kailangang i-check",
+        "needs review na resident records",
+        "mark reviewed sa residents",
+        "may suffix ba sa registration form",
+        "pwede ba ako i-register ng bhw sa bahay"
       ],
       "responses": [
-        "Magkaiba ang resident registry record at online account. Maaaring magdagdag ang authorized staff ng resident record kahit walang online account ang tao. Para magkaroon ng online access, gumawa ng resident account at kumpletuhin ang barangay verification."
+        "Magkaiba ang resident registry record at online account. Ang Secretary, ang barangay staff, at ang health worker (BHW) sa pagbabahay-bahay ay puwedeng magdagdag ng resident record kahit walang online account ang tao.\n\n• Isang record lang bawat tao: sinusuri ng system kung nasa listahan na kayo.\n• Kapag gumawa kayo ng account mamaya, iuugnay ito ng barangay sa parehong record pagkatapos ng verification.\n• May Suffix (Jr., Sr., III) sa form kung bahagi ito ng pangalan."
       ]
     },
     {
@@ -1034,10 +1046,16 @@
         "doble record",
         "dalawa record ko",
         "duplicate resident",
-        "may kapangalan sa record"
+        "may kapangalan sa record",
+        "na-register na ako ng bhw tapos gagawa ako ng account doble ba",
+        "magkakaroon ba ako ng bagong record kapag nag sign up ako",
+        "nasa census na ako, gagawa pa ba ng panibagong record pag nag-account",
+        "dalawa ang pangalan ko sa listahan ng residente",
+        "ma. at maria magkaibang record ba",
+        "bhw already listed me will my account make a new record"
       ],
       "responses": [
-        "May duplicate checking sa resident registration. Kapag may posibleng kaparehong pangalan at birth date, kailangang i-review ng staff ang existing record. Huwag gumawa ng panibagong record para lamang malampasan ang duplicate warning."
+        "Isang record lang dapat bawat tao. Bago mag-save, hinahanap ng system ang kaparehong record kahit iba ang pagkakasulat: \"Ma.\" at \"Maria\", walang pangalawang pangalan, may Jr., o maliit na typo.\n\n• Kapag halos tiyak na pareho, hindi gagawa ng bagong record; ang dating record ang gagamitin.\n• Kapag na-register na kayo ng BHW at gumawa kayo ng account, iuugnay ang account sa parehong record.\n• May napansin kayong dalawang record ninyo? Sabihin sa barangay office para maayos ng Secretary."
       ]
     },
     {
@@ -1727,7 +1745,8 @@
         "kailangan ba ng id sa pagkuha ng dokumento",
         "ready for release na, saan kukunin",
         "paano kunin ang certificate pag handa na",
-        "my certificate is ready, what do i do next"
+        "my certificate is ready, what do i do next",
+        "handa nang kunin ang papel ko saan pupunta"
       ],
       "responses": [
         "Hintayin ang Ready for release; ang Approved ay hindi pa nangangahulugang puwede nang kunin.\n\n• Kapag handa na, may pickup notice sa inyong request at sa email ng eligible na account.\n• Puwede ring pumili ng pickup time sa request page.\n• Sa barangay office: magdala ng isang valid ID at ipakita ang QR code o reference number (Show QR sa My Document Requests).\n\nKung may bukas kang request, makikita sa ibaba ang status at pickup time nito."
@@ -1826,7 +1845,9 @@
         "how to log hbsag result",
         "page 2 ng maternal health record",
         "pirma ng nurse in charge sa maternal form",
-        "nakatala ba sa barangay ang pagbubuntis at panganganak ko"
+        "nakatala ba sa barangay ang pagbubuntis at panganganak ko",
+        "log a birth in the pregnancy record",
+        "enter delivery details for a mother"
       ],
       "responses": [
         "May maternal records module para sa authorized health staff.\n\n• Hiwalay na record bawat pagbubuntis, kasama ang antepartum visits, mga supplement na ibinigay (Td, iron, calcium, iodine, deworming), laboratory at ultrasound, panganganak (delivery) at postpartum visits.\n• May printable na form, pero draft pa ito habang hinihintay ang official template.\n\nMakipag-ugnayan sa health staff para sa registration o kopya. Hindi nakikita ng chatbot ang clinical details."
@@ -2318,7 +2339,9 @@
         "anong araw pwede ko itakda ang pagkuha",
         "saan ilalagay ang petsa na kukunin ko ang dokumento",
         "i-reschedule ang pagkuha ng certificate",
-        "change the date of my pickup"
+        "change the date of my pickup",
+        "ilipat sa ibang araw ang pickup slot",
+        "reschedule my pickup slot"
       ],
       "responses": [
         "Puwedeng pumili ng oras ng pagkuha kapag Ready for release na ang request.\n\n1. Buksan ang request sa My Document Requests.\n2. Sa Pickup time, pumili ng petsa at oras mula sa mga bakanteng slot, tapos Save pickup time.\n3. Para palitan o alisin: Change pickup time o Remove my pickup time.\n\nSumusunod ang slots sa office days at oras ng barangay, may limitadong tao bawat slot, at walang slot sa araw na sarado ang tanggapan. Kung walang angkop na oras, makipag-ugnayan sa barangay office."
@@ -3034,10 +3057,14 @@
         "mali ang na-request ko paano ito tanggalin",
         "hindi na itutuloy ang request",
         "pwede bang ipa-cancel sa staff ang request ko",
-        "kanselahin na lang ang request"
+        "kanselahin na lang ang request",
+        "paano i cancel ang request na under review pa",
+        "nagkamali ako ng request gusto ko itigil",
+        "cancel button sa my document requests",
+        "can i withdraw a request i just submitted"
       ],
       "responses": [
-        "Hindi pa puwedeng i-cancel ang document request online.\n\n• Makipag-ugnayan sa barangay office o gamitin ang \"Itanong sa barangay staff\"; kaya ng staff na isara ang request.\n• Pickup time lang ang aalisin o papalitan? Buksan ang request sa My Document Requests → Change pickup time o Remove my pickup time.\n• Mali ang na-request? Puwede kayong mag-request ulit ng tamang dokumento."
+        "Puwede ninyong i-cancel ang request habang Submitted o Under review pa ito.\n\n1. Buksan ang request sa My Document Requests.\n2. Pindutin ang Cancel this request at kumpirmahin.\n\n• Kapag Approved na, hindi na ito maka-cancel online; makipag-ugnayan sa barangay office o gamitin ang \"Itanong sa barangay staff\".\n• Pickup time lang ang papalitan? Change pickup time o Remove my pickup time sa parehong page.\n• Puwede kayong mag-request ulit anumang oras."
       ]
     },
     {
@@ -3146,6 +3173,44 @@
       ],
       "responses": [
         "Para sa barangay administrator lamang ang Backups, Staff Roles at Audit Log. Kung kailangan ninyo ng tulong sa account o access, makipag-ugnayan sa administrator ng barangay."
+      ]
+    },
+    {
+      "tag": "document_copies",
+      "patterns": [
+        "kulang ang isang kopya na naibigay sa akin",
+        "isa pang original ng natanggap kong certificate",
+        "doble kopya ng certificate para sa dalawang opisina",
+        "kailangan ko ng 3 copies ng certificate of residency",
+        "ilang kopya ang pwede sa isang request",
+        "may limit ba ang copies na pwede kong i-request",
+        "paano mag request ng maraming kopya",
+        "dagdag na kopya ng indigency",
+        "magkano kung tatlong kopya",
+        "per copy ba ang bayad",
+        "same price ba ang bawat kopya",
+        "naubos na ang hawak kong certificate gusto ko ulit",
+        "humingi ulit ng kopya ng na-release na dokumento",
+        "request another copy",
+        "can i get two copies of my barangay clearance",
+        "how many copies can one request have",
+        "i need extra copies for different employers",
+        "is the fee charged per copy",
+        "i already picked up my certificate but i need one more",
+        "how do i order the same certificate again",
+        "number of copies sa request form",
+        "mali ang bilang ng kopya na nilagay ko",
+        "gusto kong dagdagan ang copies bago magbayad",
+        "maling dami ng copies ang nailagay",
+        "lima ang kailangan kong kopya",
+        "kopya para sa dalawang trabaho",
+        "change the number of copies before paying",
+        "more than ten copies needed",
+        "duplicate copy of released certificate",
+        "isa pang certified copy ng residency"
+      ],
+      "responses": [
+        "Puwedeng humingi ng higit sa isang kopya sa iisang request.\n\n• Sa request form, ilagay ang bilang sa Ilang kopya (1 kung wala). May hangganan na itinakda ng barangay; kung mas marami ang kailangan, sa barangay hall na mag-request.\n• Ang bayad ay bawat kopya, halimbawa ₱50 × 3 = ₱150. Lalabas ang kabuuan bago ipasa.\n• Kapag nakuha na ang dokumento at kailangan pa ng isa, buksan ito sa My Document Requests at pindutin ang Humingi ng isa pang kopya. Bagong request ito na pareho ang detalye; susuriin at babayaran ulit.\n• Kailangang baguhin ang bilang bago magbayad? Sabihin sa barangay staff."
       ]
     }
   ]

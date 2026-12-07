@@ -61,6 +61,7 @@ SUGGESTION_LABELS = {
     "assistant_sleeping": ("Bakit mabagal o natutulog ang assistant?", "Why is the assistant slow or asleep?"),
     "barangay_officials": ("Sino ang mga opisyal ng barangay?", "Who are the barangay officials?"),
     "service_not_offered": ("May cedula, blotter o business clearance ba?", "Is there a cedula, blotter or business clearance?"),
+    "document_copies": ("Ilang kopya ang pwede kong i-request?", "How many copies can I request?"),
     "document_cancel": ("Paano i-cancel ang request ko?", "How do I cancel my request?"),
     "document_pickup_representative": ("Pwede bang iba ang kumuha ng dokumento ko?", "Can someone else claim my document?"),
     "account_change_email": ("Paano palitan ang email ko?", "How do I change my email?"),
