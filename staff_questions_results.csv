@@ -15,7 +15,7 @@ paano i-record na nakuha na ang dokumento,document_pickup,document_pickup,0.80,,
 sino ang kukuha ng dokumento ngayon,document_pickup,document_pickup,0.86,,right
 saan makikita ang mga pickup ngayong araw,document_pickup,unknown,0.35,document_pickup | document_pickup_time,suggested
 paano mag encode ng walk in,document_walk_in,document_walk_in,0.97,,right
-may residente dito sa hall gusto mag request,document_walk_in,unknown,0.51,document_walk_in,suggested
+may residente dito sa hall gusto mag request,document_walk_in,document_walk_in,0.51,,right
 how to create a walk-in request,document_walk_in,document_walk_in,0.81,,right
 paano baguhin ang oras ng pickup,document_pickup_time,document_pickup_time,0.92,,right
 paano isara ang pickup sa holiday,document_pickup_time,document_pickup_time,0.74,,right
@@ -76,7 +76,7 @@ audit log,admin_tools,admin_tools,0.91,,right
 register patient,health_patient_record,health_patient_record,0.99,,right
 reports,census_summary,census_summary,0.96,,right
 may audit ba kung sino tumingin sa patient record,health_privacy_access,health_privacy_access,0.59,,right
-paano mag-add ng bagong pasyente,health_patient_record,unknown,0.56,health_patient_record,suggested
+paano mag-add ng bagong pasyente,health_patient_record,health_patient_record,0.56,,right
 nasira ang phone ng health worker hindi maka-login sa 2fa,admin_tools,unknown,0.27,account_two_factor | admin_tools,suggested
 paano palitan ang status sa ready for release,document_request_process,document_request_process,0.63,,right
 listahan ng mga kukuha ng dokumento ngayong araw,document_pickup,unknown,0.51,document_pickup | document_list,suggested
@@ -100,7 +100,7 @@ paano palitan ang number of copies ng request,document_copies,document_copies,0.
 saan itatakda ang max na kopya,document_copies,document_copies,0.79,,right
 paano itala ang bayad ng residente sa gcash,payment_info,payment_info,0.84,,right
 saan makikita ang mga record na idinagdag ng bhw,census_registration,unknown,0.16,census_registration | census_duplicate_check,suggested
-may doble na residente paano ayusin,census_duplicate_check,unknown,0.54,census_duplicate_check,suggested
+may doble na residente paano ayusin,census_duplicate_check,census_duplicate_check,0.54,,right
 mali yung OR number na nailagay ko paano palitan,treasury,treasury,0.65,,right
 san makikita kabuuang nakolekta sa documents,treasury,unknown,0.15,document_list | treasury,suggested
 void receipt treasurer,treasury,treasury,0.97,,right

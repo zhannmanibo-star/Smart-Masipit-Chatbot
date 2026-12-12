@@ -206,6 +206,15 @@ def chat(
             ),
             suggestions_offered=" | ".join(result.suggestions),
         )
+    elif result.source == "model:clear_winner":
+        # Answered below the usual confidence (clear winner): kept so the
+        # answers can be checked later.
+        log_unanswered(
+            action="answered_clear_winner",
+            question=body.message,
+            model_guess=result.intent,
+            confidence=f"{result.confidence:.2f}",
+        )
 
     language = 1 if result.lang == "en" else 0
 
@@ -221,4 +230,4 @@ def chat(
         answer_key=result.key,
         chosen_lang=result.chosen_lang,
         context=next_context(body, result),
-    )
+    )

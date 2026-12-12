@@ -10,6 +10,12 @@ BASE_DIR = Path(__file__).resolve().parent
 # Answer directly only from this confidence; below it, offer topics as buttons.
 # Raised from 0.40 when whole words were added to the model (see train.py).
 THRESHOLD = 0.58
+# A clear winner is answered too: at least CLEAR_WIN_MIN, and ahead of the
+# next topic by CLEAR_WIN_GAP (December 12, 2026: chosen on the training
+# data's cross-validation; on the test questions it answered 10 more real
+# and 3 more staff questions directly, with no more wrong answers).
+CLEAR_WIN_MIN = 0.50
+CLEAR_WIN_GAP = 0.30
 MAX_MESSAGE_LENGTH = 500
 
 FALLBACK = (
@@ -587,14 +593,23 @@ class BaseChatbotEngine:
         best = int(probabilities.argmax())
         intent = str(self.model.classes_[best])
         confidence = float(probabilities[best])
+        second = float(sorted(probabilities)[-2]) if len(probabilities) > 1 else 0.0
+        clear_winner = (
+            confidence < THRESHOLD
+            and intent != "out_of_scope"
+            and not looks_like_followup(message)
+            and confidence >= CLEAR_WIN_MIN
+            and confidence - second >= CLEAR_WIN_GAP
+        )
+        sure = confidence >= THRESHOLD or clear_winner
 
-        if confidence < THRESHOLD or intent == "out_of_scope":
+        if not sure or intent == "out_of_scope":
             followup = self.context_answer(message, context)
 
             if followup is not None:
                 return followup
 
-        if (confidence < THRESHOLD or intent == "out_of_scope") and not is_meaningful(
+        if (not sure or intent == "out_of_scope") and not is_meaningful(
             message, self.vocabulary
         ):
             return ChatResult(
@@ -604,7 +619,7 @@ class BaseChatbotEngine:
                 source="model:not_understood",
             )
 
-        if confidence < THRESHOLD and looks_like_followup(message):
+        if not sure and looks_like_followup(message):
             # A short, unclear message with nothing before it ("saan ko
             # makikita", "magkano"): ask what it is about, with buttons.
             picks = list(self.suggest(probabilities, CLARIFY_SUGGESTIONS))
@@ -621,7 +636,7 @@ class BaseChatbotEngine:
                 suggestions=tuple(picks),
             )
 
-        if confidence < THRESHOLD:
+        if not sure:
             return ChatResult(
                 reply=FALLBACK,
                 intent="unknown",
@@ -643,7 +658,7 @@ class BaseChatbotEngine:
             reply=self.responses[intent][0],
             intent=intent,
             confidence=confidence,
-            source="model:answer",
+            source="model:clear_winner" if clear_winner else "model:answer",
         )
 
     def context_answer(self, message: str, context: str | None) -> ChatResult | None:
