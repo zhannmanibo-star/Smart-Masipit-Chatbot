@@ -3435,6 +3435,39 @@
       "responses": [
         "Puwedeng humingi ng higit sa isang kopya sa iisang request.\n\n• Sa request form, ilagay ang bilang sa Ilang kopya (1 kung wala). May hangganan na itinakda ng barangay; kung mas marami ang kailangan, sa barangay hall na mag-request.\n• Ang bayad ay bawat kopya, halimbawa ₱50 × 3 = ₱150. Lalabas ang kabuuan bago ipasa.\n• Kapag nakuha na ang dokumento at kailangan pa ng isa, buksan ito sa My Document Requests at pindutin ang Humingi ng isa pang kopya. Bagong request ito na pareho ang detalye; susuriin at babayaran ulit.\n• Kailangang baguhin ang bilang bago magbayad? Sabihin sa barangay staff."
       ]
+    },
+    {
+      "tag": "staff_today",
+      "patterns": [
+        "ano ang mga gagawin ko ngayong araw",
+        "ano ang mga dapat kong asikasuhin ngayong araw",
+        "anong naghihintay sa akin",
+        "may naghihintay ba sa akin na trabaho",
+        "ano ang mga pending ko",
+        "listahan ng gawain ko ngayon",
+        "ano ang uunahin ko ngayong araw",
+        "may kailangan ba akong tapusin ngayon",
+        "buod ng trabaho ko ngayon",
+        "ano ang mga nakabinbin na kailangan kong gawin",
+        "pakita mo ang mga naghihintay sa akin",
+        "ano na ang kailangan kong aksyunan",
+        "may bago ba akong dapat gawin",
+        "ano ang to do ko ngayon",
+        "anong trabaho ang naiwan pa",
+        "ilan lahat ang naghihintay sa akin",
+        "what should i do today",
+        "what is waiting for me",
+        "what's pending for me",
+        "show me my tasks for today",
+        "anything i need to work on",
+        "my to do list",
+        "what needs my attention",
+        "summary of my work today",
+        "do i have anything pending"
+      ],
+      "responses": [
+        "Para sa barangay staff ang listahan ng mga gawain na naghihintay.\n\n• Ang mga request mo at ang kalagayan nila ay nasa My Document Requests.\n• Ang mga abiso para sa iyo ay nasa bell sa itaas."
+      ]
     }
   ]
 }

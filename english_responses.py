@@ -84,6 +84,13 @@ ENGLISH_RESPONSES = {
         "• Need a different number before paying? Tell the barangay staff."
     ),
 
+    "staff_today": (
+        "The list of waiting work is for barangay staff.\n"
+        "\n"
+        "• Your requests and where they are now are in My Document Requests.\n"
+        "• Notices for you are under the bell at the top."
+    ),
+
     "document_pickup_representative": (
         "SMART MASIPIT has no setting for naming someone else to claim your "
         "document. Before someone else goes, ask the barangay office (or use "
