@@ -1,0 +1,108 @@
+﻿question,expected,got,confidence,suggestions,outcome,topic_known_to_model
+helo po,greeting,greeting,,,right,True
+gandang umaga po sa inyo,greeting,greeting,0.56,,right,True
+sige po salamat ulit,goodbye,goodbye,0.98,,right,True
+ty po sa tulong,goodbye,goodbye,,,right,True
+ano ano po mga papel na pwede kunin online,document_list,unknown,0.49,document_list | document_pickup,suggested,True
+pa list nmn ng mga certificate na meron kayo,document_list,document_list,0.62,,right,True
+kailangan ko ng brgy clearance para sa nbi,document_clearance,document_clearance,0.82,,right,True
+clearance para sa trabaho pano kumuha,document_clearance,document_clearance,0.85,,right,True
+pano po kumuha indigency para sa pang ospital ni nanay,document_indigency,document_indigency,0.87,,right,True
+need ko indigency cert para sa pcso,document_indigency,document_indigency,0.92,,right,True
+pano mag pasa ng request ng dokumento dito sa website,document_request_process,document_request_process,0.57,,right,True
+san po ako pipindot para mag request ng certificate,document_request_process,document_request_process,0.63,,right,True
+kamusta na ung nirequest ko kahapon,document_status,document_status,0.76,,right,True
+na approve na ba ung clearance ko,document_status,document_status,0.75,,right,True
+how do i check if my certificate request is done,document_status,document_status,0.52,,right,True
+bakit na reject yung certificate ko,document_status,document_status,0.60,,right,True
+magkano po ang indigency,payment_info,payment_info,0.91,,right,True
+pwede ba gcash ang bayad sa clearance,payment_info,payment_info,0.99,,right,True
+may bayad ba ang certificate of residency,payment_info,payment_info,0.90,,right,True
+pano ako magpapa record bilang pasyente sa health center,health_patient_record,health_patient_record,0.99,,right,True
+nasan ang mga checkup ko dati,health_consultation_history,health_consultation_history,0.70,,right,True
+pwede ko ba makita ang listahan ng mga bakuna ng anak ko,health_immunization_record,health_immunization_record,0.64,,right,True
+anong araw may bakuna sa health center,health_center_schedule,health_center_schedule,0.99,,right,True
+open po ba ang health center sa linggo,health_center_schedule,health_center_schedule,0.85,,right,True
+sino lang ang nakakabasa ng health records ko,health_privacy_access,health_privacy_access,0.96,,right,True
+masakit tiyan ko ano iinumin ko,health_no_advice,health_no_advice,0.97,,right,True
+mataas ba ang lagnat na 38.5,health_no_advice,health_no_advice,0.75,,right,True
+ano ang pwedeng gamot sa ubo ng bata,health_no_advice,health_no_advice,0.62,,right,True
+bago lang kami dito paano kami maisasama sa listahan ng residente,census_registration,census_registration,0.95,,right,True
+ano mga kailangan para ma record ako sa registry ng barangay,census_requirements,unknown,0.41,census_requirements | census_registration,suggested,True
+may bagong baby kami paano idagdag sa household namin,census_household_update,census_household_update,0.96,,right,True
+lumipat na ng ibang bahay ang kapatid ko paano tanggalin sa household,census_household_update,census_household_update,0.99,,right,True
+bakit doble ang pangalan ko sa records,census_duplicate_check,census_duplicate_check,0.91,,right,True
+ilan ang mga senior citizen sa masipit,census_summary,census_summary,0.69,,right,True
+ito ba yung census ng psa,census_not_official,census_not_official,0.99,,right,True
+paano nyo iniingatan ang data ko,data_privacy,unknown,0.57,privacy_my_data | data_privacy,suggested,True
+pano mag sign up dito,account_access,account_access,0.70,,right,True
+hindi ako makapasok sa account ko,account_access,account_access,0.90,,right,True
+anong valid id ang pwede sa pag register,account_identity_verification,account_identity_verification,0.64,,right,True
+bakit kailangan pa ng selfie,account_identity_verification,account_identity_verification,0.85,,right,True
+ilang araw bago ma approve ang account,account_pending,account_pending,0.77,,right,True
+pending pa din ung account q,account_pending,account_pending,0.79,,right,True
+nalimutan ko ang password ko pano ito,account_password_reset,account_password_reset,0.72,,right,True
+walang dumating na reset code sa gmail ko,account_password_reset,account_password_reset,0.84,,right,True
+pwede ba ako mag request ng papel kahit wala akong account,document_walk_in,document_walk_in,0.87,,right,True
+pupunta na lang ako mismo sa barangay para mag request,document_walk_in,unknown,0.31,document_walk_in | document_for_dependent,suggested,True
+ano dadalhin ko pag kukunin ko na ung certificate,document_pickup,document_pickup,0.83,,right,True
+ready na daw ung clearance ko ano next,document_pickup,unknown,0.44,document_pickup | document_status,suggested,True
+pano kumuha ng first time job seeker certificate,document_additional_types,document_additional_types,0.70,,right,True
+may certificate of good moral ba kayo,document_additional_types,document_additional_types,0.79,,right,True
+may record ba ng mga buntis sa health center,health_maternal,health_maternal,0.66,,right,True
+saan nakatala ang prenatal visits ko,health_maternal,health_maternal,0.96,,right,True
+nasaan ang barangay hall nyo,barangay_location,barangay_location,0.57,,right,True
+saan banda ang opisina ng barangay masipit,barangay_location,barangay_location,0.84,,right,True
+ano po ba ang smart masipit,system_overview,system_overview,0.95,,right,True
+anong kaya mong sagutin,chatbot_capabilities,chatbot_capabilities,0.88,,right,True
+robot ka ba,chatbot_capabilities,chatbot_capabilities,0.84,,right,True
+saan makikita ang qr ng request ko,document_qr_code,document_qr_code,0.86,,right,True
+ipapakita ko ba ang qr pag kukunin ko na,document_qr_code,document_qr_code,0.71,,right,True
+pwede ko ba i request ng certificate ang anak kong 8 years old,document_for_dependent,document_for_dependent,0.82,,right,True
+ilang taon dapat para makagawa ng account,account_minimum_age,account_minimum_age,0.61,,right,True
+16 pa lang ako pwede na ba ako mag register,account_minimum_age,account_minimum_age,0.85,,right,True
+pano palitan ang litrato ko sa profile,account_profile_settings,account_profile_settings,0.87,,right,True
+anong sitio ang ilalagay ko kung malapit ako sa kapilya,census_sitio,census_sitio,0.55,,right,True
+pano pumili ng araw ng pagkuha ng clearance ko,document_pickup_time,document_pickup_time,0.95,,right,True
+pwede ko ba ilipat ang oras ng pickup ko,document_pickup_time,document_pickup_time,0.93,,right,True
+ano yung 6 digit code na hinihingi pag nag login,account_two_factor,account_two_factor,0.81,,right,True
+pwede ba ito i download sa cellphone,app_install,unknown,0.57,app_install | document_list | account_access,suggested,True
+may kaganapan ba ang barangay sa susunod na linggo,barangay_events,unknown,0.13,barangay_operating_hours,not answered,True
+may bagong abiso ba ang barangay,barangay_announcements,barangay_announcements,0.82,,right,True
+may ayuda ba ngayong buwan,aid_programs,aid_programs,0.94,,right,True
+pano ko malalaman kung nakatanggap na kami ng relief,aid_programs,aid_programs,0.64,,right,True
+pano ako ma notify pag ready na ang papel ko,notifications,notifications,0.58,,right,True
+hindi tumutunog ung notif sa cp ko,notifications,notifications,0.96,,right,True
+gusto ko ipabura ang account ko,privacy_my_data,privacy_my_data,0.82,,right,True
+pwede ko ba ma download lahat ng data ko,privacy_my_data,privacy_my_data,0.98,,right,True
+sabi locked ang account ko ano gagawin,account_login_locked,account_login_locked,0.87,,right,True
+sino humahawak ng pera ng barangay,treasury,unknown,0.47,barangay_officials | treasury,suggested,True
+pwede ko ba itanong ito sa mismong staff ng barangay,ask_barangay_staff,ask_barangay_staff,0.58,,right,True
+saan ko makikita ang sagot ng barangay sa tanong ko,ask_barangay_staff,ask_barangay_staff,0.92,,right,True
+ang tagal mo sumagot,assistant_sleeping,assistant_sleeping,0.82,,right,True
+sino ang kapitan dito sa masipit,barangay_officials,barangay_officials,0.91,,right,True
+sino sino mga kagawad nyo,barangay_officials,barangay_officials,0.99,,right,True
+saan kukuha ng business permit,service_not_offered,service_not_offered,0.92,,right,True
+pwede ba mag file ng reklamo sa kapitbahay dito,service_not_offered,service_not_offered,0.94,,right,True
+mali ang nirequest ko pano i cancel,document_cancel,document_cancel,0.95,,right,True
+ayoko na ituloy ang request ko,document_cancel,document_cancel,0.85,,right,True
+pwede bang si mama ang kumuha ng certificate ko,document_pickup_representative,document_pickup_representative,0.71,,right,True
+asawa ko na lang kukuha ng clearance ko pwede ba,document_pickup_representative,document_pickup_representative,0.88,,right,True
+pano palitan ang email na gamit ko,account_change_email,account_change_email,0.93,,right,True
+luma na yung email ko gusto ko na palitan,account_change_email,account_change_email,0.73,,right,True
+kailangan ko ng tatlong kopya ng clearance,document_copies,document_copies,0.73,,right,True
+pwede ba humingi ng isa pang kopya,document_copies,document_copies,0.93,,right,True
+anong oras bukas ang barangay hall,barangay_operating_hours,barangay_operating_hours,0.99,,right,True
+bukas ba kayo kahit holiday,barangay_operating_hours,barangay_operating_hours,0.86,,right,True
+magkano ang amilyar ng lupa ko,out_of_scope,out_of_scope,0.97,,right (not answered),True
+saan magbabayad ng real property tax,out_of_scope,out_of_scope,0.89,,right (not answered),True
+magkano bill ko sa kuryente ngayong buwan,out_of_scope,out_of_scope,,,right (not answered),True
+pwede mo ba ako pautangin ng 500,out_of_scope,chatbot_capabilities,0.59,,wrong answer,True
+sino ang mananalo sa eleksyon,out_of_scope,unknown,0.21,,right (not answered),True
+ano ang ulam natin mamaya,out_of_scope,unknown,0.62,,right (not answered),True
+turuan mo ako mag code ng python,out_of_scope,unknown,0.39,account_two_factor,right (not answered),True
+anong oras ang laban ng gilas,out_of_scope,unknown,0.25,barangay_operating_hours | health_center_schedule,right (not answered),True
+magkano ang presyo ng bigas ngayon,out_of_scope,out_of_scope,0.99,,right (not answered),True
+saan pwede magbayad ng tubig,out_of_scope,out_of_scope,,,right (not answered),True
+gawan mo ko ng tula,out_of_scope,unknown,0.82,,right (not answered),True
+asdfgh jkl,out_of_scope,unknown,0.88,,right (not answered),True

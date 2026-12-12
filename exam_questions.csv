@@ -1,0 +1,108 @@
+question,expected
+helo po,greeting
+gandang umaga po sa inyo,greeting
+sige po salamat ulit,goodbye
+ty po sa tulong,goodbye
+ano ano po mga papel na pwede kunin online,document_list
+pa list nmn ng mga certificate na meron kayo,document_list
+kailangan ko ng brgy clearance para sa nbi,document_clearance
+clearance para sa trabaho pano kumuha,document_clearance
+pano po kumuha indigency para sa pang ospital ni nanay,document_indigency
+need ko indigency cert para sa pcso,document_indigency
+pano mag pasa ng request ng dokumento dito sa website,document_request_process
+san po ako pipindot para mag request ng certificate,document_request_process
+kamusta na ung nirequest ko kahapon,document_status
+na approve na ba ung clearance ko,document_status
+how do i check if my certificate request is done,document_status
+bakit na reject yung certificate ko,document_status
+magkano po ang indigency,payment_info
+pwede ba gcash ang bayad sa clearance,payment_info
+may bayad ba ang certificate of residency,payment_info
+pano ako magpapa record bilang pasyente sa health center,health_patient_record
+nasan ang mga checkup ko dati,health_consultation_history
+pwede ko ba makita ang listahan ng mga bakuna ng anak ko,health_immunization_record
+anong araw may bakuna sa health center,health_center_schedule
+open po ba ang health center sa linggo,health_center_schedule
+sino lang ang nakakabasa ng health records ko,health_privacy_access
+masakit tiyan ko ano iinumin ko,health_no_advice
+mataas ba ang lagnat na 38.5,health_no_advice
+ano ang pwedeng gamot sa ubo ng bata,health_no_advice
+bago lang kami dito paano kami maisasama sa listahan ng residente,census_registration
+ano mga kailangan para ma record ako sa registry ng barangay,census_requirements
+may bagong baby kami paano idagdag sa household namin,census_household_update
+lumipat na ng ibang bahay ang kapatid ko paano tanggalin sa household,census_household_update
+bakit doble ang pangalan ko sa records,census_duplicate_check
+ilan ang mga senior citizen sa masipit,census_summary
+ito ba yung census ng psa,census_not_official
+paano nyo iniingatan ang data ko,data_privacy
+pano mag sign up dito,account_access
+hindi ako makapasok sa account ko,account_access
+anong valid id ang pwede sa pag register,account_identity_verification
+bakit kailangan pa ng selfie,account_identity_verification
+ilang araw bago ma approve ang account,account_pending
+pending pa din ung account q,account_pending
+nalimutan ko ang password ko pano ito,account_password_reset
+walang dumating na reset code sa gmail ko,account_password_reset
+pwede ba ako mag request ng papel kahit wala akong account,document_walk_in
+pupunta na lang ako mismo sa barangay para mag request,document_walk_in
+ano dadalhin ko pag kukunin ko na ung certificate,document_pickup
+ready na daw ung clearance ko ano next,document_pickup
+pano kumuha ng first time job seeker certificate,document_additional_types
+may certificate of good moral ba kayo,document_additional_types
+may record ba ng mga buntis sa health center,health_maternal
+saan nakatala ang prenatal visits ko,health_maternal
+nasaan ang barangay hall nyo,barangay_location
+saan banda ang opisina ng barangay masipit,barangay_location
+ano po ba ang smart masipit,system_overview
+anong kaya mong sagutin,chatbot_capabilities
+robot ka ba,chatbot_capabilities
+saan makikita ang qr ng request ko,document_qr_code
+ipapakita ko ba ang qr pag kukunin ko na,document_qr_code
+pwede ko ba i request ng certificate ang anak kong 8 years old,document_for_dependent
+ilang taon dapat para makagawa ng account,account_minimum_age
+16 pa lang ako pwede na ba ako mag register,account_minimum_age
+pano palitan ang litrato ko sa profile,account_profile_settings
+anong sitio ang ilalagay ko kung malapit ako sa kapilya,census_sitio
+pano pumili ng araw ng pagkuha ng clearance ko,document_pickup_time
+pwede ko ba ilipat ang oras ng pickup ko,document_pickup_time
+ano yung 6 digit code na hinihingi pag nag login,account_two_factor
+pwede ba ito i download sa cellphone,app_install
+may kaganapan ba ang barangay sa susunod na linggo,barangay_events
+may bagong abiso ba ang barangay,barangay_announcements
+may ayuda ba ngayong buwan,aid_programs
+pano ko malalaman kung nakatanggap na kami ng relief,aid_programs
+pano ako ma notify pag ready na ang papel ko,notifications
+hindi tumutunog ung notif sa cp ko,notifications
+gusto ko ipabura ang account ko,privacy_my_data
+pwede ko ba ma download lahat ng data ko,privacy_my_data
+sabi locked ang account ko ano gagawin,account_login_locked
+sino humahawak ng pera ng barangay,treasury
+pwede ko ba itanong ito sa mismong staff ng barangay,ask_barangay_staff
+saan ko makikita ang sagot ng barangay sa tanong ko,ask_barangay_staff
+ang tagal mo sumagot,assistant_sleeping
+sino ang kapitan dito sa masipit,barangay_officials
+sino sino mga kagawad nyo,barangay_officials
+saan kukuha ng business permit,service_not_offered
+pwede ba mag file ng reklamo sa kapitbahay dito,service_not_offered
+mali ang nirequest ko pano i cancel,document_cancel
+ayoko na ituloy ang request ko,document_cancel
+pwede bang si mama ang kumuha ng certificate ko,document_pickup_representative
+asawa ko na lang kukuha ng clearance ko pwede ba,document_pickup_representative
+pano palitan ang email na gamit ko,account_change_email
+luma na yung email ko gusto ko na palitan,account_change_email
+kailangan ko ng tatlong kopya ng clearance,document_copies
+pwede ba humingi ng isa pang kopya,document_copies
+anong oras bukas ang barangay hall,barangay_operating_hours
+bukas ba kayo kahit holiday,barangay_operating_hours
+magkano ang amilyar ng lupa ko,out_of_scope
+saan magbabayad ng real property tax,out_of_scope
+magkano bill ko sa kuryente ngayong buwan,out_of_scope
+pwede mo ba ako pautangin ng 500,out_of_scope
+sino ang mananalo sa eleksyon,out_of_scope
+ano ang ulam natin mamaya,out_of_scope
+turuan mo ako mag code ng python,out_of_scope
+anong oras ang laban ng gilas,out_of_scope
+magkano ang presyo ng bigas ngayon,out_of_scope
+saan pwede magbayad ng tubig,out_of_scope
+gawan mo ko ng tula,out_of_scope
+asdfgh jkl,out_of_scope

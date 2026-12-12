@@ -116,6 +116,7 @@ The interactive API docs are turned off on purpose.
    python train.py
    python test_real_questions.py
    python test_staff_questions.py
+   python test_exam.py
    python test_followups.py
    python test_conversation.py
    python evaluate_assistant.py
@@ -134,6 +135,7 @@ be compared fairly.
 |---|---|
 | `test_real_questions.py` | Resident questions written apart from the training data → `real_questions_metrics.json` |
 | `test_staff_questions.py` | Staff questions, with all staff areas → `staff_questions_metrics.json` |
+| `test_exam.py` | Held-out exam written December 12, 2026 before the strengthening; never add these questions to training → `exam_metrics.json` |
 | `test_followups.py` | Short follow-ups ("magkano naman?") alone and with the previous question |
 | `test_conversation.py` | Rules, language switch, the API (key, validation, staff answers) |
 | `train.py` / `evaluate_assistant.py` | Cross-validation of the model, and of the whole assistant with suggestions |

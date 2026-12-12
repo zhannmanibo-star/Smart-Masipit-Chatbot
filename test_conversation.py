@@ -80,7 +80,7 @@ def main():
     check("nonsense reply in English when chosen", engine.get_response("gadgsgd", lang="en").reply.startswith("Sorry, I did not understand"))
 
     # Unclear but real questions still get suggestions.
-    check("real unclear question still gets suggestions", len(engine.get_response("musta na kaya yung pinasa kong request").suggestions) > 0)
+    check("real unclear question still gets suggestions", len(engine.get_response("approved na pero hindi pa ready ano ibig sabihin").suggestions) > 0)
 
     # Picking a suggestion in the chosen language.
     picked = engine.answer_intent("document_pickup_time", "Paano pumili ng oras ng pagkuha?", lang="en")

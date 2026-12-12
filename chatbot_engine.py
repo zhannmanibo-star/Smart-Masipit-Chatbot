@@ -132,6 +132,24 @@ SHORTCUTS = {
     "reqs": "requirements", "reqts": "requirements", "rqst": "request",
     "notif": "notification", "notifs": "notifications", "pic": "picture",
     "hrs": "hours",
+    # More text-speak (December 12, 2026). Dictionary substitution is the
+    # usual first step for Filipino shortcut texts (NormAPI, Nocon et al.,
+    # 2014); only words with one clear meaning are listed.
+    "musta": "kumusta", "kamusta": "kumusta", "kmusta": "kumusta", "kumsta": "kumusta",
+    "b": "ba", "s": "sa", "d": "hindi", "nd": "hindi",
+    "kelangan": "kailangan", "klangan": "kailangan", "kailngan": "kailangan",
+    "kylangan": "kailangan", "kilangan": "kailangan", "kailangn": "kailangan",
+    "dpat": "dapat", "dapt": "dapat",
+    "sya": "siya", "xa": "siya",
+    "kng": "kung", "qng": "kung",
+    "ksi": "kasi", "kase": "kasi",
+    "kht": "kahit", "khit": "kahit",
+    "dn": "din", "rn": "rin", "pu": "po",
+    "kyo": "kayo", "pwdi": "pwede",
+    "ngyon": "ngayon", "ngayn": "ngayon", "ngaon": "ngayon",
+    "brngy": "barangay", "barngay": "barangay", "baranggay": "barangay",
+    "cp": "cellphone", "cel": "cellphone", "celfone": "cellphone", "selpon": "cellphone",
+    "nalimutan": "nakalimutan", "nkalimutan": "nakalimutan", "nklimutan": "nakalimutan",
 }
 
 
@@ -143,6 +161,62 @@ def normalize_text(message: str) -> str:
     text = " ".join(str(message).casefold().split())
     text = re.sub(r"([a-z])\1{2,}", r"\1", text)
     return re.sub(r"[a-z0-9]+", lambda m: SHORTCUTS.get(m.group(0), m.group(0)), text)
+
+
+def word_skeleton(word: str) -> str:
+    """The word without vowels: "nkktawa" and "nakakatawa" both give "nkktw"."""
+    return re.sub(r"[aeiouy]", "", word)
+
+
+def one_letter_apart(a: str, b: str) -> bool:
+    """
+    True when b is a with one letter missing or one letter too many.
+    A changed letter is not counted: "makagawa" and "magagawa" are
+    different Filipino words, not a typing slip.
+    """
+    if abs(len(a) - len(b)) != 1:
+        return False
+    short, long = (a, b) if len(a) < len(b) else (b, a)
+    return any(long[:i] + long[i + 1:] == short for i in range(len(long)))
+
+
+class WordRepair:
+    """
+    Writes out a word the chatbot has never seen when it matches exactly one
+    word from the training questions: the same word with vowels left out
+    ("kylngn" -> "kailangan"; Filipino text-speak often drops vowels, Flores
+    and Radev, 2022), or with one letter missing or doubled ("cerificate" ->
+    "certificate").
+    Words of 3 letters or fewer, and numbers, are left as they are.
+    """
+
+    def __init__(self, known_words):
+        self.known = set(known_words)
+        self.by_skeleton = {}
+        for word in self.known:
+            if len(word) >= 4 and not word.isdigit():
+                self.by_skeleton.setdefault(word_skeleton(word), set()).add(word)
+        self.long_words = [w for w in self.known if len(w) >= 5 and w.isalpha()]
+
+    def fix(self, word: str) -> str:
+        if word in self.known or len(word) <= 3 or not word.isalpha():
+            return word
+
+        skeleton = word_skeleton(word)
+        if len(skeleton) >= 3:
+            matches = self.by_skeleton.get(skeleton, set())
+            if len(matches) == 1:
+                return next(iter(matches))
+
+        if len(word) >= 5:
+            close = [w for w in self.long_words if one_letter_apart(word, w)]
+            if len(close) == 1:
+                return close[0]
+
+        return word
+
+    def __call__(self, text: str) -> str:
+        return re.sub(r"[a-z0-9]+", lambda m: self.fix(m.group(0)), text)
 
 
 # Words too common to show what a message is about.
@@ -513,8 +587,20 @@ class BaseChatbotEngine:
                 if intent.get("tag") != "out_of_scope"
                 for pattern in intent.get("patterns", [])
             )
+            self.repair = WordRepair(
+                word
+                for intent in intents
+                for pattern in intent.get("patterns", [])
+                for word in re.findall(r"[a-z0-9]+", normalize_text(pattern))
+            )
         except (OSError, ValueError, AttributeError):
             self.vocabulary = None  # no check: suggestions as before
+            self.repair = None
+
+    def prepare(self, message: str) -> str:
+        """The text the model reads: shortcuts written out, then unseen words repaired."""
+        text = normalize_text(message)
+        return self.repair(text) if self.repair else text
 
     def suggest(self, probabilities, limit: int = None) -> tuple[str, ...]:
         """The closest in-scope topics, offered when the model is unsure."""
@@ -587,7 +673,7 @@ class BaseChatbotEngine:
             return rule_result
 
         probabilities = self.model.predict_proba(
-            [normalize_text(message)]
+            [self.prepare(message)]
         )[0]
 
         best = int(probabilities.argmax())
@@ -673,7 +759,7 @@ class BaseChatbotEngine:
         if not looks_like_followup(message) or not is_meaningful(message, self.vocabulary):
             return None
 
-        combined = normalize_text(context.strip()[:MAX_MESSAGE_LENGTH] + " " + message)
+        combined = self.prepare(context.strip()[:MAX_MESSAGE_LENGTH] + " " + message)
         probabilities = self.model.predict_proba([combined])[0]
         best = int(probabilities.argmax())
         intent = str(self.model.classes_[best])
@@ -683,7 +769,7 @@ class BaseChatbotEngine:
             # Still accept a weaker topic when the follow-up alone already
             # leaned the same way ("magkano naman" -> payments).
             topics = [str(tag) for tag in self.model.classes_]
-            alone = self.model.predict_proba([normalize_text(message)])[0].copy()
+            alone = self.model.predict_proba([self.prepare(message)])[0].copy()
             together = probabilities.copy()
 
             if "out_of_scope" in topics:

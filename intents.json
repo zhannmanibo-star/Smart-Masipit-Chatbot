@@ -279,7 +279,15 @@
         "reject ng document request",
         "mark as ready for release",
         "anong button para ma-ready for release ang certificate",
-        "how to move an approved request to ready for release"
+        "how to move an approved request to ready for release",
+        "paano mag file ng request para sa certificate online",
+        "saan ang button para mag request ng papel",
+        "unang beses ko mag request paano ba",
+        "submitting a barangay paper online steps",
+        "steps sa pag request ng barangay certificate",
+        "paano mag-apply ng certificate gamit ang account ko",
+        "pag-apruba ng hiling na dokumento ng residente",
+        "how do i mark a request ready for release"
       ],
       "responses": [
         "Magsumite online gamit ang approved resident account, o magpa-encode ng walk-in request sa barangay hall.\n\n1. Piliin ang dokumento, ilang kopya, at ang layunin. Makikita ang bayad bago ipasa.\n2. Rereview-hin ito ng barangay at aaprubahan o tatanggihan.\n3. Kapag Approved, magbayad sa barangay hall kung may fee; ihahanda ng staff ang dokumento.\n4. Hintayin ang Ready for release, pumili ng pickup time, at dalhin ang valid ID.\n\nIsang bukas na request lang bawat dokumento. Para sa isa pang kopya ng na-release na, gamitin ang Request another copy."
@@ -361,7 +369,23 @@
         "ilan ang pending na request",
         "kumusta na ang application ko",
         "ano na balita sa clearance ko",
-        "may update na ba sa certificate ko"
+        "may update na ba sa certificate ko",
+        "kumusta na po ang status ng clearance na pinasa ko",
+        "musta na kaya ung request q nung isang araw",
+        "na process na ba ang certificate na hiningi ko",
+        "ilang araw kadalasan bago maaprubahan ang hiling kong papel",
+        "under review pa rin hanggang ngayon ang request ko",
+        "may nakalagay bang dahilan kung bakit tinanggihan",
+        "nasaan ang reason kung bakit hindi tinanggap ang request",
+        "is my barangay clearance approved already",
+        "how long until my request gets reviewed",
+        "where can i see why my request was declined",
+        "ano na balita sa pinasang request ko",
+        "submitted pa lang ang status ng papel ko normal ba",
+        "nakabinbin pa ang request ko",
+        "nasaang yugto na ang indigency na hiniling ko",
+        "how many requests are still waiting for review",
+        "listahan ng mga request na bago pa lang dumating"
       ],
       "responses": [
         "Buksan ang My Document Requests para makita ang actual status ng inyong request: Submitted, Under review, Approved, Rejected, Ready for release, Released, Cancelled, o Closed — Not released. Ang Approved ay para sa document preparation pa lamang (at ito ang oras para magbayad kung may fee). Kapag naka-sign in ka bilang resident, makikita sa ibaba ng sagot na ito ang mga bukas mong request."
@@ -550,7 +574,12 @@
         "consultation",
         "checkup history",
         "konsulta",
-        "medical history ko"
+        "medical history ko",
+        "saan makikita ang mga dati kong konsulta",
+        "makikita ko ba online ang mga pagpapatingin ko",
+        "where can i view my past consultations",
+        "makikita ko ba ang mga naging check up ko dati",
+        "bagong konsulta itatala ko saan"
       ],
       "responses": [
         "Authorized health staff ang nagtatala ng consultations at nagre-review ng consultation history. Ang corrections o clarifications ay itinatala bilang addendum upang mapanatili ang original entry. Para sa sariling record, makipag-ugnayan sa health staff. Hindi ito mababasa ng chatbot."
@@ -607,7 +636,12 @@
         "record a vaccine given to a child",
         "pag-encode ng vaccine ng infant",
         "naibigay na bakuna sa batang pasyente paano itala",
-        "bcg ng bagong silang saan ire-record"
+        "bcg ng bagong silang saan ire-record",
+        "nakalista ba online ang mga turok sa anak ko",
+        "vaccine card ng bunso ko makikita ba dito",
+        "where can i check my child's vaccines",
+        "may record ba ng vaccine ng anak ko",
+        "paano ilagay ang bakuna na ibinigay ngayong araw"
       ],
       "responses": [
         "Authorized health staff ang nagtatala at nagre-review ng immunization records at correction history. Makipag-ugnayan sa Barangay Health Center para sa sariling record o record ng inyong anak. Kumpirmahin sa health staff ang schedule at mga kailangang dalhin."
@@ -810,7 +844,12 @@
         "ilang tableta ng ferrous ang iinumin ko",
         "safe ba ang calcium habang buntis",
         "ano ang ibig sabihin ng abnormal na urinalysis ko",
-        "is my baby's birth weight okay"
+        "is my baby's birth weight okay",
+        "anong vitamins ang dapat inumin ng buntis",
+        "anong syrup para sa sipon ng sanggol",
+        "normal ba ang timbang na 2.5 kilo ng bagong silang",
+        "is this blood pressure reading normal",
+        "anong iinumin ko sa lagnat"
       ],
       "responses": [
         "Ang chatbot na ito ay gabay sa paggamit ng SMART MASIPIT. Hindi ito nagbibigay ng diagnosis, interpretasyon ng clinical readings, reseta, o dosage ng gamot. Makipag-ugnayan sa qualified health professional para sa inyong health concern."
@@ -879,7 +918,19 @@
         "needs review na resident records",
         "mark reviewed sa residents",
         "may suffix ba sa registration form",
-        "pwede ba ako i-register ng bhw sa bahay"
+        "pwede ba ako i-register ng bhw sa bahay",
+        "kalilipat lang namin dito paano kami mailalagay sa registry",
+        "gusto kong mapabilang sa talaan ng masipit",
+        "iba ba ang account sa record ng residente",
+        "may record na ba ako sa barangay kahit wala akong account",
+        "i just moved in, how do i get registered as a resident",
+        "is the resident record different from my login account",
+        "pa census po kami bago lang dito",
+        "mga bagong pangalang ipinasok ng health worker saan rerepasuhin",
+        "paano i-review ang bagong record na galing sa bhw",
+        "pagdagdag ng tao sa resident registry",
+        "saan ilalagay ang jr o sr sa pangalan",
+        "may suffix ba na field sa pag register"
       ],
       "responses": [
         "Magkaiba ang resident registry record at online account. Ang Secretary, ang barangay staff, at ang health worker (BHW) sa pagbabahay-bahay ay puwedeng magdagdag ng resident record kahit walang online account ang tao.\n\n• Isang record lang bawat tao: sinusuri ng system kung nasa listahan na kayo.\n• Kapag gumawa kayo ng account mamaya, iuugnay ito ng barangay sa parehong record pagkatapos ng verification.\n• May Suffix (Jr., Sr., III) sa form kung bahagi ito ng pangalan."
@@ -945,7 +996,11 @@
         "census info needed",
         "ano itatanong sa census",
         "requirements para sa resident registration",
-        "anong info hihingin pag nagpa register"
+        "anong info hihingin pag nagpa register",
+        "anong mga detalye ang hihingin para ma register sa registry",
+        "ano ang kailangan para mailagay sa talaan ng residente",
+        "what information do i need for the resident registry",
+        "anong impormasyon ang kailangan sa resident record"
       ],
       "responses": [
         "Nagtatala ang resident registry ng pangalan, birth date, sex, sitio, address, at contact number kung mayroon. Authorized staff ang nagve-verify ng impormasyon. Para sa eksaktong supporting documents na kailangan, makipag-ugnayan sa barangay office."
@@ -1052,7 +1107,12 @@
         "nasa census na ako, gagawa pa ba ng panibagong record pag nag-account",
         "dalawa ang pangalan ko sa listahan ng residente",
         "ma. at maria magkaibang record ba",
-        "bhw already listed me will my account make a new record"
+        "bhw already listed me will my account make a new record",
+        "na register na ako ng bhw dati madodoble ba kung gagawa ako ng account",
+        "dalawa ang record ko sa system ano gagawin",
+        "bakit sinasabi na may kapareho akong record",
+        "will i have two records if the bhw already added me",
+        "paano pagsamahin ang dobleng record ng residente"
       ],
       "responses": [
         "Isang record lang dapat bawat tao. Bago mag-save, hinahanap ng system ang kaparehong record kahit iba ang pagkakasulat: \"Ma.\" at \"Maria\", walang pangalawang pangalan, may Jr., o maliit na typo.\n\n• Kapag halos tiyak na pareho, hindi gagawa ng bagong record; ang dating record ang gagamitin.\n• Kapag na-register na kayo ng BHW at gumawa kayo ng account, iuugnay ang account sa parehong record.\n• May napansin kayong dalawang record ninyo? Sabihin sa barangay office para maayos ng Secretary."
@@ -1204,7 +1264,11 @@
         "paano pinoprotektahan ng system ang personal information",
         "is my personal information safe in smart masipit",
         "ano ang ginagawa ng system sa personal data ko",
-        "sino sa barangay ang nakakakita ng personal details ko"
+        "sino sa barangay ang nakakakita ng personal details ko",
+        "paano pinoprotektahan ang personal na impormasyon ko",
+        "ligtas ba ang mga detalye ko sa website na ito",
+        "is my personal information secure here",
+        "sino ang may access sa personal na data ko"
       ],
       "responses": [
         "May permissions ang SMART MASIPIT ayon sa tungkulin ng account. Hindi nakakabasa ang chatbot ng resident, identity-verification, o health records. Huwag magpadala ng password, reset link, ID photo, PhilHealth number, o medical details sa chat."
@@ -1425,7 +1489,31 @@
         "can you renew my driver's license",
         "may x-ray ba sa barangay",
         "saan ang botika na bukas ngayon",
-        "schedule ng pagkuha ng basura"
+        "schedule ng pagkuha ng basura",
+        "may babayaran ba akong amilyar sa bahay",
+        "real property tax due date",
+        "magkano ang buwis sa lupa",
+        "paano magbayad ng amilyar online",
+        "magkano ang bayarin sa meralco",
+        "saan magbabayad ng bill sa kuryente",
+        "magkano ang singil sa tubig ngayong buwan",
+        "pautang naman kahit isang libo",
+        "pahiram ng pera",
+        "may loan ba kayo",
+        "mahal ba ang bigas sa bayan",
+        "presyo ng diesel ngayong linggo",
+        "sino ang nanalo sa basketball kagabi",
+        "score ng pba kagabi",
+        "sagutan mo homework ko",
+        "paano gumawa ng website gamit javascript",
+        "ano ang magandang ulam ngayon",
+        "sino ang iboboto ko",
+        "magkano ang sss contribution",
+        "paano kumuha ng philhealth id",
+        "how much is the electricity bill",
+        "can you lend me money",
+        "write me a poem",
+        "what is the price of rice today"
       ],
       "responses": [
         "Hindi ko matiyak ang sagot sa tanong na iyan. Makakatulong ako sa paggamit ng SMART MASIPIT: accounts, document requests at pickup, walk-in services, resident registry, health modules, events, announcements, at lokasyon ng barangay. Maaari bang linawin ang inyong tanong?"
@@ -1501,7 +1589,11 @@
         "selfie verification",
         "upload id",
         "id at selfie",
-        "malabo id ng applicant"
+        "malabo id ng applicant",
+        "anong mga identification card ang valid sa sign up",
+        "pwede ba school id sa verification",
+        "which ids are accepted for verification",
+        "para saan ang picture ng mukha ko kasama ang id"
       ],
       "responses": [
         "Sa identity verification form, kunan ang harap at likod ng valid ID at ang inyong selfie.\n\n1. Payagan ang camera sa browser. Kung na-block, payagan ito sa site permissions at buksan ulit ang capture step.\n2. Sa selfie, hawakan ang valid ID at sundin ang random na instruction sa screen (halimbawa ilang daliri ang itataas). Patunay ito na kayo mismo ang nasa larawan at hindi lumang litrato.\n3. Kung malabo ang larawan, gamitin ang Retake bago isumite.\n\nSecretary o Captain ang magre-review. Sa verification form lamang isumite ang mga larawan, hindi sa chatbot."
@@ -1564,7 +1656,11 @@
         "kelan maaaprove acc ko",
         "account status",
         "verified na b ako",
-        "approve account ng resident"
+        "approve account ng resident",
+        "matagal na naka pending ang account ko",
+        "kailan ma-aapprove ang account na ginawa ko",
+        "nasaan ang listahan ng mga bagong nag sign up",
+        "saan ko makikita ang mga account na kailangan i-verify"
       ],
       "responses": [
         "Secretary o Captain ang nagre-review ng resident account. Mag-sign in para makita ang Account Status at kumpletuhin ang hinihinging verification evidence kung kulang. Para sa follow-up, makipag-ugnayan sa barangay office. Hindi kayang mag-approve o tingnan ng chatbot ang inyong application."
@@ -1607,7 +1703,11 @@
         "forgot pass",
         "di ko maalala password",
         "walang dumating na reset code",
-        "reset pw"
+        "reset pw",
+        "hindi ko na matandaan ang ginawa kong password",
+        "hindi ko na tanda ang password",
+        "cant remember my login password help",
+        "pagpapalit ng password na hindi ko na maalala"
       ],
       "responses": [
         "Sa login page, piliin ang Forgot your password.\n\n1. Ilagay ang registered email. Magpapadala ng 6-digit code (tingnan din ang Spam folder).\n2. Ilagay ang code at ang bagong password: hindi bababa sa 12 characters, may letra at numero.\n\nValid ang code nang 15 minuto. Puwedeng humingi ng bago pagkalipas ng isang minuto, hanggang 5 code bawat araw. Huwag ibigay ang code o password sa chatbot."
@@ -1674,7 +1774,12 @@
         "walang account pde b pumunta na lang",
         "walk-in sa brgy hall",
         "pumunta na lang sa barangay hall para mag request",
-        "encode walk in"
+        "encode walk in",
+        "personal na lang ako aakyat sa munisipyo ng barangay para mag apply",
+        "pwede ba sa opisina na lang ako mag apply ng certificate",
+        "wala akong cellphone pwede ba personal na lang",
+        "can i just go to the barangay hall to request",
+        "may residenteng walang account na nandito sa opisina"
       ],
       "responses": [
         "Puwedeng mag-walk-in document request kahit may online account o wala. Authorized staff ang magve-verify ng identity at maghahanap ng resident record. Kung wala pang record, kailangang mairehistro muna ang resident bago i-encode ang document request. Dadaan pa rin ito sa review at approval."
@@ -1746,7 +1851,18 @@
         "ready for release na, saan kukunin",
         "paano kunin ang certificate pag handa na",
         "my certificate is ready, what do i do next",
-        "handa nang kunin ang papel ko saan pupunta"
+        "handa nang kunin ang papel ko saan pupunta",
+        "tapos na raw ang papel ko kelan pwede kuhanin",
+        "pwede ko na ba kunin kapag ready na ang status",
+        "ano ang dadalhin sa pag claim ng clearance",
+        "kailangan ko ba magdala ng id pag kukunin ang papel",
+        "what do i need to bring to pick up my certificate",
+        "it says my document can be claimed now what's next",
+        "saan ko kukunin ang dokumento kapag tapos na",
+        "approved na pero di pa pwede kunin bakit",
+        "sino ang mga kukuha ng papeles bukas",
+        "saan makikita ang listahan ng pickup para sa araw na ito",
+        "paano itala na naibigay na ang certificate sa residente"
       ],
       "responses": [
         "Hintayin ang Ready for release; ang Approved ay hindi pa nangangahulugang puwede nang kunin.\n\n• Kapag handa na, may pickup notice sa inyong request at sa email ng eligible na account.\n• Puwede ring pumili ng pickup time sa request page.\n• Sa barangay office: magdala ng isang valid ID at ipakita ang QR code o reference number (Show QR sa My Document Requests).\n\nKung may bukas kang request, makikita sa ibaba ang status at pickup time nito."
@@ -1847,7 +1963,20 @@
         "pirma ng nurse in charge sa maternal form",
         "nakatala ba sa barangay ang pagbubuntis at panganganak ko",
         "log a birth in the pregnancy record",
-        "enter delivery details for a mother"
+        "enter delivery details for a mother",
+        "nakatala ba sa sistema ang pagbubuntis ko",
+        "nakarecord ba ang mga prenatal check up ko",
+        "saan nakalista ang check up ko noong buntis ako",
+        "naitala ba ng midwife ang pagsilang ng anak ko",
+        "after giving birth checkups recorded po ba",
+        "is my pregnancy record kept by the health center",
+        "where do i record a delivery outcome",
+        "saan itatala ang petsa ng panganganak ng pasyente",
+        "saan ilalagay ang timbang ng sanggol pagkapanganak",
+        "paano maglagay ng lab results ng buntis",
+        "paano magdagdag ng postpartum checkup sa maternal record",
+        "where is the field for the newborn weight",
+        "saan ang prenatal visit form ng bhw"
       ],
       "responses": [
         "May maternal records module para sa authorized health staff.\n\n• Hiwalay na record bawat pagbubuntis, kasama ang antepartum visits, mga supplement na ibinigay (Td, iron, calcium, iodine, deworming), laboratory at ultrasound, panganganak (delivery) at postpartum visits.\n• May printable na form, pero draft pa ito habang hinihintay ang official template.\n\nMakipag-ugnayan sa health staff para sa registration o kopya. Hindi nakikita ng chatbot ang clinical details."
@@ -2055,7 +2184,11 @@
         "are you human or a bot",
         "pwede bang dito ko i-upload ang id ko",
         "pwede ko bang ipadala sa chat ang valid id",
-        "send ko na lang dito ang picture ng id ko"
+        "send ko na lang dito ang picture ng id ko",
+        "ano ang matutulong mo sa akin",
+        "totoong tao ba kausap ko",
+        "am i chatting with a human",
+        "anong mga bagay ang alam mo"
       ],
       "responses": [
         "Gabay ako sa paggamit ng SMART MASIPIT: accounts at verification, document requests at pickup time, walk-in services, resident registry, health modules, ayuda, events, announcements, at phone notifications.\n\n• Sa ibaba ng sagot, makikita ang status ng sarili mong document request at ang naitalang ayuda ng inyong household.\n• Kapag hindi ko masagot, puwede mong ipasa ang tanong gamit ang \"Itanong sa barangay staff\".\n• Hindi ko nakikita ang health records, at hindi ako nagsusumite, nag-eedit o nag-aapprove ng records.\n\nHuwag ipadala dito ang password, code, valid ID, selfie o clinical records."
@@ -2148,7 +2281,11 @@
         "para sa anak ko",
         "clearance ng anak ko na 16",
         "dependent request",
-        "anak ko menor de edad pano request"
+        "anak ko menor de edad pano request",
+        "menor de edad ang anak ko ako ba ang mag aapply para sa kanya",
+        "para sa menor de edad kong anak ang certificate",
+        "can i request a certificate for my child",
+        "magulang ako pwede ba akong mag apply para sa bata"
       ],
       "responses": [
         "Puwedeng mag-request ang naka-link na magulang o guardian para sa batang wala pang 18 na walang sariling account.\n\n1. Ang barangay staff ang nag-uugnay ng magulang o guardian sa record ng bata.\n2. Kapag naka-link na, piliin ang pangalan ng bata sa Request a document.\n3. Lalabas ito sa inyong My Document Requests na may tatak na para sa bata.\n\nKapag 13 taong gulang na ang bata, puwede na siyang gumawa ng sariling account."
@@ -2341,7 +2478,11 @@
         "i-reschedule ang pagkuha ng certificate",
         "change the date of my pickup",
         "ilipat sa ibang araw ang pickup slot",
-        "reschedule my pickup slot"
+        "reschedule my pickup slot",
+        "paano pumili ng oras kung kailan kukunin ang papel",
+        "pwede ba palitan ang napiling araw ng pagkuha",
+        "book a time to collect my certificate",
+        "ilang slot kada oras ang pagkuha itatakda saan"
       ],
       "responses": [
         "Puwedeng pumili ng oras ng pagkuha kapag Ready for release na ang request.\n\n1. Buksan ang request sa My Document Requests.\n2. Sa Pickup time, pumili ng petsa at oras mula sa mga bakanteng slot, tapos Save pickup time.\n3. Para palitan o alisin: Change pickup time o Remove my pickup time.\n\nSumusunod ang slots sa office days at oras ng barangay, may limitadong tao bawat slot, at walang slot sa araw na sarado ang tanggapan. Kung walang angkop na oras, makipag-ugnayan sa barangay office."
@@ -2422,7 +2563,11 @@
         "download app",
         "add to home screen",
         "install sa phone",
-        "may apk b"
+        "may apk b",
+        "pwede ko ba ilagay sa home screen ng phone ko",
+        "may mada-download ba na app",
+        "can i install this on my phone",
+        "paano i-install ang website sa cellphone"
       ],
       "responses": [
         "Puwedeng i-install ang SMART MASIPIT sa phone o computer na parang app; wala itong hiwalay na app sa Play Store o App Store.\n\n• Chrome o Edge: pindutin ang Install app (o I-install ang app sa landing page) kapag lumabas, o sa menu ng browser piliin ang Install app o Add to Home screen.\n• iPhone: buksan sa Safari → Share → Add to Home Screen.\n\nPareho pa rin ang account at mga feature."
@@ -2471,7 +2616,12 @@
         "activities ng barangay",
         "may activity b",
         "kalendaryo",
-        "clean up drive kelan"
+        "clean up drive kelan",
+        "may mga aktibidad ba ang barangay sa darating na araw",
+        "anong mga programa ng barangay ngayong buwan",
+        "any barangay activities coming up",
+        "kailan ang susunod na event ng barangay",
+        "paano maglagay ng bagong aktibidad sa kalendaryo"
       ],
       "responses": [
         "Makikita ang mga darating na public event ng Barangay Masipit sa landing page (Mga darating na event) at sa Events page. Kapag naka-sign in, buksan ang Calendar para makita ang mga event bawat buwan. Ang mga barangay official ang naglalagay ng events; may ilang event na para sa staff lamang. Makikita sa ibaba ang ilang paparating na event, kung mayroon."
@@ -2516,7 +2666,11 @@
         "news",
         "advisory",
         "bagong announcement",
-        "abiso ng barangay"
+        "abiso ng barangay",
+        "ano ang pinakahuling paalala ng brgy",
+        "saan nakalagay ang mga paalala para sa residente",
+        "any new notices from the barangay",
+        "paano mag post ng abiso para sa mga residente"
       ],
       "responses": [
         "Makikita ang mga abiso ng barangay sa landing page (Mga abiso ng barangay) at sa Announcements page. Nakaayos ang mga ito ayon sa kategorya: General, Health, Event, Advisory, at Emergency; nauuna ang mga naka-pin. Ang Barangay Secretary, Captain, o administrator ang nagpo-post ng announcements. Makikita sa ibaba ang mga pinakabagong abiso, kung mayroon."
@@ -2567,7 +2721,15 @@
         "ayuda program",
         "nabigyan ng ayuda",
         "listahan ng ayuda",
-        "ayuda sa household namin"
+        "ayuda sa household namin",
+        "may bigayan ba ng relief ngayon",
+        "may namimigay ba ng tulong ang brgy ngayon",
+        "kasama ba kami sa mga nabigyan ng relief goods",
+        "may food pack ba na ipapamigay ang barangay",
+        "is there any aid being given out this month",
+        "are we on the list for relief goods",
+        "natanggap na ba ng household namin ang tulong",
+        "paano itala ang relief na naibigay sa household"
       ],
       "responses": [
         "Ang ayuda o relief distribution ay itinatala ng authorized barangay staff bawat household, batay sa resident registry. Walang online na pag-apply ng ayuda. Makikita sa ibaba ang naitalang ayuda ng inyong household, kung mayroon. Para sa schedule at kung sino ang kasama, makipag-ugnayan sa barangay office o abangan ang Announcements. Huwag ipadala sa chat ang personal o household details."
@@ -2633,7 +2795,13 @@
         "push notif",
         "walang notif",
         "bell",
-        "email notif"
+        "email notif",
+        "magpapaalala ba kayo bago ang araw ng pagkuha",
+        "may reminder ba bago ang pickup ko",
+        "will i get a message when my certificate is ready",
+        "paano ako makakatanggap ng abiso sa phone",
+        "walang dumarating na notif sa cellphone ko",
+        "paano i-on ang alerts sa phone"
       ],
       "responses": [
         "May tatlong paraan ng abiso: ang 🔔 sa itaas ng page, email, at phone notification (push).\n\nPara i-on ang phone notification:\n1. Buksan ang My profile → Phone notifications.\n2. Pindutin ang Turn on, at piliin ang Allow kapag nagtanong ang browser.\n3. Gawin ito sa bawat phone na ginagamit.\nSa iPhone: pindutin muna ang Share → \"Add to Home Screen\", tapos buksan ang SMART MASIPIT mula sa Home Screen.\n\nMay abiso kapag ready na o hindi naaprubahan ang dokumento, kapag may emergency announcement ang barangay, at paalala mga isang araw bago ang piniling pickup time (7 AM hanggang 8 PM lang ipinapadala).\n\nKung walang dumarating: tingnan kung naka-block ang notifications sa browser settings, at ang Spam folder ng email."
@@ -2703,7 +2871,13 @@
         "pwede ko bang i-download ang personal data ko",
         "request a copy of my personal information",
         "kopya ng personal information ko na nasa barangay",
-        "data subject rights"
+        "data subject rights",
+        "pa export ng mga personal detalye ko na nakaimbak",
+        "pwede ba i download ang personal data ko",
+        "ayoko na gamitin to pa tanggal ng profile ko",
+        "download everything you store about me",
+        "pa delete ng account ko",
+        "gaano katagal itatago ang mga picture ng id ko"
       ],
       "responses": [
         "Nasa My profile → Data privacy ang inyong mga karapatan sa ilalim ng Data Privacy Act.\n\nDownload my data\n• File ng inyong account, resident record, household at document requests. Hihingin muna ang password.\n• Hindi kasama ang health records: humingi ng kopya sa Barangay Health Center.\n\nClose my account\n1. Pindutin ang Request to close my account.\n2. Ilagay ang password (at dahilan kung gusto), at ipadala.\n3. Ire-review ito ng barangay administrator. Puwede itong i-cancel habang pending.\nKapag naaprubahan: hindi na makakapag-sign in, at buburahin ang email, password, profile photo at ID images. Mananatili sa barangay ang resident record, household, mga naibigay na dokumento at health records bilang opisyal na rekord.\n\nAng ID photos at selfie ng account application ay kusang binubura 6 na buwan matapos itong maaprubahan o ma-reject."
@@ -2787,7 +2961,13 @@
         "i entered the wrong receipt number",
         "where is the payments report",
         "how much did we collect this month",
-        "download the payments csv"
+        "download the payments csv",
+        "saan napupunta ang ibinabayad sa barangay",
+        "pangalan ng ingat-yaman",
+        "who handles the money paid to the barangay",
+        "nagkamali ako ng halaga sa naitalang bayad",
+        "saan makikita ang total na nakolekta ngayong buwan",
+        "paano i-void ang maling official receipt"
       ],
       "responses": [
         "Ang Barangay Treasurer ang tumatanggap ng bayad sa dokumento at nagbibigay ng Official Receipt (OR).\n\n• Magbayad kapag Approved na ang request: sa barangay hall, cash o GCash / Maya sa account ng barangay.\n• Hingin ang OR; hindi ire-release ang dokumento hangga't hindi bayad.\n• Para sa ibang tanong tungkol sa pondo ng barangay, magtanong sa barangay office."
@@ -2865,7 +3045,14 @@
         "tao kausap ko",
         "real person",
         "itanong sa staff",
-        "gusto ko kausap tao"
+        "gusto ko kausap tao",
+        "pwede ba ipasa ang tanong ko sa tao sa barangay",
+        "hindi mo masagot ipasa mo na lang sa staff",
+        "gusto ko tao ang sumagot sa akin",
+        "pag sumagot na ang kawani saan ko mababasa",
+        "can a barangay employee answer my question instead",
+        "how will i know when an employee has answered",
+        "paano sagutin ang tanong na ipinasa ng residente"
       ],
       "responses": [
         "Kapag hindi ko masagot ang tanong mo, may button na \"Itanong sa barangay staff\" sa ilalim ng sagot.\n\n1. Pindutin ito, ayusin ang tanong kung kailangan, at ipadala.\n2. Makikita at sasagutin ito ng barangay staff.\n3. May abiso ka (🔔, email, at phone notification kung naka-on), at nasa Assistant page ang sagot, sa \"Mga tanong mo sa barangay\".\n\nHanggang 3 tanong ang puwedeng naghihintay nang sabay. Huwag isama ang password, ID number o detalye ng kalusugan. Para sa agarang tulong, pumunta o tumawag sa barangay office."
@@ -2961,7 +3148,10 @@
         "officials",
         "sino captain",
         "sk chairman",
-        "secretary ng brgy"
+        "secretary ng brgy",
+        "sino ang punong barangay ngayon",
+        "listahan ng mga konsehal ng masipit",
+        "paano magdagdag ng kagawad sa listahan ng opisyal"
       ],
       "responses": [
         "Ang mga opisyal ng Barangay Masipit ay ang Punong Barangay (Kapitan), ang mga Kagawad (Sangguniang Barangay Members), ang Barangay Secretary, at ang Barangay Treasurer. Ang pangalan ng Punong Barangay ang nakalagay sa mga dokumentong inilalabas ng barangay, at isang Kagawad ang saksi sa Oath of Undertaking. Makikita sa ibaba ang kasalukuyang nakatala sa SMART MASIPIT, kung mayroon."
@@ -3009,7 +3199,11 @@
         "Paano kumuha ng Barangay Business Clearance?",
         "Paano magapply ng business clearance para sa tindahan?",
         "Barangay business clearance requirements para sa negosyo",
-        "How do I obtain a business clearance for my shop?"
+        "How do I obtain a business clearance for my shop?",
+        "nag-aaway kami ng kapitbahay saan magrereklamo",
+        "saan magpapa blotter",
+        "permit para sa negosyo saan inaayos",
+        "can i file a complaint against my neighbor here"
       ],
       "responses": [
         "Hindi pa kasama sa SMART MASIPIT ang cedula (community tax certificate), blotter o reklamo, at barangay business clearance o permit. Pumunta sa barangay hall para dito. Para sa oras ng opisina at lokasyon, itanong lang sa akin. Kung may tanong kayo para sa barangay staff, pindutin ang \"Itanong sa barangay staff\" sa ilalim ng sagot."
@@ -3051,7 +3245,11 @@
         "paano i cancel ang request na under review pa",
         "nagkamali ako ng request gusto ko itigil",
         "cancel button sa my document requests",
-        "can i withdraw a request i just submitted"
+        "can i withdraw a request i just submitted",
+        "maling dokumento ang napili ko pano bawiin",
+        "hindi ko na kailangan ang request ko pa cancel",
+        "can i withdraw my request",
+        "paano tanggalin ang request na hindi ko na itutuloy"
       ],
       "responses": [
         "Puwede ninyong i-cancel ang request habang Submitted o Under review pa ito.\n\n1. Buksan ang request sa My Document Requests.\n2. Pindutin ang Cancel this request at kumpirmahin.\n\n• Kapag Approved na, hindi na ito maka-cancel online; makipag-ugnayan sa barangay office o gamitin ang \"Itanong sa barangay staff\".\n• Pickup time lang ang papalitan? Change pickup time o Remove my pickup time sa parehong page.\n• Puwede kayong mag-request ulit anumang oras."
@@ -3083,7 +3281,12 @@
         "ipapa claim ko sa asawa ko",
         "authorization letter pra sa pag kuha",
         "iba ang kukuha ng papel",
-        "pwede b iba mag claim"
+        "pwede b iba mag claim",
+        "pwede ba ipakuha sa nanay ko",
+        "ang asawa ko ang kukuha ng certificate ko",
+        "ipapakuha ko na lang sa pinsan ko",
+        "can my sister pick up my clearance",
+        "kailangan ba ng authorization letter kung iba ang kukuha"
       ],
       "responses": [
         "Walang setting sa SMART MASIPIT para magtalaga ng ibang kukuha ng dokumento. Bago pumunta ang ibang tao, itanong muna sa barangay office (o sa \"Itanong sa barangay staff\") kung pinapayagan ito at ano ang kailangang dalhin, halimbawa authorization letter at ID. Hindi ko kayang kumpirmahin ang patakaran ng barangay para dito."
@@ -3112,7 +3315,14 @@
         "maling email",
         "typo sa email",
         "email ko mali",
-        "palitan email ko po"
+        "palitan email ko po",
+        "paano baguhin ang email sa account ko",
+        "mali ang na type kong email paano itama",
+        "gusto ko gamitin ang bagong gmail ko sa account",
+        "how do i change the email on my account",
+        "wrong email address on my account how to fix",
+        "palit email sa account",
+        "hindi ko na ma open ang dating email ko pano papalitan"
       ],
       "responses": [
         "Kung hindi pa verified ang email ninyo (nasa Verify your email page pa kayo), puwede itong palitan doon: pindutin ang \"Wrong email address? Change it\", ilagay ang tamang email, at padadalhan kayo ng bagong code. Kapag verified na ang account, hindi ninyo ito mapapalitan nang mag-isa; makipag-ugnayan sa barangay office o gamitin ang \"Itanong sa barangay staff\"."
@@ -3159,7 +3369,10 @@
         "restore backup",
         "paano i-reset ng admin ang two-factor ng staff",
         "reset two-factor for another user",
-        "disable two-factor of a staff member"
+        "disable two-factor of a staff member",
+        "paano bigyan ng staff role ang isang residente",
+        "bagong cellphone ng bhw kaya hindi gumagana ang authenticator",
+        "italaga ang residente bilang treasurer sa system"
       ],
       "responses": [
         "Para sa barangay administrator lamang ang Backups, Staff Roles at Audit Log. Kung kailangan ninyo ng tulong sa account o access, makipag-ugnayan sa administrator ng barangay."
