@@ -146,6 +146,13 @@ def main():
             check("API: thanks keeps the topic", thanks["context"] == "paano pumili ng pickup time")
             long = client.post("/chat", json={"message": "hi", "context": "x" * 501}, headers=headers)
             check("API: too long context refused", long.status_code == 422)
+            topics = client.get("/topics", headers=headers)
+            check("API: topics need the key", client.get("/topics").status_code == 401)
+            check("API: topics have labels", any(t["tag"] == "payment_info" and t["fil"] for t in topics.json()["topics"]))
+            offline = client.get("/answers", params={"tags": "payment_info,barangay_location,no_such_topic"}, headers=headers).json()["answers"]
+            check("API: answers for the offline pack", set(offline) == {"payment_info", "barangay_location"} and offline["barangay_location"]["en"].startswith("On the"))
+            check("API: answers need the key", client.get("/answers", params={"tags": "payment_info"}).status_code == 401)
+            check("API: answers refuse bad topics", client.get("/answers", params={"tags": "A;B"}, headers=headers).status_code == 422)
 
     print()
     print("All checks passed." if not FAILURES else f"{len(FAILURES)} check(s) failed.")

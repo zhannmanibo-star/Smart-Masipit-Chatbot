@@ -93,6 +93,7 @@ Never commit `.env` or a key.
 |---|---|
 | `GET /health` | Returns `{"status": "ok"}`. No key needed. SMART MASIPIT calls it to wake the service. |
 | `GET /topics` | Needs header `X-API-Key`. The topics with the labels of their suggestion buttons, for "Teach the chatbot" in SMART MASIPIT. |
+| `GET /answers?tags=a,b` | Needs header `X-API-Key`. The usual resident answers (Filipino and English) of up to 20 topics, for the offline pack SMART MASIPIT keeps on residents' phones. |
 | `POST /chat` | Needs header `X-API-Key`. Body: `message` (required); `intent` + `asked` when a suggestion or quick question was pressed; `lang`, `previous`, `context` for language and follow-ups; `staff_areas` for staff answers. Returns `reply`, `intent`, `suggestions`, `lang`, `answer_key`, `chosen_lang`, `context`. |
 
 `intent` is `unknown` (not understood or unsure) or `out_of_scope` when the

@@ -200,6 +200,33 @@ def topics(x_api_key: str | None = Header(default=None)):
     }
 
 
+@app.get("/answers")
+def answers(tags: str = "", x_api_key: str | None = Header(default=None)):
+    """
+    The usual resident answers, in Filipino and English, of up to 20 topics
+    (?tags=a,b,c), for SMART MASIPIT's offline pack: common questions kept
+    on the resident's phone. Same API key as /chat.
+    """
+    check_key(x_api_key)
+
+    wanted = [tag for tag in dict.fromkeys(tags.split(",")) if tag]
+    if not wanted or len(wanted) > 20 or not all(re.fullmatch(r"[a-z_]{1,60}", tag) for tag in wanted):
+        raise HTTPException(status_code=422, detail="Give 1 to 20 topics.")
+
+    engine = app.state.engine
+    found = {}
+    for tag in wanted:
+        try:
+            found[tag] = {
+                "fil": engine.answer_intent(tag, "", "fil", None).reply,
+                "en": engine.answer_intent(tag, "", "en", None).reply,
+            }
+        except ValueError:
+            continue
+
+    return {"answers": found}
+
+
 @app.post("/chat", response_model=ChatOutput)
 def chat(
     body: ChatInput,
