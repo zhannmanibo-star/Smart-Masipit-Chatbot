@@ -200,18 +200,24 @@ STAFF_RESPONSES = {
     },
     "treasury": {
         "fil": (
-            "Buksan ang Cashbook sa menu. Sa Record an entry, piliin ang Collection o Disbursement, ilagay ang petsa, category, halaga, description, ang nagbayad o binayaran, at ang OR number, tapos Save entry. Hindi na maaaring i-edit o burahin ang entry: kung nagkamali, i-void ito na may dahilan at itala ulit. Treasurer lang ang nakakapagtala at nakakapag-void; nakikita ito ng Punong Barangay at administrator.\n"
+            "Sa Treasurer panel, bayad sa dokumento lang ang trabaho:\n"
             "\n"
-            "• Bayad sa dokumento: itala sa Document payments; kusa itong pumapasok sa Cashbook.\n"
-            "• Halaga bawat dokumento at bilang ng kopya: Document fees.\n"
-            "• Buwanang buod: Financial report."
+            "• Document payments: itala ang OR ng mga approved na hindi pa bayad (Cash, GCash o Maya), o gawing libre na may dahilan.\n"
+            "• Maling OR: sa Recently settled, pindutin ang Void OR at ilagay ang dahilan. Babalik ito sa To collect para maitala ang tamang OR. Hindi na mavo-void kapag na-release na.\n"
+            "• Payments report: nakolekta bawat buwan, bawat dokumento at paraan ng bayad, may CSV.\n"
+            "• Document fees at GCash / Maya: halaga bawat kopya at account ng barangay.\n"
+            "\n"
+            "Treasurer lang ang nakakapagtala at nakakapag-void; nakikita ito ng Punong Barangay at administrator."
         ),
         "en": (
-            "Open Cashbook in the menu. Under Record an entry, choose Collection or Disbursement, enter the date, category, amount, description, who paid or was paid, and the OR number, then Save entry. Entries cannot be edited or deleted: if you make a mistake, void the entry with a reason and record it again. Only the Treasurer can record and void entries; the Punong Barangay and administrator can view them.\n"
+            "In the Treasurer panel the work is document payments only:\n"
             "\n"
-            "• Document fees paid: record them in Document payments; they go into the Cashbook by themselves.\n"
-            "• Fee per document and the copies limit: Document fees.\n"
-            "• Monthly summary: Financial report."
+            "• Document payments: record the OR for approved requests that are not paid (Cash, GCash or Maya), or give one free with a reason.\n"
+            "• Wrong OR: under Recently settled, press Void OR and give the reason. It goes back to To collect so you can record the right OR. It cannot be voided once the document is released.\n"
+            "• Payments report: fees collected by month, document and payment method, with a CSV download.\n"
+            "• Document fees and GCash / Maya: the fee per copy and the barangay's account.\n"
+            "\n"
+            "Only the Treasurer records and voids; the Punong Barangay and administrator can view."
         ),
     },
     "witnessed_documents": {
@@ -394,18 +400,18 @@ STAFF_RESPONSES = {
             "\n"
             "1. Buksan ang Document payments. Nandoon ang mga approved na hindi pa bayad.\n"
             "2. Piliin ang paraan: Cash, GCash o Maya (ilagay ang reference number mula sa app ng barangay).\n"
-            "3. Ilagay ang OR number at petsa, tapos i-save. Kusa itong naitatala sa Cashbook.\n"
+            "3. Ilagay ang OR number at petsa, tapos i-save. Kapag mali ang OR, i-void ito sa Recently settled na may dahilan.\n"
             "\n"
-            "Puwedeng gawing libre na may dahilan (Free of charge). Hindi mare-release ang dokumentong hindi pa bayad."
+            "Puwedeng gawing libre na may dahilan (Free of charge). Hindi mare-release ang dokumentong hindi pa bayad. Ang kabuuan ay nasa Payments report."
         ),
         "en": (
             "The fee is set in Document fees (per copy; Secretary or Treasurer). It is paid after approval.\n"
             "\n"
             "1. Open Document payments. Approved requests that are not paid are listed there.\n"
             "2. Choose how it was paid: Cash, GCash or Maya (enter the reference number from the barangay's app).\n"
-            "3. Enter the OR number and date, then save. It is recorded in the Cashbook by itself.\n"
+            "3. Enter the OR number and date, then save. If the OR is wrong, void it under Recently settled with a reason.\n"
             "\n"
-            "It can be given free with a reason (Free of charge). A document that is not paid cannot be released."
+            "It can be given free with a reason (Free of charge). A document that is not paid cannot be released. Totals are in the Payments report."
         ),
     },
     "census_duplicate_check": {

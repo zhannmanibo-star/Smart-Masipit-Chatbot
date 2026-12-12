@@ -491,10 +491,11 @@ ENGLISH_RESPONSES = {
         "The block ends by itself; the barangay does not need to unlock it. If you do not remember your password, use Forgot your password instead of guessing. Do not share your password in the chat."
     ),
     "treasury": (
-        "The Barangay Treasurer records the barangay's collections (money received) and disbursements (money paid out) in the Cashbook, with the Official Receipt (OR) number.\n"
+        "The Barangay Treasurer receives document fees and gives the Official Receipt (OR).\n"
         "\n"
-        "• Only the Treasurer, the Punong Barangay and the administrator can see it; it is not part of a resident account.\n"
-        "• For document fees, confirm the amount at the barangay office and ask for an Official Receipt."
+        "• Pay once the request is Approved: at the barangay hall, in cash or by GCash / Maya to the barangay's account.\n"
+        "• Ask for the OR; the document is not released until it is paid.\n"
+        "• For other questions about barangay funds, ask at the barangay office."
     ),
     "witnessed_documents": (
         "The Oath of Undertaking is for First-Time Jobseekers and is sworn before a "

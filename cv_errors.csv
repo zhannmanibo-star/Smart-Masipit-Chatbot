@@ -1,598 +1,611 @@
 ﻿question,expected_intent,predicted_intent,confidence,api_action,intent_correct
-price of good moral certificate,payment_info,document_additional_types,0.9829772227192989,answer,False
-magkano ang bayad sa nbi clearance,out_of_scope,payment_info,0.970602123875193,answer,False
-price ng indigency,payment_info,document_indigency,0.9572216091453566,answer,False
-ano ang requirements sa census registration,census_registration,census_requirements,0.9540606056853944,answer,False
-sino ang kasama sa household membership,census_requirements,census_household_update,0.9434868425487751,answer,False
-i did not receive a ready for pickup notification,document_pickup,notifications,0.9222356524733876,answer,False
-can i send my verification selfie here?,chatbot_capabilities,account_identity_verification,0.8881062941649058,answer,False
-magkano ang cash on hand,treasury,payment_info,0.8783963069153952,answer,False
-is my document ready,document_status,document_pickup,0.8747504441972088,answer,False
-may libreng gamot ba sa health center?,out_of_scope,health_center_schedule,0.8728572662881887,answer,False
-magkano,payment_info,out_of_scope,0.8646547686845969,fallback,False
-ligtas ba ang health data ko sa system,health_privacy_access,data_privacy,0.8562451754915389,answer,False
-anong araw ang bakuna ng baby,health_center_schedule,health_immunization_record,0.8562097309111776,answer,False
-may dentista ba sa health center?,out_of_scope,health_center_schedule,0.8474561309615448,answer,False
-paano ilagay na handa na ang dokumento para kunin,document_request_process,document_pickup,0.8427757839397713,answer,False
-thank you,goodbye,chatbot_capabilities,0.8261089345518607,answer,False
-thank you,goodbye,chatbot_capabilities,0.8261089345518607,answer,False
-how do i mark a document ready for pickup,document_request_process,document_pickup,0.8215829335459812,answer,False
-paano i-cancel ang request na isara ang account,privacy_my_data,document_cancel,0.8185168559504646,answer,False
-pwede ba ipakuha ang clearance,document_pickup_representative,document_clearance,0.816974499027824,answer,False
-tao ba ang kausap ko,chatbot_capabilities,ask_barangay_staff,0.8159393908889547,answer,False
-mag-recommend ka ng gamot,health_no_advice,out_of_scope,0.8123047147267496,fallback,False
-magkano ang community tax certificate?,out_of_scope,payment_info,0.8101382258567769,answer,False
-paano ilipat sa ready for release,document_request_process,document_pickup,0.7996050646324069,answer,False
-health records module,health_patient_record,health_privacy_access,0.7981182476940879,answer,False
-pickup schedule ng mga kukuha ngayon,document_pickup,document_pickup_time,0.7966000788979353,answer,False
-requirements para sa resident registration,census_requirements,census_registration,0.7945710278551649,answer,False
-paano bawiin ang request,document_cancel,document_request_process,0.7918599245504262,answer,False
-paano i cancel ang request na under review pa,document_cancel,document_status,0.7900894557309553,answer,False
-kasama ba ang resident registry sa system?,system_overview,census_registration,0.7852708572931005,answer,False
-sino ang may access sa data ko,data_privacy,health_privacy_access,0.7845628465711957,answer,False
-paano pinoprotektahan ang health data,health_privacy_access,data_privacy,0.7574249902174417,answer,False
-saksi ng first time jobseeker oath,witnessed_documents,document_additional_types,0.7571626511492743,answer,False
-walang smartphone ang aplikante paano magsubmit ng document request?,document_walk_in,document_request_process,0.7561517218610267,answer,False
-how to withdraw a document request,document_cancel,document_request_process,0.7528288293305961,answer,False
-mark as ready for release,document_request_process,document_pickup,0.7491585047279644,answer,False
-libre po ba ang indigency,payment_info,document_indigency,0.7425930087841237,answer,False
-what does my diastolic blood pressure result mean?,health_no_advice,health_blood_pressure,0.7419619973189007,answer,False
-pwede bang makita ng ibang account ang bakuna record ng anak ko?,health_privacy_access,health_immunization_record,0.741803558430654,answer,False
-medical advice,health_no_advice,out_of_scope,0.7404600974236473,fallback,False
-census para sa bagong tirahan,census_registration,census_household_update,0.7374072360244477,answer,False
-pickup ng dokumento,document_pickup,document_pickup_time,0.7357932537641124,answer,False
-can you help me find the way to the barangay office?,barangay_location,chatbot_capabilities,0.7259195488732625,answer,False
-laboratory result ng buntis,health_maternal,health_no_advice,0.7155720756839417,answer,False
-ang bagal mo,assistant_sleeping,chatbot_capabilities,0.7125089842581601,answer,False
-is the indigency certificate free,payment_info,document_indigency,0.7107876658274147,answer,False
-ready na ba ang dokumento ko?,document_status,document_pickup,0.7082400499752644,answer,False
-disable two-factor of a staff member,admin_tools,account_two_factor,0.7057671935857388,answer,False
-wrong document na-request ko,document_cancel,document_status,0.7027647025031416,answer,False
-magkano ang pamasahe?,out_of_scope,payment_info,0.6946592231088891,answer,False
-lotto result,out_of_scope,health_no_advice,0.6946091217906379,answer,False
-pwede kitang padalhan ng picture ng valid id?,chatbot_capabilities,account_identity_verification,0.6903654377628871,answer,False
-how to record a patient consultation,health_consultation_history,health_patient_record,0.6902060142742765,answer,False
-ikaw na ba ang magsusubmit ng request ko?,chatbot_capabilities,document_status,0.6881667911745455,answer,False
-"may bagong baby kami, paano idagdag sa census",census_household_update,census_registration,0.6867736146349083,answer,False
-ano ang ginagawa ninyo sa id at selfie ko,data_privacy,account_identity_verification,0.681536284826942,answer,False
-pwede ba clearance at indigency lang,document_list,payment_info,0.6795375750631456,answer,False
-registration ng account,account_access,account_pending,0.6789956476727149,answer,False
-can this chatbot approve my application?,chatbot_capabilities,account_pending,0.6779895072791161,answer,False
-saan ilalagay ang petsa na kukunin ko ang dokumento,document_pickup_time,document_pickup,0.6771824036982017,answer,False
-libre ba ang indigency,payment_info,document_indigency,0.6757553800014011,answer,False
-sino ang pumipili ng kagawad na witness,witnessed_documents,barangay_officials,0.6739737413472953,answer,False
-paano baguhin ang email ko,account_access,account_change_email,0.6732540838957368,answer,False
-export ng personal data ko,privacy_my_data,data_privacy,0.6665984883981309,answer,False
-bagong tirahan sa loob ng masipit,census_household_update,census_registration,0.6649466847294431,answer,False
-paano i-edit ang patient profile,health_patient_record,account_profile_settings,0.6633439197793005,answer,False
-can you check my actual request status?,chatbot_capabilities,document_status,0.6578617484050348,answer,False
-lumipat kami ng sitio paano i-update,census_sitio,census_household_update,0.6499122647304563,answer,False
-kailan ma-a-approve ang request ko,document_status,document_request_process,0.6489180775787782,answer,False
-may abiso ba kapag may emergency sa barangay,notifications,barangay_announcements,0.6459217010183133,answer,False
-how do i apply for a mayor's business permit?,out_of_scope,service_not_offered,0.644710522124742,answer,False
-see you,goodbye,chatbot_capabilities,0.6424970127463878,answer,False
-paano malaman sa phone kapag handa na ang request,notifications,document_request_process,0.6415201162345981,answer,False
-sino ang nag-open ng patient record,health_privacy_access,health_patient_record,0.640374077348388,answer,False
-are you a real person,chatbot_capabilities,ask_barangay_staff,0.6397498558464999,answer,False
-listahan ng pickup para sa araw na ito,document_pickup,document_pickup_time,0.639088205733902,answer,False
-bakit ayaw tanggapin ang bagong password ko,account_profile_settings,account_password_reset,0.6389375091121402,answer,False
-register,account_access,census_registration,0.6389070621776282,answer,False
-where should i submit my resident verification pictures?,account_identity_verification,account_pending,0.6361974267196217,answer,False
-paano kumuha ng barangay clearance para sa negosyo,service_not_offered,document_clearance,0.6351833300787739,answer,False
-libreng konsulta,health_center_schedule,health_consultation_history,0.6318717187104137,answer,False
-released na b ang clearance ko,document_pickup,document_status,0.6310131549318173,answer,False
-nawala ang cellphone ng staff paano ang two factor niya,admin_tools,account_two_factor,0.6309858594137762,answer,False
-tanong lang po,greeting,ask_barangay_staff,0.6291166493278164,answer,False
-saan makikita ang health record ko?,health_patient_record,health_privacy_access,0.6171770835802025,answer,False
-can you book my flight,out_of_scope,chatbot_capabilities,0.614016335954379,answer,False
-proxy pickup,document_pickup_representative,document_pickup_time,0.6129234568987181,answer,False
-kaya mo bang makita ang status ng application ko,chatbot_capabilities,document_status,0.6123455045738654,answer,False
-schedule ng basurero,out_of_scope,health_center_schedule,0.6091688512105625,answer,False
-can you submit a document request for me?,chatbot_capabilities,document_request_process,0.6033533184486815,answer,False
-paano paganahin ang camera habang gumagawa ng resident account?,account_identity_verification,account_access,0.6032193091090956,answer,False
-"nanganak ako, paano iregister sa census?",census_household_update,census_registration,0.5958955737373423,answer,False
-sira ba ang chatbot,assistant_sleeping,chatbot_capabilities,0.5955216692541976,answer,False
-anong button para ma-ready for release ang certificate,document_request_process,document_pickup,0.5952546414464737,answer,False
-ano ang kinokolekta ng system,census_requirements,system_overview,0.5926421217682679,answer,False
-kantahan mo ako,out_of_scope,chatbot_capabilities,0.5903458696368294,answer,False
-translate mo to,out_of_scope,chatbot_capabilities,0.5813235694620517,answer,False
-may 2fa ba ang resident account,account_two_factor,account_access,0.5784200586587552,answer,False
-pwede ba walk-in sa health center,health_center_schedule,document_walk_in,0.5769010750774416,answer,False
-palitan ang address sa census,census_household_update,census_requirements,0.576087304013473,answer,False
-is my id photo kept private,data_privacy,account_identity_verification,0.5722367093918365,answer,False
-safe ba ang health data ko,health_privacy_access,data_privacy,0.5629775547581242,answer,False
-census requirements,census_requirements,census_registration,0.561527857191233,answer,False
-what is the review process for a submitted document application?,document_request_process,document_status,0.5603679190968234,answer,False
-approve request,document_request_process,document_status,0.5590540793000843,answer,False
-saan ko babayaran ang certificate of indigency?,payment_info,document_indigency,0.5577484213755749,answer,False
-may activity logs ba ang system,data_privacy,barangay_events,0.5565299398647391,answer,False
-wala sa playstore ang smart masipit,app_install,system_overview,0.5525175570200203,answer,False
-sino ang pipirma sa dokumento,document_request_process,barangay_officials,0.5521157796142175,answer,False
-magkano ang bilang ng household,census_summary,census_household_update,0.5517208332305581,answer,False
-can you do the request on my behalf,chatbot_capabilities,document_for_dependent,0.5503509996572524,answer,False
-can this chatbot book a dental procedure?,out_of_scope,chatbot_capabilities,0.5496928898012249,answer,False
-ano ang ibig sabihin ng abnormal na urinalysis ko,health_no_advice,document_status,0.5485698378001682,answer,False
-ano na balita sa clearance ko,document_status,document_clearance,0.5477144610881105,answer,False
-sino ang pumipirma sa clearance,barangay_officials,document_clearance,0.5470020024402494,answer,False
-pwede mo bang i approve ang account ko,account_pending,chatbot_capabilities,0.5465134197402868,answer,False
-gawan mo ako ng tula,out_of_scope,chatbot_capabilities,0.5446001829467649,answer,False
-impormasyon ng pamilya sa census,census_requirements,census_household_update,0.5444422098352785,answer,False
-itatago niyo ba habambuhay ang id at selfie ko,privacy_my_data,account_identity_verification,0.5438657908756378,answer,False
-dito ba nagbabayad ng tuition fee?,out_of_scope,payment_info,0.5381061669035165,answer,False
-safe ba ang calcium habang buntis,health_no_advice,health_maternal,0.5370800982508287,answer,False
-ano ang alam mo,chatbot_capabilities,out_of_scope,0.5329026749074858,fallback,False
-kailangan ba ng oath sa first time jobseeker,document_additional_types,witnessed_documents,0.5327303323228492,answer,False
-pwede bang chat sa admin,ask_barangay_staff,chatbot_capabilities,0.5324867925955916,answer,False
-saan ang form para gumawa ng bagong resident account?,account_access,census_registration,0.5311986299896667,answer,False
-paano mag-install ng windows,out_of_scope,app_install,0.529648054212299,answer,False
-saan kukunin ang barangay clearance,document_pickup,document_clearance,0.5283800861542287,answer,False
-paano burahin ang request ko,document_cancel,privacy_my_data,0.5270466178184661,answer,False
-paano makita kung nireject ng staff ang document application?,document_status,document_request_process,0.5252795129336494,answer,False
-na-approve na ba,document_status,account_pending,0.5204471136545734,answer,False
-gising ka na ba,assistant_sleeping,out_of_scope,0.518181676980987,fallback,False
-who opened this patient's health record,health_privacy_access,health_patient_record,0.516281514448039,answer,False
-ano pwede itanong,chatbot_capabilities,ask_barangay_staff,0.515798846650718,answer,False
-per copy ba ang bayad,document_copies,payment_info,0.5129723763172218,answer,False
-ano ang ulam mo,out_of_scope,chatbot_capabilities,0.5122466205949094,answer,False
-past visits sa health center,health_consultation_history,health_center_schedule,0.5109793497792845,answer,False
-mali daw ang email o password ko,account_access,account_password_reset,0.5080919932173696,answer,False
-who signs the barangay clearance,barangay_officials,document_clearance,0.5037449458593497,answer,False
-paano ang bayad kapag nag-request online,payment_info,document_request_process,0.49904197376351905,answer,False
-anong oras na,out_of_scope,barangay_operating_hours,0.49849698329369724,answer,False
-gusto ko mag-request ng clearance online,document_clearance,document_walk_in,0.49759036341287877,answer,False
-paano makuha ang dokumento pagkatapos maaprubahan,document_pickup,document_request_process,0.49733694813776397,answer,False
-anong alam mo,chatbot_capabilities,out_of_scope,0.49694373564763167,fallback,False
-requirements para maging rehistradong residente,census_requirements,census_registration,0.4956048273999236,answer,False
-activity history ng pasyente,health_privacy_access,health_consultation_history,0.49176040549380473,answer,False
-may ibang certificates pa maliban sa indigency?,document_list,document_indigency,0.4906018134069792,answer,False
-pwede bang resident record lang at walang online login?,census_registration,document_walk_in,0.48558697156338004,answer,False
-where are today's pickups,document_pickup,document_pickup_time,0.4843191778425814,answer,False
-how do i apply for aid,aid_programs,document_request_process,0.4810378240193562,answer,False
-saan ilalagay ang code galing sa email,account_password_reset,account_change_email,0.4805202097792193,answer,False
-paano i-edit ang census information,census_household_update,census_requirements,0.4797400415825456,answer,False
-saan ko isusulat kung kailan ako kukuha ng papel,document_pickup_time,document_pickup,0.47842367665887725,answer,False
-what do i need to be added to the resident registry,census_requirements,census_registration,0.47552756117349465,answer,False
-why are you so slow,assistant_sleeping,chatbot_capabilities,0.47417037432783876,answer,False
-may bagong paalala ba,barangay_announcements,notifications,0.4731859144922118,answer,False
-how can i track my barangay clearance application?,document_status,document_clearance,0.46930310096538475,answer,False
-privacy ng patient record,health_privacy_access,health_patient_record,0.4690542127297306,answer,False
-sino lang ang pwedeng mag-edit ng health record,health_privacy_access,health_patient_record,0.4689352128405347,answer,False
-may record ba kung sino ang nagbukas ng patient file,health_privacy_access,health_patient_record,0.4679340541558137,answer,False
-can staff register a resident without creating an online account?,census_registration,document_walk_in,0.46682515634356636,answer,False
-kailangan bang naka install ang app para sa notification,notifications,app_install,0.4661820687913856,answer,False
-pakilista lahat ng document types sa request form,document_list,document_request_process,0.465677071483187,answer,False
-ayaw gumana ng camera sa kapag scan,document_qr_code,account_identity_verification,0.46437277856551656,answer,False
-can barangay staff encode a request for a resident without a login?,document_walk_in,census_registration,0.4638410548338982,answer,False
-kasama ba ang mga bata sa census,census_registration,census_requirements,0.4632645288286333,answer,False
-dependent request,document_for_dependent,document_request_process,0.462204328898981,answer,False
-are you open on saturdays,barangay_operating_hours,chatbot_capabilities,0.45903699443339174,answer,False
-how do i report a change in household membership?,census_household_update,census_summary,0.45839103001375586,answer,False
-saan papalitan ang email sa profile,account_change_email,account_profile_settings,0.45819283449537535,answer,False
-expired ang link sa email,account_password_reset,account_change_email,0.4575960840001459,answer,False
-can you give me an overview of the system?,system_overview,chatbot_capabilities,0.45699279987588864,answer,False
-oras,barangay_operating_hours,out_of_scope,0.45655448863925174,fallback,False
-love advice,out_of_scope,health_no_advice,0.45616907170591436,answer,False
-paano magapply ng mayor's permit para sa negosyo?,out_of_scope,service_not_offered,0.4549655144386682,answer,False
-can you pass my question to the staff,ask_barangay_staff,chatbot_capabilities,0.4527458063751605,answer,False
-access history,health_privacy_access,health_consultation_history,0.45146020812922205,answer,False
-ano ang pagkakaiba ng barangay census sa psa census,census_not_official,census_registration,0.4510051960330346,answer,False
-paano pumunta barangay hall,barangay_location,barangay_operating_hours,0.45021058328137337,answer,False
-minimum age sa smart masipit,account_minimum_age,system_overview,0.4491093939561233,answer,False
-mark reviewed sa residents,census_registration,document_request_process,0.44772231112816974,answer,False
-tracking ng document request,document_status,document_request_process,0.4473776126859115,answer,False
-hindi bumubukas ang camera sa resident registration form,account_identity_verification,census_registration,0.4459949115728319,answer,False
-paano i-undo ang request,document_cancel,document_request_process,0.4449319376194864,answer,False
-can authorized staff view resident counts by sitio?,census_summary,health_privacy_access,0.4447017921295666,answer,False
-libre ba ang indigency certificate?,payment_info,document_indigency,0.4436397106824264,answer,False
-ano ang pwede kong itanong sa iyo,chatbot_capabilities,ask_barangay_staff,0.4430587624922395,answer,False
-gaano katagal ang review ng request,document_status,document_request_process,0.4423006344690381,answer,False
-hindi ko mahanap ang request ko,document_status,document_cancel,0.43919146017874877,answer,False
-immunization schedule,health_center_schedule,health_immunization_record,0.4369692023263974,answer,False
-can a patient be registered without an online account?,health_patient_record,document_walk_in,0.43428893577408667,answer,False
-kopya ng lahat ng personal na impormasyon ko,privacy_my_data,data_privacy,0.43393522652607663,answer,False
-can you interpret my laboratory results?,health_no_advice,chatbot_capabilities,0.4332723924923717,answer,False
-bakit may hinihinging code pagkatapos ng password,account_two_factor,account_password_reset,0.4306176600153566,answer,False
-paano ka gamitin,chatbot_capabilities,out_of_scope,0.430294194875474,fallback,False
-what is two-factor sign in,account_two_factor,admin_tools,0.42818200286491453,answer,False
-where do i get the sign in code for my staff account,account_two_factor,account_access,0.4276036826292401,answer,False
-walk-in sa barangay hall,document_walk_in,barangay_location,0.425968650146609,answer,False
-magkano ang singil sa tubig,out_of_scope,payment_info,0.42443874875745746,answer,False
-pwede ba hingin ang kopya ng consultation record,health_consultation_history,health_privacy_access,0.4226004980558465,answer,False
-schedule ng bakuna ng bata,health_center_schedule,health_immunization_record,0.4225503443217481,answer,False
-document request services,document_list,document_request_process,0.42143311397094707,answer,False
-paano malalaman agad kung may bagong request,notifications,document_status,0.4211979977891209,answer,False
-nabakunahan na ba ang anak ko,health_immunization_record,document_for_dependent,0.41643508650339606,answer,False
-ano ang laman ng portal bukod sa request ng dokumento,system_overview,document_request_process,0.4163554548992756,answer,False
-census ng masipit lang ba,census_not_official,census_registration,0.412414659290943,answer,False
-saan ko ilalagay ang araw na kukunin ko,document_pickup_time,document_pickup,0.4122994882320201,answer,False
-paano magparehistro sa barangay nang hindi gumagawa ng account?,census_registration,account_access,0.4108552279250044,answer,False
-portal login,account_access,account_login_locked,0.4101659367522621,answer,False
-may bp ba sa consultation records,health_blood_pressure,health_privacy_access,0.40883790894397826,answer,False
-ano ang dapat gawin pagkatapos piliin ang document type?,document_request_process,document_list,0.40780378368780745,answer,False
-gusto ko sanang may icon sa phone ko,app_install,notifications,0.40684557998079474,answer,False
-how do i request a certificate for my kid,document_for_dependent,document_request_process,0.40670632841850674,answer,False
-ano ang mga serbisyo sa portal?,system_overview,document_list,0.4066673605020739,answer,False
-kailan pwede kunin ang papel,document_pickup,document_pickup_time,0.40566198186020697,answer,False
-thank you po,goodbye,chatbot_capabilities,0.4025498749187246,answer,False
-paano simulan ang online account registration?,account_access,account_pending,0.4021481418242192,answer,False
-is my selfie deleted after approval,privacy_my_data,account_identity_verification,0.40141818692278475,answer,False
-may cash assistance ba ang barangay,aid_programs,payment_info,0.40054043312073667,answer,False
-paano kunin ang certificate kapag handa na,document_pickup,document_request_process,0.39939253516051765,fallback,False
-how can a health worker save a patient's measured bp?,health_blood_pressure,health_patient_record,0.3946946530817053,fallback,False
-sign up,account_access,account_pending,0.3942986439458176,fallback,False
-can the chatbot approve my account,account_pending,chatbot_capabilities,0.3939792942880344,fallback,False
-my request says ready for release what now,document_pickup,document_request_process,0.39346067338871216,fallback,False
-who reviews a resident registration application?,account_pending,census_registration,0.3915521907401672,fallback,False
-sino ang naglalagay ng health record sa system,health_patient_record,health_privacy_access,0.3912002437093663,fallback,False
-good moral,document_additional_types,greeting,0.39052449927622634,fallback,False
-paano sumagot sa census,census_registration,census_household_update,0.3902741318957404,fallback,False
-notify me on my phone when a new account needs approval,notifications,account_pending,0.38878017249689845,fallback,False
-login history ng mga user,admin_tools,account_access,0.3883370238795975,fallback,False
-pwede mo ba akong bigyan ng reseta,health_no_advice,chatbot_capabilities,0.3873657306419323,fallback,False
-nakikita ba ng ibang resident ang info ko,data_privacy,health_privacy_access,0.38683868376514174,fallback,False
-may nakakita na ba ng consultation ko,health_privacy_access,health_consultation_history,0.38674779866493386,fallback,False
-handa nang kunin ang papel ko saan pupunta,document_pickup,document_pickup_time,0.3849916364972651,fallback,False
-paano i-mark na rejected ang request,document_request_process,document_status,0.380758354759517,fallback,False
-paano magbayad ng internet subscription?,out_of_scope,payment_info,0.37610882593389755,fallback,False
-hinarang ako ng system sa login,account_login_locked,account_access,0.3754823346266324,fallback,False
-saan ilalagay ang check-up ng pasyente,health_consultation_history,health_maternal,0.37524036553369855,fallback,False
-privacy policy ng smart masipit,data_privacy,system_overview,0.37363348512909006,fallback,False
-schedule ng pagkuha ng basura,out_of_scope,document_pickup_time,0.3727798962158421,fallback,False
-someone else will pick up my document,document_pickup_representative,document_pickup_time,0.37222448822365806,fallback,False
-listahan ng first time jobseeker na sinaksihan ko,witnessed_documents,document_additional_types,0.371773959275967,fallback,False
-ayokong online saan puwedeng magpasa ng request?,document_walk_in,document_list,0.3711095400209342,fallback,False
-secretary o captain ba ang reviewer ng registration?,account_pending,barangay_officials,0.3708883989915951,fallback,False
-can i delete my request,document_cancel,privacy_my_data,0.36898382808781516,fallback,False
-pwede bang gamitin ito bilang opisyal na bilang ng populasyon,census_not_official,census_summary,0.3689131871112676,fallback,False
-binubura ba ang selfie pagkatapos ma approve,privacy_my_data,account_pending,0.36772140768631423,fallback,False
-pwede bang i-download ang system,app_install,privacy_my_data,0.3658564959730818,fallback,False
-first time jobseeker,document_additional_types,witnessed_documents,0.3653177012804782,fallback,False
-tapos na ba ang indigency ko?,document_status,document_indigency,0.36514521257723026,fallback,False
-nawala ang phone ko paano ako makakapag sign in,account_two_factor,account_access,0.3651386587092207,fallback,False
-mga tanong sa census,census_requirements,ask_barangay_staff,0.3644463437281123,fallback,False
-makikita ba ng ordinaryong user ang patient profile ng iba?,health_privacy_access,health_patient_record,0.3640726609348507,fallback,False
-who can see my uploaded id,data_privacy,account_identity_verification,0.36198158529866375,fallback,False
-relevant health history,health_consultation_history,health_privacy_access,0.3614253779649139,fallback,False
-baguhan ako dito ano ang gamit ng website?,system_overview,out_of_scope,0.36037071178448593,fallback,False
-kailangan ba ng id sa pagkuha ng dokumento,document_pickup,document_pickup_time,0.36003241404117226,fallback,False
-saan ang evacuation center kapag may bagyo?,out_of_scope,health_center_schedule,0.3591441091748406,fallback,False
-protected ba ang medical information ko,health_privacy_access,data_privacy,0.3591398039061125,fallback,False
-what documents can i request here?,document_list,document_request_process,0.359001145798622,fallback,False
-google authenticator para sa smart masipit,account_two_factor,system_overview,0.35746354069945274,fallback,False
-pwede bang i-delete ang document request,document_cancel,document_list,0.35665748059696495,fallback,False
-nawalan ng phone ang secretary hindi maka 2fa,admin_tools,account_two_factor,0.3555929656036044,fallback,False
-ano ang mga serbisyo ng document request?,document_list,document_request_process,0.3546129561825805,fallback,False
-tulog ka ba,assistant_sleeping,out_of_scope,0.3545462583019893,fallback,False
-naka-register na ako sa barangay noong bata pa ako paano gumawa ng account ngayon,account_minimum_age,account_access,0.3534043075926002,fallback,False
-what else can the system do besides certificates?,system_overview,document_list,0.3532345894526272,fallback,False
-how do i answer resident questions,ask_barangay_staff,census_registration,0.3527290087554898,fallback,False
-sa barangay ba irerelease ang printed document?,document_pickup,document_request_process,0.3503445876667232,fallback,False
-pwede bang ang anak ko ang kumuha ng certificate,document_pickup_representative,document_for_dependent,0.34916721363373726,fallback,False
-can staff submit a document application on my behalf?,document_walk_in,document_request_process,0.34881331650036845,fallback,False
-real property tax payment,out_of_scope,payment_info,0.34794182938369783,fallback,False
-hindi ko natanggap ang 6 digit code,account_password_reset,account_two_factor,0.34524875658480003,fallback,False
-when is the vaccination schedule,health_center_schedule,health_immunization_record,0.34372432148071536,fallback,False
-all pickup slots are full what now,document_pickup_time,document_pickup,0.34272959815976695,fallback,False
-paano gamitin ang camera para sa account,account_identity_verification,account_access,0.34147327276418066,fallback,False
-ilang senior citizen ang nasa barangay?,census_summary,out_of_scope,0.3394975660078744,fallback,False
-how many people are in the resident registry,census_summary,census_registration,0.33873372067182195,fallback,False
-may mali sa patient details ko sino ang lalapitan?,health_patient_record,health_privacy_access,0.33736659949655284,fallback,False
-opisyal ba ang bilang ng residente dito,census_not_official,census_summary,0.33580507886201866,fallback,False
-ilang characters ang password,account_profile_settings,account_password_reset,0.33380246512491096,fallback,False
-pwedeng magtanong?,greeting,ask_barangay_staff,0.33334153416675544,fallback,False
-pwede ba ako i-register ng bhw sa bahay,census_registration,account_minimum_age,0.3319769845936395,fallback,False
-paano kung wala pang account ang anak ko,document_for_dependent,account_access,0.33140302489677026,fallback,False
-may account na ba ako o wala pa,account_access,account_pending,0.32992620242888476,fallback,False
-may tao ba dito?,greeting,out_of_scope,0.32787382426954037,fallback,False
-pwede ba online ang clearance,document_clearance,payment_info,0.32733531446451886,fallback,False
-kailangan kong magpalista bilang residente ng masipit,census_registration,census_summary,0.32704264217299045,fallback,False
-paano tanggalin ang account ko sa system,privacy_my_data,account_access,0.32656310768036706,fallback,False
-may printable na dokumento ba,document_request_process,document_list,0.32419002525216717,fallback,False
-data protection ng system,data_privacy,privacy_my_data,0.3241479780707082,fallback,False
-nakalista ba ang mga sakit ko,health_consultation_history,health_no_advice,0.32361005774728957,fallback,False
-ready na ang request ko paano kukunin,document_pickup,document_status,0.32359679161788335,fallback,False
-paano magbayad ng request,payment_info,document_request_process,0.32356398939299097,fallback,False
-pwede bang magbayad ng water bill dito?,out_of_scope,payment_info,0.3234426511908064,fallback,False
-may pregnancy history ba sa patient profile?,health_maternal,health_patient_record,0.3226915140608915,fallback,False
-pwede ko bang ipadala sa chat ang valid id,chatbot_capabilities,account_identity_verification,0.32169313419070045,fallback,False
-ilang tao ang nakatira sa purok,census_summary,census_sitio,0.32095912888329936,fallback,False
-sino ang presidente?,out_of_scope,barangay_officials,0.31938837276792265,fallback,False
-how to request first time jobseeker certification?,document_additional_types,document_request_process,0.31854611778770037,fallback,False
-kasama ba ang health record sa download,privacy_my_data,health_patient_record,0.3180501389416638,fallback,False
-real person,ask_barangay_staff,chatbot_capabilities,0.31504340989485624,fallback,False
-horoscope ko,out_of_scope,privacy_my_data,0.3139992384794563,fallback,False
-can you name the documents offered in the request module?,document_list,chatbot_capabilities,0.3115703239951407,fallback,False
-ano ang pwedeng kunin online?,document_list,document_pickup,0.31108184957057844,fallback,False
-anong mga hakbang sa kapag-request,document_request_process,document_list,0.31005710854543084,fallback,False
-saan ko makikita ang mga aktibidad,barangay_events,document_status,0.30961349168158286,fallback,False
-mababa ba ang systolic reading ko?,health_no_advice,health_blood_pressure,0.3070163584471407,fallback,False
-kailangan ba ng account para mag-request,document_walk_in,account_access,0.305393640654908,fallback,False
-saan nakakakuha ng sedula,service_not_offered,document_pickup_time,0.3049556114673301,fallback,False
-saan kukumpirmahin ang maternal clinic schedule?,health_center_schedule,health_maternal,0.3046461983848788,fallback,False
-ano ang trabaho ng treasurer sa system,treasury,system_overview,0.30329036788716046,fallback,False
-ilang request ang naghihintay pa ng review,document_status,document_request_process,0.30315028429415053,fallback,False
-may medical mission ba,barangay_events,health_privacy_access,0.3030623084730934,fallback,False
-ayaw akong papasukin sa login,account_access,account_login_locked,0.30205329367195677,fallback,False
-can i report my neighbor here,service_not_offered,census_summary,0.30181372823736435,fallback,False
-gawing kagawad ang account ng isang user,admin_tools,account_access,0.30113889991608384,fallback,False
-walang online account ang pasyente pwede bang mairegister?,health_patient_record,document_walk_in,0.30102735962354754,fallback,False
-paano mag-register ng pwd id?,out_of_scope,account_access,0.30053463655663076,fallback,False
-junior ako saan ko isusulat,census_registration,document_pickup_time,0.29967886492785173,fallback,False
-ano to,system_overview,out_of_scope,0.29964826710777165,fallback,False
-paano mag-logout sa smart masipit,account_profile_settings,account_access,0.29933261106295755,fallback,False
-paano gumawa ng request para sa nasa hall,document_walk_in,document_request_process,0.29918516450631133,fallback,False
-paano pinoprotektahan ang login password?,data_privacy,account_profile_settings,0.29821946768766006,fallback,False
-required ba ang selfie bago mareview ang application?,account_identity_verification,document_request_process,0.29802334982259393,fallback,False
-may nakapila sa hall na hihingi ng clearance,document_walk_in,document_clearance,0.29695502369531956,fallback,False
-bakit hindi ako makapasok sa account ko,account_access,account_pending,0.29633178632475743,fallback,False
-i cannot remember my login password,account_password_reset,account_login_locked,0.2928502609033818,fallback,False
-can i get two copies of my barangay clearance,document_copies,document_clearance,0.2919272032054202,fallback,False
-paano ma-link ang request ko sa resident profile,document_request_process,document_for_dependent,0.2911444156746361,fallback,False
-how can i get a certificate online,document_request_process,payment_info,0.29070782875085355,fallback,False
-saan ang botika na bukas ngayon,out_of_scope,barangay_operating_hours,0.28976134876613235,fallback,False
-how long do you keep my id photo,privacy_my_data,account_identity_verification,0.2882091697115115,fallback,False
-who can see the barangay funds,treasury,barangay_officials,0.2879202457707556,fallback,False
-how do i make a resident account,account_access,census_registration,0.2874989632591498,fallback,False
-how do i request papers in person?,document_walk_in,document_request_process,0.28666558964865474,fallback,False
-how do i add a staff member,admin_tools,census_household_update,0.2847731914621504,fallback,False
-can i talk to a real person,ask_barangay_staff,chatbot_capabilities,0.28463663653784704,fallback,False
-saan makikita ang balita ng barangay,barangay_announcements,barangay_location,0.28419265393359405,fallback,False
-records ng konsultasyon,health_consultation_history,health_center_schedule,0.28400700232102954,fallback,False
-ano ang username ko,account_access,health_no_advice,0.2830548314344717,fallback,False
-how to log hbsag result,health_maternal,account_access,0.28216457268506456,fallback,False
-need ba ng approval,document_request_process,account_pending,0.2809001960284344,fallback,False
-failed sign ins,admin_tools,account_access,0.2808512173663872,fallback,False
-how is personal account information protected?,data_privacy,privacy_my_data,0.28030643894738916,fallback,False
-paano maglogout pagkatapos gamitin ang account?,account_profile_settings,account_pending,0.2754622730820382,fallback,False
-gaano katagal nakatabi ang selfie ko,privacy_my_data,account_identity_verification,0.27516706977318167,fallback,False
-do you accept gcash,payment_info,chatbot_capabilities,0.2750397194929529,fallback,False
-paano humingi ng sariling vaccination history sa health center?,health_immunization_record,health_consultation_history,0.2721117620993765,fallback,False
-ano ang limitations ng chatbot?,chatbot_capabilities,assistant_sleeping,0.2717476991877869,fallback,False
-nakikita mo ba ang consultation results ko?,chatbot_capabilities,health_consultation_history,0.27031126333646677,fallback,False
-where can health staff record antenatal visits?,health_maternal,health_patient_record,0.2694340445262937,fallback,False
-"tama ba ang record ko, may kapareho",census_duplicate_check,health_privacy_access,0.26930692599272155,fallback,False
-anong tulong ang maibibigay mo,chatbot_capabilities,out_of_scope,0.26827708014485746,fallback,False
-pwede magorder ng gamot sa website?,out_of_scope,health_no_advice,0.26826715211125807,fallback,False
-crush ko,out_of_scope,document_status,0.2680024640479674,fallback,False
-may activity b,barangay_events,data_privacy,0.2675326389638134,fallback,False
-pakisuri ang resulta ng laboratory test ko,health_no_advice,out_of_scope,0.26678013949573653,fallback,False
-paano palitan ang status para handa nang kunin,document_request_process,document_pickup,0.2666236197569946,fallback,False
-paano i-edit ang pangalan ko sa account,account_profile_settings,account_access,0.2650596147860625,fallback,False
-anong mga larawan ang kasama sa identity evidence?,account_identity_verification,census_requirements,0.2649608723565255,fallback,False
-first time jobseeker certification,document_additional_types,witnessed_documents,0.2648594984101666,fallback,False
-bakit hinihingi ang password bago mag download,privacy_my_data,account_profile_settings,0.2647995098392755,fallback,False
-may suffix na sr o i sa sign up,census_registration,account_access,0.2644185828251931,fallback,False
-napindot ko ng dalawang beses ang submit,document_cancel,census_duplicate_check,0.2631345953927556,fallback,False
-paano maidagdag ang pangalan ko sa barangay registry?,census_registration,barangay_officials,0.2628267321345482,fallback,False
-sino ang magtatala ng pagbabago sa household membership?,census_household_update,census_requirements,0.26278410841043853,fallback,False
-secure ba ang password ko,data_privacy,account_profile_settings,0.262711113006774,fallback,False
-pwede ba mag-request ng certificate dito,document_list,document_walk_in,0.2626557557818888,fallback,False
-document processing page nasaan,document_status,document_request_process,0.2616070619267688,fallback,False
-i already picked up my certificate but i need one more,document_copies,document_pickup,0.26135593520629136,fallback,False
-how many documents were released this month,census_summary,document_pickup,0.2582631492131054,fallback,False
-oras ng opisina,barangay_operating_hours,out_of_scope,0.2571899843799256,fallback,False
-same name different person sa census,census_duplicate_check,census_registration,0.25676978978424186,fallback,False
-ano ang lunas sa sakit ng ngipin,health_no_advice,out_of_scope,0.2567191866959554,fallback,False
-ilang dokumento ang na-release ngayong taon,census_summary,document_pickup,0.2566973710299915,fallback,False
-dati record lang ako ngayon gusto ko ng sariling account,account_minimum_age,privacy_my_data,0.2546455080190515,fallback,False
-kailangan ko bang maging residente bago gumawa ng account,census_registration,account_access,0.2542440191997677,fallback,False
-may nakakakita ba ng sakit ko,health_privacy_access,data_privacy,0.25408218037052477,fallback,False
-paano mag-encode ng consultation sa system,health_consultation_history,health_blood_pressure,0.2535104551163584,fallback,False
-hindi ko na kailangan ang dokumento,document_cancel,document_pickup,0.25309867609701153,fallback,False
-sino captain,barangay_officials,out_of_scope,0.25149799632101194,fallback,False
-paano gawing treasurer ang user,admin_tools,treasury,0.2511223752349568,fallback,False
-send ko na lang dito ang picture ng id ko,chatbot_capabilities,privacy_my_data,0.24957986331776041,fallback,False
-kailangan ba ng consent sa data,data_privacy,census_requirements,0.24896204447417844,fallback,False
-may boyfriend ka ba,out_of_scope,chatbot_capabilities,0.24868994941896805,fallback,False
-may lunch break ba ang barangay hall,barangay_operating_hours,barangay_location,0.24648363338693016,fallback,False
-sino ang magrereview pagkatapos maipasa ang identity evidence?,account_pending,account_identity_verification,0.24320108045265812,fallback,False
-para saan ang barangay census,census_not_official,census_registration,0.23994237848635655,fallback,False
-treasurer ano pwede gawin,treasury,chatbot_capabilities,0.23963331650202638,fallback,False
-tell me a joke,out_of_scope,health_no_advice,0.23960247058483794,fallback,False
-kailangan ko bang buksan ang app para malaman kung ready na,notifications,document_status,0.23925645265028767,fallback,False
-may pulong ba ang mga residente sa barangay,barangay_events,census_registration,0.23872420919100767,fallback,False
-kailangan ko ba ng account para mapasama sa registry,census_registration,census_requirements,0.23834892813624886,fallback,False
-what if i have two resident profiles,census_duplicate_check,census_requirements,0.2365627233610521,fallback,False
-ano ang road i at road ii,census_sitio,census_requirements,0.235358050911925,fallback,False
-transparency ng pera ng barangay,treasury,barangay_officials,0.23482576916252354,fallback,False
-ilang taon ka na,out_of_scope,census_summary,0.23458118257563834,fallback,False
-where do i pay my electricity bill?,out_of_scope,payment_info,0.23191511767280024,fallback,False
-where are the new sign ups,account_pending,account_access,0.23115476114641423,fallback,False
-kailangan ba ng account para gumamit ng system,account_access,document_walk_in,0.23097155904696698,fallback,False
-what can i request in the portal,document_list,document_walk_in,0.23079064926116216,fallback,False
-request account deletion,privacy_my_data,document_for_dependent,0.23049846974193544,fallback,False
-kaninong pangalan ang nasa dokumento,barangay_officials,document_list,0.23042733066101945,fallback,False
-kailangan naming baguhin ang listahan ng kasama sa bahay,census_household_update,census_requirements,0.2292020512550866,fallback,False
-how do i publish a notice on the website,barangay_announcements,system_overview,0.228354030295913,fallback,False
-may access ka ba sa database ng barangay?,chatbot_capabilities,out_of_scope,0.22775968146036357,fallback,False
-news,barangay_announcements,out_of_scope,0.2274390484540224,fallback,False
-barangay bulletin,barangay_announcements,barangay_location,0.2273265879722139,fallback,False
-paano magpablotter?,service_not_offered,out_of_scope,0.22714171745635048,fallback,False
-safe ba ang mga rekord ng barangay,data_privacy,health_privacy_access,0.2268477522204275,fallback,False
-where is the sign up page for smart masipit?,account_access,system_overview,0.22330071343974545,fallback,False
-pwede ka bang mag file ng request para sa akin,chatbot_capabilities,document_for_dependent,0.22299749785616924,fallback,False
-paano mag publish ng paalala sa website,barangay_announcements,out_of_scope,0.2229772291638971,fallback,False
-purok,census_sitio,census_summary,0.22217374208952737,fallback,False
-certificate ng menor de edad gamit ang account ko,document_for_dependent,account_minimum_age,0.2221532680375778,fallback,False
-community tax certificate,service_not_offered,document_additional_types,0.2198379224688514,fallback,False
-dengue ba ito,health_no_advice,census_not_official,0.2192221226017199,fallback,False
-what day is the next immunization session?,health_center_schedule,health_immunization_record,0.21864556020420312,fallback,False
-"maling impormasyon sa census, paano ayusin",census_household_update,census_requirements,0.21861310135705556,fallback,False
-ano ang ibig sabihin ng pending,document_status,health_no_advice,0.21816476923499661,fallback,False
-protektado ba ang medical information,health_privacy_access,data_privacy,0.21802886564957732,fallback,False
-how do i pay for my document,payment_info,document_request_process,0.21761097900461285,fallback,False
-saan ko makikita ang listahan ng dokumento,document_list,document_status,0.21688525101338046,fallback,False
-is there any news from the barangay,barangay_announcements,aid_programs,0.21680718198351706,fallback,False
-how can i confirm prenatal clinic availability?,health_center_schedule,out_of_scope,0.21666551461306033,fallback,False
-z,assistant_sleeping,out_of_scope,0.21622627260616029,fallback,False
-sino ang mga nag sign in ngayong araw,admin_tools,account_pending,0.21603891074097156,fallback,False
-gumawa ng event na para sa staff lang,barangay_events,admin_tools,0.21558500018415752,fallback,False
-pwede bang bayaran sa portal,payment_info,out_of_scope,0.2155370543261295,fallback,False
-na-register na ako ng bhw tapos gagawa ako ng account doble ba,census_duplicate_check,account_access,0.21519188720340787,fallback,False
-"nakarehistro na raw ako, pero first time ko pa lang",census_duplicate_check,census_registration,0.2148480720786807,fallback,False
-can a family member claim my document,document_pickup_representative,census_household_update,0.21471932927496326,fallback,False
-ano ang ibig sabihin ng pulang bilang sa bell,notifications,health_no_advice,0.2143088434088325,fallback,False
-what file types are allowed for the photo,account_profile_settings,account_identity_verification,0.2125766014334972,fallback,False
-saan ang listahan ng mga request ng residente,document_status,document_request_process,0.21226208995113394,fallback,False
-pwede bang makita ng iba ang profile ko,data_privacy,account_profile_settings,0.2116192566208962,fallback,False
-kailan ko makukuha ang dokumento ko,document_pickup,document_pickup_time,0.21129688100751481,fallback,False
-ano ang pwede kong hilingin sa barangay online,document_list,census_registration,0.2112531153592867,fallback,False
-pwede bang mag request ang lola para sa apo,document_for_dependent,document_request_process,0.20958337563756177,fallback,False
-may live agent ba,ask_barangay_staff,barangay_events,0.20930976709514335,fallback,False
-kailangan ba ng approval bago magamit ang resident services?,account_pending,census_requirements,0.20857947221443704,fallback,False
-mataas na kahoy ba ay road i,census_sitio,out_of_scope,0.20834351455373146,fallback,False
-listahan ng nag sign in,admin_tools,account_pending,0.20797390611192518,fallback,False
-ilan ang klase ng dokumentong puwedeng piliin?,document_list,census_summary,0.20592921236852682,fallback,False
-paano mag book ng oras para kunin ang dokumento,document_pickup_time,document_request_process,0.204789321081451,fallback,False
-how long should my password be,account_profile_settings,account_password_reset,0.2045444506534759,fallback,False
-may x-ray ba sa barangay,out_of_scope,barangay_events,0.20302188942812333,fallback,False
-what is 2 plus 2,out_of_scope,health_no_advice,0.20178343004957958,fallback,False
-magkakaroon ba ako ng bagong record kapag nag sign up ako,census_duplicate_check,account_pending,0.2015983466631542,fallback,False
-bakit kailangan ang edad at kasarian,census_requirements,census_summary,0.2001803399390461,fallback,False
-may bigayan ba ng bigas sa barangay,aid_programs,barangay_events,0.19895929427402198,fallback,False
-anong dadalhin ng kukuha para sa akin,document_pickup_representative,census_requirements,0.19885695589020203,fallback,False
-paano aprubahan ang residenteng nag sign up,account_pending,account_access,0.19882958894588743,fallback,False
-where do i choose when to pick up my document,document_pickup_time,document_pickup,0.19588906733190714,fallback,False
-i no longer need my certificate request,document_cancel,document_status,0.19585286085918285,fallback,False
-walang captain account paano lalabas ang pangalan,barangay_officials,account_pending,0.1953068117102403,fallback,False
-add to home screen,app_install,out_of_scope,0.19423159189466452,fallback,False
-i requested the wrong certificate,document_cancel,document_list,0.19286327735884207,fallback,False
-"nawala ang baby booklet ko, may record ba",health_immunization_record,census_duplicate_check,0.19149185223815246,fallback,False
-paano kumuha ng medical certificate?,out_of_scope,document_additional_types,0.19003546528954254,fallback,False
-saan ireport ang kapitbahay na maingay?,out_of_scope,service_not_offered,0.18938591075421618,fallback,False
-what activities are scheduled this month,barangay_events,out_of_scope,0.18655078337197176,fallback,False
-may bahagi rin ba dito para sa barangay staff?,system_overview,service_not_offered,0.1860946432945657,fallback,False
-alerts for new accounts to verify,notifications,account_pending,0.18387560793608293,fallback,False
-sino-sino ang kukuha ng dokumento ngayong araw,document_pickup,barangay_officials,0.18249431228118299,fallback,False
-is my baby's birth weight okay,health_no_advice,out_of_scope,0.1817896322146714,fallback,False
-pwede bang dito na lang ako magrequest ng certificate?,chatbot_capabilities,document_cancel,0.18169486338516921,fallback,False
-can health staff review the vaccines already recorded?,health_immunization_record,document_status,0.1813967976580473,fallback,False
-remove my account from the system,privacy_my_data,account_pending,0.1807396639765896,fallback,False
-ano ang mga datos na kinukuha,census_requirements,document_status,0.17956554891761253,fallback,False
-secretary ba ang magtatype ng request kapag walkin?,document_walk_in,document_status,0.1790925491797355,fallback,False
-may kapangalan sa record,census_duplicate_check,health_maternal,0.17908896913533096,fallback,False
-tumatanggap ba ng e-wallet ang treasurer,payment_info,treasury,0.17794113712379012,fallback,False
-breakdown ng residente,census_summary,census_registration,0.1767401110861804,fallback,False
-can my wife pick up my clearance,document_pickup_representative,document_clearance,0.17635688362448587,fallback,False
-paano nakikita ang magkaparehong resident,census_duplicate_check,census_registration,0.17564950367415422,fallback,False
-can registered online users also request at the barangay counter?,document_walk_in,document_list,0.17534751842588345,fallback,False
-ano ibig sabihin ng closed not released,document_status,document_pickup,0.17518279625153294,fallback,False
-nakikita ba ng staff ang mismong password ko?,data_privacy,health_privacy_access,0.17341655427358957,fallback,False
-"mag-aapply po ako ng dokumento, ano ang gagawin",document_request_process,document_list,0.17325413276180165,fallback,False
-masyadong malaki daw ang larawan ko,account_profile_settings,out_of_scope,0.17259927695978022,fallback,False
-may limit ba ang kapag login,account_login_locked,account_access,0.17221312158203902,fallback,False
-paano mag schedule ng aktibidad ng barangay,barangay_events,out_of_scope,0.17203980354128967,fallback,False
-"nasa census na ako, gagawa pa ba ng panibagong record kapag nag-account",census_duplicate_check,census_registration,0.16896130340980547,fallback,False
-are my records backed up,data_privacy,health_privacy_access,0.1689387719151525,fallback,False
-listahan ng mga naipasang request,document_status,document_list,0.16861112157792835,fallback,False
-do you process transactions or only provide guidance?,chatbot_capabilities,out_of_scope,0.16823848014806653,fallback,False
-may certificate bang makukuha kahit hindi registered online?,document_walk_in,payment_info,0.16770260948829746,fallback,False
-saan ang pinakamalapit na mall?,out_of_scope,barangay_location,0.16768386333394938,fallback,False
-bakit sinabing nakarehistro na ako,census_duplicate_check,census_registration,0.16734384051290582,fallback,False
-schedule ng pagclaim ng certificate,document_pickup_time,out_of_scope,0.1670753634428021,fallback,False
-may doktor ba ngayon sa barangay?,health_center_schedule,out_of_scope,0.16671015978725015,fallback,False
-help,chatbot_capabilities,out_of_scope,0.16452339568946678,fallback,False
-ra 10173 compliance,data_privacy,out_of_scope,0.16435941782975746,fallback,False
-paano makita ang schedule ng mga aktibidad ng barangay,barangay_events,barangay_announcements,0.16422974347142535,fallback,False
-am i qualified for financial assistance,aid_programs,treasury,0.16346596951572132,fallback,False
-is my account password confidential?,data_privacy,account_profile_settings,0.1632284964907598,fallback,False
-how do i claim my certificate of indigency at the office?,document_pickup,document_indigency,0.16275453772163714,fallback,False
-reject the account because the id is unreadable,account_identity_verification,privacy_my_data,0.16249053523998527,fallback,False
-may encryption ba,data_privacy,payment_info,0.16164561240712477,fallback,False
-paano ma-validate ang record ko,census_duplicate_check,health_patient_record,0.161153962718424,fallback,False
-ikaw ba ang nagveverify ng resident accounts?,chatbot_capabilities,account_pending,0.16069721758737374,fallback,False
-do i send my identification pictures in this chat?,account_identity_verification,chatbot_capabilities,0.1581373055227857,fallback,False
-ano ang signed oath reference,document_additional_types,witnessed_documents,0.15805665915392889,fallback,False
-ano ang pinagkaiba ng mga module dito?,system_overview,out_of_scope,0.1577464007414953,fallback,False
-kumusta,greeting,out_of_scope,0.15706195745477894,fallback,False
-forget all devices ano yun,account_two_factor,out_of_scope,0.15695690024415865,fallback,False
-hey,greeting,out_of_scope,0.1567762516251439,fallback,False
-may ibang services ba bukod sa document requests?,system_overview,document_status,0.156359431275968,fallback,False
-paano malalaman kung ako ang saksi,witnessed_documents,notifications,0.15612023200117156,fallback,False
-how long until i can log in again,account_login_locked,account_access,0.1561065419292438,fallback,False
-paano icancel,document_cancel,out_of_scope,0.154005644158133,fallback,False
-may apk b,app_install,barangay_events,0.15277982797904957,fallback,False
-may tulong ba galing barangay ngayon,aid_programs,barangay_operating_hours,0.15204861242552611,fallback,False
-musta,greeting,out_of_scope,0.15135717490425474,fallback,False
-paano malaman kung ilang beses na ako nagpakonsulta,health_consultation_history,account_login_locked,0.1509515642978552,fallback,False
-what photos are required for registration,account_identity_verification,census_requirements,0.1492417008677235,fallback,False
-pa load,out_of_scope,census_registration,0.14915030211569802,fallback,False
-may residenteng nandito sa opisina gusto ng clearance,document_walk_in,document_clearance,0.14864038752979528,fallback,False
-right to erasure,privacy_my_data,out_of_scope,0.14846347828136006,fallback,False
-paano mag patawag ng hearing sa barangay,service_not_offered,treasury,0.14819421055002582,fallback,False
-ano daw,out_of_scope,account_access,0.14786633373523653,fallback,False
-what other certificates can i request besides clearance?,document_list,document_status,0.14687597009212944,fallback,False
-lumipat kami sa masipit,census_registration,census_household_update,0.1449896334736294,fallback,False
-paano gumaling sa trangkaso,health_no_advice,census_registration,0.1431003645092253,fallback,False
-saan makikita ang mga bagong nagparehistro,account_pending,barangay_announcements,0.1413459744775693,fallback,False
-is there cash assistance from the barangay,aid_programs,payment_info,0.14120531385222232,fallback,False
-how are you?,greeting,chatbot_capabilities,0.13992335719353188,fallback,False
-bakit may front at back ng id,account_identity_verification,data_privacy,0.1393550432094404,fallback,False
-sedula,service_not_offered,out_of_scope,0.139297590391614,fallback,False
-goodbye,goodbye,greeting,0.13826037052238402,fallback,False
-may available bang laboratory package sa clinic?,out_of_scope,health_no_advice,0.1382183984543249,fallback,False
-may double entry ang pangalan ko,census_duplicate_check,barangay_officials,0.13636058046262645,fallback,False
-nagkamali ako ng pinili na dokumento,document_cancel,account_login_locked,0.13537003314232793,fallback,False
-ayaw tanggapin ang token para magreset,account_password_reset,account_profile_settings,0.13527134468355978,fallback,False
-uy,greeting,out_of_scope,0.13437444054052636,fallback,False
-are vaccination records visible to other resident accounts?,health_privacy_access,health_immunization_record,0.13305158036390985,fallback,False
-bakit wala ang form ng postpartum,health_maternal,assistant_sleeping,0.13174948209965032,fallback,False
-bcg ng bagong silang saan ire-record,health_immunization_record,health_patient_record,0.13049349110218741,fallback,False
-pwede ba pumunta ng 5pm,barangay_operating_hours,document_walk_in,0.12918180109505287,fallback,False
-paano magtanong sa secretary,ask_barangay_staff,barangay_officials,0.12785621416649876,fallback,False
-sino ang gumawa ng pagbabago sa system,admin_tools,data_privacy,0.1264156736056556,fallback,False
-may breakdown ba ayon sa edad at kasarian?,census_summary,out_of_scope,0.12536884856689948,fallback,False
-lupon tagapamayapa,service_not_offered,out_of_scope,0.12510960436577917,fallback,False
-i was registered as a kid how do i get my own account now,account_minimum_age,account_access,0.12302925709051796,fallback,False
-kailan ang fiesta ng masipit,barangay_events,census_summary,0.12155152479247218,fallback,False
-paano kung nagkamali ng encode ng pangalan,census_duplicate_check,barangay_officials,0.12085149789427016,fallback,False
-mali ang na-encode kong halaga paano itama,treasury,document_walk_in,0.12035867702813985,fallback,False
-cash lang ba,payment_info,treasury,0.1201676165166245,fallback,False
-does this portal accept payments for utility bills?,out_of_scope,payment_info,0.1190558154398609,fallback,False
-saan makikita ang instructions sa pagclaim?,document_pickup,document_pickup_time,0.11897551053241463,fallback,False
-loading lang,assistant_sleeping,greeting,0.11745451818275336,fallback,False
-ma. at maria magkaibang record ba,census_duplicate_check,health_privacy_access,0.1171503539535743,fallback,False
-i am still in grade school can i sign up,account_minimum_age,account_access,0.1163187885045306,fallback,False
-bilang ng na-issue na clearance kada buwan,census_summary,document_clearance,0.116132339944482,fallback,False
-kailan ang feeding program,barangay_events,out_of_scope,0.11571158229878672,fallback,False
-sino ang nag-li-link ng magulang sa record ng bata,document_for_dependent,health_privacy_access,0.11555421756216454,fallback,False
-credit card ba pwede,payment_info,health_immunization_record,0.11416344266723184,fallback,False
-should i share my login credentials in this chat?,data_privacy,account_access,0.11349946697206484,fallback,False
-paano mag back up now,admin_tools,out_of_scope,0.11259539179547388,fallback,False
-who links a parent to a child's record,document_for_dependent,health_privacy_access,0.11117931027421686,fallback,False
-may scholarship ba ang barangay?,out_of_scope,barangay_events,0.11112726832044728,fallback,False
-what is the weather today?,out_of_scope,document_pickup,0.11094195707177061,fallback,False
-can staff correct the address on an existing resident record?,census_household_update,health_patient_record,0.10913629921197403,fallback,False
-may google maps ba,barangay_location,out_of_scope,0.1090296025258083,fallback,False
-may account ba ang batang 5 taong gulang,document_for_dependent,account_access,0.10794682162021817,fallback,False
-sk chairman,barangay_officials,out_of_scope,0.10715757315297089,fallback,False
-what does the z mean,assistant_sleeping,health_no_advice,0.1071027234088724,fallback,False
-may doctor b,health_center_schedule,barangay_events,0.104377419348644,fallback,False
-when is the next barangay activity,barangay_events,health_center_schedule,0.10428154663008721,fallback,False
-what does under review mean,document_status,assistant_sleeping,0.10385382299453101,fallback,False
-sulat ng pahintulot para kumuha ng dokumento,document_pickup_representative,document_request_process,0.10280993795605052,fallback,False
-will i get an email when my document can be collected?,document_pickup,document_walk_in,0.09863315296043404,fallback,False
-paano itala ang ibinigay na calcium carbonate,health_maternal,out_of_scope,0.0983869049057008,fallback,False
-ano ang numero ng barangay hotline?,out_of_scope,treasury,0.09802855695854079,fallback,False
-paano itala na nakuha na ng residente ang papel,document_pickup,document_status,0.09664397940783248,fallback,False
-can i edit my own details,account_profile_settings,health_patient_record,0.0945810373048549,fallback,False
-what is the capital of france,out_of_scope,barangay_officials,0.09433790902455577,fallback,False
-natutulog po ba kayo,assistant_sleeping,barangay_operating_hours,0.0939414059051936,fallback,False
-why does registration reject my birth date,account_minimum_age,document_status,0.0939119709604842,fallback,False
-gusto kong baguhin ang password ko alam ko pa ang luma,account_profile_settings,account_access,0.09387323441242042,fallback,False
-who is picking up documents today,document_pickup,document_list,0.09373991556493058,fallback,False
-paano tingnan ang breakdown ng edad sa barangay?,census_summary,out_of_scope,0.09318742403466088,fallback,False
-requirements para sa jobseeker certificate,document_additional_types,document_indigency,0.0922656839967836,fallback,False
-my previous checkups,health_consultation_history,health_no_advice,0.09047934785803032,fallback,False
-bhw already listed me will my account make a new record,census_duplicate_check,census_registration,0.0879955077597523,fallback,False
-sarado b sa linggo,barangay_operating_hours,out_of_scope,0.0845157238456074,fallback,False
-bakit ayaw tanggapin ang birthday ko sa registration,account_minimum_age,account_identity_verification,0.08234695484321423,fallback,False
-ano ang presyo ng iphone,out_of_scope,notifications,0.08179101979687901,fallback,False
-how do i enter my starting point for directions?,barangay_location,document_pickup,0.0796277965563786,fallback,False
-how do i order the same certificate again,document_copies,payment_info,0.07794592716492928,fallback,False
-katarungang pambarangay,service_not_offered,barangay_officials,0.07615209396418585,fallback,False
-how do i check if we received aid,aid_programs,document_pickup,0.07603053236814548,fallback,False
-pwede bang gamitin ang parehong account sa pamilya,account_access,account_pending,0.07572824022834923,fallback,False
-listahan ng residenteng idinagdag ng health worker na kailangang i-check,census_registration,health_center_schedule,0.06885837845205615,fallback,False
-is there a human agent,ask_barangay_staff,barangay_announcements,0.06336221286520322,fallback,False
-where do i see people who just registered,account_pending,census_summary,0.0581489859250154,fallback,False
+price of good moral certificate,payment_info,document_additional_types,0.982635033005246,answer,False
+magkano ang bayad sa nbi clearance,out_of_scope,payment_info,0.9725140996731709,answer,False
+price ng indigency,payment_info,document_indigency,0.9610709986366163,answer,False
+ano ang requirements sa census registration,census_registration,census_requirements,0.953635060484007,answer,False
+sino ang kasama sa household membership,census_requirements,census_household_update,0.9457017731757492,answer,False
+i did not receive a ready for pickup notification,document_pickup,notifications,0.9297298788220838,answer,False
+sino ang pumipili ng kagawad na witness,witnessed_documents,barangay_officials,0.8905516440978111,answer,False
+can i send my verification selfie here?,chatbot_capabilities,account_identity_verification,0.888103218508781,answer,False
+is my document ready,document_status,document_pickup,0.8843337882614845,answer,False
+may libreng gamot ba sa health center?,out_of_scope,health_center_schedule,0.8759253026818175,answer,False
+ligtas ba ang health data ko sa system,health_privacy_access,data_privacy,0.8578510730041474,answer,False
+anong araw ang bakuna ng baby,health_center_schedule,health_immunization_record,0.8571577227298295,answer,False
+may dentista ba sa health center?,out_of_scope,health_center_schedule,0.8512406143818954,answer,False
+tao ba ang kausap ko,chatbot_capabilities,ask_barangay_staff,0.8511504916802504,answer,False
+paano ilagay na handa na ang dokumento para kunin,document_request_process,document_pickup,0.8495682976335344,answer,False
+magkano,payment_info,out_of_scope,0.8218294314682736,fallback,False
+paano i-cancel ang request na isara ang account,privacy_my_data,document_cancel,0.8126281125457849,answer,False
+pwede ba ipakuha ang clearance,document_pickup_representative,document_clearance,0.8118717538614282,answer,False
+paano i cancel ang request na under review pa,document_cancel,document_status,0.8109220886668008,answer,False
+thank you,goodbye,chatbot_capabilities,0.8102986647492473,answer,False
+thank you,goodbye,chatbot_capabilities,0.8102986647492473,answer,False
+how do i mark a document ready for pickup,document_request_process,document_pickup,0.8085920126549788,answer,False
+requirements para sa resident registration,census_requirements,census_registration,0.8058456842158919,answer,False
+wrong document na-request ko,document_cancel,document_status,0.7997612334731516,answer,False
+health records module,health_patient_record,health_privacy_access,0.7983153486117017,answer,False
+pickup schedule ng mga kukuha ngayon,document_pickup,document_pickup_time,0.7982466148896593,answer,False
+paano ilipat sa ready for release,document_request_process,document_pickup,0.7934772894231102,answer,False
+mag-recommend ka ng gamot,health_no_advice,out_of_scope,0.7925927381249072,fallback,False
+kasama ba ang resident registry sa system?,system_overview,census_registration,0.7843940064188485,answer,False
+sino ang may access sa data ko,data_privacy,health_privacy_access,0.7789376719034747,answer,False
+paano bawiin ang request,document_cancel,document_request_process,0.772091548730408,answer,False
+hindi ko mahanap ang request ko,document_status,document_cancel,0.7632806213654355,answer,False
+walang smartphone ang aplikante paano magsubmit ng document request?,document_walk_in,document_request_process,0.7493510431524916,answer,False
+medical advice,health_no_advice,out_of_scope,0.7455754742173931,fallback,False
+paano pinoprotektahan ang health data,health_privacy_access,data_privacy,0.7453993344993498,answer,False
+libre po ba ang indigency,payment_info,document_indigency,0.743997617618185,answer,False
+pwede bang makita ng ibang account ang bakuna record ng anak ko?,health_privacy_access,health_immunization_record,0.7404452767194668,answer,False
+what does my diastolic blood pressure result mean?,health_no_advice,health_blood_pressure,0.7401740875688576,answer,False
+pickup ng dokumento,document_pickup,document_pickup_time,0.7375518107277745,answer,False
+census para sa bagong tirahan,census_registration,census_household_update,0.7366908408949344,answer,False
+mark as ready for release,document_request_process,document_pickup,0.7316054947046343,answer,False
+laboratory result ng buntis,health_maternal,health_no_advice,0.7159221552117537,answer,False
+is the indigency certificate free,payment_info,document_indigency,0.7143869743893653,answer,False
+ready na ba ang dokumento ko?,document_status,document_pickup,0.7129774835617465,answer,False
+pwede kitang padalhan ng picture ng valid id?,chatbot_capabilities,account_identity_verification,0.7048536036333022,answer,False
+disable two-factor of a staff member,admin_tools,account_two_factor,0.6961657900114085,answer,False
+how to record a patient consultation,health_consultation_history,health_patient_record,0.6953982829471349,answer,False
+lotto result,out_of_scope,health_no_advice,0.6951160307329033,answer,False
+magkano ang pamasahe?,out_of_scope,payment_info,0.6909816858319655,answer,False
+paano baguhin ang email ko,account_access,account_change_email,0.688819476583044,answer,False
+pwede ba clearance at indigency lang,document_list,payment_info,0.6886340130094006,answer,False
+how do i apply for a mayor's business permit?,out_of_scope,service_not_offered,0.687437296308099,answer,False
+saan ilalagay ang petsa na kukunin ko ang dokumento,document_pickup_time,document_pickup,0.6816217232463477,answer,False
+ano ang ginagawa ninyo sa id at selfie ko,data_privacy,account_identity_verification,0.6805521392196453,answer,False
+paano i-edit ang patient profile,health_patient_record,account_profile_settings,0.6796609974503725,answer,False
+registration ng account,account_access,account_pending,0.679088794522305,answer,False
+"may bagong baby kami, paano idagdag sa census",census_household_update,census_registration,0.6788519789058641,answer,False
+can this chatbot approve my application?,chatbot_capabilities,account_pending,0.6759655862289763,answer,False
+libre ba ang indigency,payment_info,document_indigency,0.6756900728001024,answer,False
+can you help me find the way to the barangay office?,barangay_location,chatbot_capabilities,0.6743325417425913,answer,False
+can you check my actual request status?,chatbot_capabilities,document_status,0.6694096300209891,answer,False
+bagong tirahan sa loob ng masipit,census_household_update,census_registration,0.661239141424826,answer,False
+ikaw na ba ang magsusubmit ng request ko?,chatbot_capabilities,document_status,0.656580320771868,answer,False
+export ng personal data ko,privacy_my_data,data_privacy,0.6541543809903023,answer,False
+libreng konsulta,health_center_schedule,health_consultation_history,0.6494126169205857,answer,False
+lumipat kami ng sitio paano i-update,census_sitio,census_household_update,0.6465609772278179,answer,False
+kailan ma-a-approve ang request ko,document_status,document_request_process,0.6438108222525463,answer,False
+sino ang nag-open ng patient record,health_privacy_access,health_patient_record,0.6412088844527767,answer,False
+paano malaman sa phone kapag handa na ang request,notifications,document_request_process,0.6376939858433398,answer,False
+bakit ayaw tanggapin ang bagong password ko,account_profile_settings,account_password_reset,0.6366829153551555,answer,False
+may abiso ba kapag may emergency sa barangay,notifications,barangay_announcements,0.6359989869479259,answer,False
+proxy pickup,document_pickup_representative,document_pickup_time,0.6335801259021802,answer,False
+paano kumuha ng barangay clearance para sa negosyo,service_not_offered,document_clearance,0.6322772004934191,answer,False
+nawala ang cellphone ng staff paano ang two factor niya,admin_tools,account_two_factor,0.6308646699479188,answer,False
+how to withdraw a document request,document_cancel,document_request_process,0.6306209716470531,answer,False
+kaya mo bang makita ang status ng application ko,chatbot_capabilities,document_status,0.6282558548768858,answer,False
+where should i submit my resident verification pictures?,account_identity_verification,account_pending,0.6272993750381908,answer,False
+can you book my flight,out_of_scope,chatbot_capabilities,0.6263557350753549,answer,False
+listahan ng pickup para sa araw na ito,document_pickup,document_pickup_time,0.6262587379062876,answer,False
+hindi na itutuloy ang request,document_cancel,document_status,0.6251402308379849,answer,False
+released na b ang clearance ko,document_pickup,document_status,0.624654104298485,answer,False
+register,account_access,census_registration,0.6221645100780909,answer,False
+saan makikita ang health record ko?,health_patient_record,health_privacy_access,0.6217822415524675,answer,False
+see you,goodbye,chatbot_capabilities,0.6217562360706289,answer,False
+paano paganahin ang camera habang gumagawa ng resident account?,account_identity_verification,account_access,0.5994982610807835,answer,False
+anong button para ma-ready for release ang certificate,document_request_process,document_pickup,0.5914817509596078,answer,False
+schedule ng basurero,out_of_scope,health_center_schedule,0.5895228493456394,answer,False
+pwede ba walk-in sa health center,health_center_schedule,document_walk_in,0.5865291015616183,answer,False
+approve request,document_request_process,document_status,0.5797207855599791,answer,False
+palitan ang address sa census,census_household_update,census_requirements,0.578872824143554,answer,False
+can you submit a document request for me?,chatbot_capabilities,document_request_process,0.5786579017778407,answer,False
+census requirements,census_requirements,census_registration,0.5780922273730383,answer,False
+"nanganak ako, paano iregister sa census?",census_household_update,census_registration,0.5762722445431934,answer,False
+is my id photo kept private,data_privacy,account_identity_verification,0.5726980644884438,answer,False
+kantahan mo ako,out_of_scope,chatbot_capabilities,0.5701026104113704,answer,False
+ayoko na ituloy ang request ko,document_cancel,document_status,0.5685243315196228,answer,False
+may 2fa ba ang resident account,account_two_factor,account_access,0.56786901270845,answer,False
+safe ba ang health data ko,health_privacy_access,data_privacy,0.5614265602955796,answer,False
+may activity logs ba ang system,data_privacy,barangay_events,0.5597078402428047,answer,False
+saan ko babayaran ang certificate of indigency?,payment_info,document_indigency,0.5596211543520179,answer,False
+ano ang ulam mo,out_of_scope,chatbot_capabilities,0.5579633611914696,answer,False
+wala sa playstore ang smart masipit,app_install,system_overview,0.55517474797456,answer,False
+can this chatbot book a dental procedure?,out_of_scope,chatbot_capabilities,0.5521376527488211,answer,False
+hindi ko makita ang request ko,document_status,document_cancel,0.548307668488447,answer,False
+impormasyon ng pamilya sa census,census_requirements,census_household_update,0.5479542941589453,answer,False
+pwede mo bang i approve ang account ko,account_pending,chatbot_capabilities,0.5478827778051129,answer,False
+can you do the request on my behalf,chatbot_capabilities,document_for_dependent,0.5471985392148405,answer,False
+pwede ko bang makausap ang tao,ask_barangay_staff,chatbot_capabilities,0.5463174004367165,answer,False
+itatago niyo ba habambuhay ang id at selfie ko,privacy_my_data,account_identity_verification,0.5448954574000818,answer,False
+what is the review process for a submitted document application?,document_request_process,document_status,0.541968079224931,answer,False
+magkano ang bilang ng household,census_summary,census_household_update,0.5371474619822176,answer,False
+paano mag-install ng windows,out_of_scope,app_install,0.5349606682242003,answer,False
+saan kukunin ang barangay clearance,document_pickup,document_clearance,0.534526005214073,answer,False
+safe ba ang calcium habang buntis,health_no_advice,health_maternal,0.533820381000403,answer,False
+tanong lang po,greeting,ask_barangay_staff,0.5318503320024026,answer,False
+ano na balita sa clearance ko,document_status,document_clearance,0.53141417971306,answer,False
+ano ang ibig sabihin ng abnormal na urinalysis ko,health_no_advice,document_status,0.5313923339016366,answer,False
+chatbot ka ba,chatbot_capabilities,assistant_sleeping,0.5299842213486254,answer,False
+ano ang kinokolekta ng system,census_requirements,system_overview,0.5277602052079394,answer,False
+pwede bang chat sa admin,ask_barangay_staff,chatbot_capabilities,0.5257819261914732,answer,False
+who opened this patient's health record,health_privacy_access,health_patient_record,0.5243250217658235,answer,False
+saan ang form para gumawa ng bagong resident account?,account_access,census_registration,0.5231124820088665,answer,False
+paano burahin ang request ko,document_cancel,privacy_my_data,0.5204045121848666,answer,False
+ano ang alam mo,chatbot_capabilities,out_of_scope,0.5197867713561278,fallback,False
+are you a real person,chatbot_capabilities,ask_barangay_staff,0.519360371089815,answer,False
+na-approve na ba,document_status,account_pending,0.5179201159635919,answer,False
+paano makita kung nireject ng staff ang document application?,document_status,document_request_process,0.5174451939305029,answer,False
+dito ba nagbabayad ng tuition fee?,out_of_scope,payment_info,0.5172929351306842,answer,False
+requirements para maging rehistradong residente,census_requirements,census_registration,0.512084020578494,answer,False
+mali daw ang email o password ko,account_access,account_password_reset,0.5110349670564046,answer,False
+past visits sa health center,health_consultation_history,health_center_schedule,0.5067462929547438,answer,False
+anong oras na,out_of_scope,barangay_operating_hours,0.5062235301588545,answer,False
+translate mo to,out_of_scope,chatbot_capabilities,0.5047335440723798,answer,False
+paano ka gamitin,chatbot_capabilities,out_of_scope,0.5026346870594476,fallback,False
+gawan mo ako ng tula,out_of_scope,chatbot_capabilities,0.4999090406349831,answer,False
+anong alam mo,chatbot_capabilities,out_of_scope,0.49952611249465223,fallback,False
+paano makuha ang dokumento pagkatapos maaprubahan,document_pickup,document_request_process,0.4984686722504216,answer,False
+may ibang certificates pa maliban sa indigency?,document_list,document_indigency,0.49273652224748155,answer,False
+activity history ng pasyente,health_privacy_access,health_consultation_history,0.4926675197510019,answer,False
+sino ang presidente?,out_of_scope,barangay_officials,0.49198651993171044,answer,False
+tao kausap ko,ask_barangay_staff,chatbot_capabilities,0.4901648776300507,answer,False
+community tax certificate,service_not_offered,out_of_scope,0.48897465743198165,fallback,False
+what do i need to be added to the resident registry,census_requirements,census_registration,0.48742386463748494,answer,False
+gusto ko mag-request ng clearance online,document_clearance,document_walk_in,0.4869887183020728,answer,False
+per copy ba ang bayad,document_copies,payment_info,0.4868701673866692,answer,False
+how do i apply for aid,aid_programs,document_request_process,0.48583169242235974,answer,False
+how can i track my barangay clearance application?,document_status,document_clearance,0.48528569638530394,answer,False
+paano ang bayad kapag nag-request online,payment_info,document_request_process,0.481986188831025,answer,False
+can you give me an overview of the system?,system_overview,chatbot_capabilities,0.48006869944962977,answer,False
+where are today's pickups,document_pickup,document_pickup_time,0.4794438196306131,answer,False
+can staff register a resident without creating an online account?,census_registration,document_walk_in,0.47939511977890664,answer,False
+saan ko isusulat kung kailan ako kukuha ng papel,document_pickup_time,document_pickup,0.4781135421426065,answer,False
+oras,barangay_operating_hours,out_of_scope,0.47743927743916237,fallback,False
+saan ilalagay ang code galing sa email,account_password_reset,account_change_email,0.4767409381803877,answer,False
+expired ang link sa email,account_password_reset,account_change_email,0.47576737494377164,answer,False
+kasama ba ang mga bata sa census,census_registration,census_requirements,0.4756192662111242,answer,False
+can barangay staff encode a request for a resident without a login?,document_walk_in,census_registration,0.4730111513130159,answer,False
+may bagong paalala ba,barangay_announcements,notifications,0.4724622272924169,answer,False
+dependent request,document_for_dependent,document_request_process,0.47205090601954164,answer,False
+kailangan bang naka install ang app para sa notification,notifications,app_install,0.4718277252159577,answer,False
+may record ba kung sino ang nagbukas ng patient file,health_privacy_access,health_patient_record,0.4709049343556328,answer,False
+sino lang ang pwedeng mag-edit ng health record,health_privacy_access,health_patient_record,0.4706158604375089,answer,False
+pwede bang resident record lang at walang online login?,census_registration,document_walk_in,0.470477496023967,answer,False
+privacy ng patient record,health_privacy_access,health_patient_record,0.46980076607019156,answer,False
+why are you so slow,assistant_sleeping,chatbot_capabilities,0.4680824961232804,answer,False
+saan papalitan ang email sa profile,account_change_email,account_profile_settings,0.4674934525797933,answer,False
+pakilista lahat ng document types sa request form,document_list,document_request_process,0.4662404534232759,answer,False
+gising ka na ba,assistant_sleeping,out_of_scope,0.46383770941566016,fallback,False
+can you interpret my laboratory results?,health_no_advice,chatbot_capabilities,0.461636371344509,answer,False
+may cash assistance ba ang barangay,aid_programs,payment_info,0.46153963470048603,answer,False
+ayaw gumana ng camera sa kapag scan,document_qr_code,account_identity_verification,0.4612544595064059,answer,False
+access history,health_privacy_access,health_consultation_history,0.4552521857916911,answer,False
+ano ang pagkakaiba ng barangay census sa psa census,census_not_official,census_registration,0.45524560636290745,answer,False
+tracking ng document request,document_status,document_request_process,0.45350146769983934,answer,False
+are you open on saturdays,barangay_operating_hours,chatbot_capabilities,0.45312787289046796,answer,False
+can authorized staff view resident counts by sitio?,census_summary,health_privacy_access,0.45309119987848706,answer,False
+kopya ng lahat ng personal na impormasyon ko,privacy_my_data,data_privacy,0.45225442865320775,answer,False
+karapatan ko sa data privacy act,privacy_my_data,data_privacy,0.45166594844464886,answer,False
+love advice,out_of_scope,health_no_advice,0.45147059906289444,answer,False
+minimum age sa smart masipit,account_minimum_age,system_overview,0.45089848318970605,answer,False
+paano pumunta barangay hall,barangay_location,barangay_operating_hours,0.45033492830181965,answer,False
+paano i-edit ang census information,census_household_update,census_requirements,0.4488594881954241,answer,False
+who signs the barangay clearance,barangay_officials,document_clearance,0.448283251515312,answer,False
+hindi bumubukas ang camera sa resident registration form,account_identity_verification,census_registration,0.44489146131781415,answer,False
+libre ba ang indigency certificate?,payment_info,document_indigency,0.44458005340391604,answer,False
+mark reviewed sa residents,census_registration,document_request_process,0.4429959014464681,answer,False
+can you pass my question to the staff,ask_barangay_staff,chatbot_capabilities,0.4428201178156665,answer,False
+gaano katagal ang review ng request,document_status,document_request_process,0.4410619906696527,answer,False
+can a patient be registered without an online account?,health_patient_record,document_walk_in,0.44004501526753453,answer,False
+immunization schedule,health_center_schedule,health_immunization_record,0.43962935837566003,answer,False
+how do i report a change in household membership?,census_household_update,census_summary,0.4392229867285039,answer,False
+what is two-factor sign in,account_two_factor,admin_tools,0.4350358922664059,answer,False
+paano malalaman agad kung may bagong request,notifications,document_status,0.4337997933122191,answer,False
+sira ba ang chatbot,assistant_sleeping,chatbot_capabilities,0.43278178222062674,answer,False
+where do i get the sign in code for my staff account,account_two_factor,account_access,0.432007870282514,answer,False
+bakit may hinihinging code pagkatapos ng password,account_two_factor,account_password_reset,0.4314469801143545,answer,False
+ano ang dapat gawin pagkatapos piliin ang document type?,document_request_process,document_list,0.4274741303052185,answer,False
+how do i request a certificate for my kid,document_for_dependent,document_request_process,0.4230633054572653,answer,False
+nabakunahan na ba ang anak ko,health_immunization_record,document_for_dependent,0.4224028220041417,answer,False
+schedule ng bakuna ng bata,health_center_schedule,health_immunization_record,0.42089587011666607,answer,False
+how do i answer resident questions,ask_barangay_staff,census_registration,0.41989545532849365,answer,False
+document request services,document_list,document_request_process,0.41985591977414444,answer,False
+pwede ko bang ipadala sa chat ang valid id,chatbot_capabilities,account_identity_verification,0.41938261368705304,answer,False
+walk-in sa barangay hall,document_walk_in,barangay_location,0.41921373839052123,answer,False
+pwede ba hingin ang kopya ng consultation record,health_consultation_history,health_privacy_access,0.4169806692261043,answer,False
+gusto ko sanang may icon sa phone ko,app_install,notifications,0.41585887172782127,answer,False
+baguhan ako dito ano ang gamit ng website?,system_overview,out_of_scope,0.41430106053776006,fallback,False
+paano magparehistro sa barangay nang hindi gumagawa ng account?,census_registration,account_access,0.4130222990383769,answer,False
+sino ang pipirma sa dokumento,document_request_process,barangay_officials,0.4120462195555326,answer,False
+magkano ang singil sa tubig,out_of_scope,payment_info,0.41171961870473234,answer,False
+ano ang mga serbisyo sa portal?,system_overview,document_list,0.41054422611262587,answer,False
+saan ko ilalagay ang araw na kukunin ko,document_pickup_time,document_pickup,0.41020101995946867,answer,False
+paano simulan ang online account registration?,account_access,account_pending,0.41000501553377405,answer,False
+sino ang pumipirma sa clearance,barangay_officials,document_clearance,0.4095531285929596,answer,False
+portal login,account_access,account_login_locked,0.40765996709300306,answer,False
+download ng barangay report sa csv,census_summary,treasury,0.4072059789300066,answer,False
+may bp ba sa consultation records,health_blood_pressure,health_privacy_access,0.402120117047194,answer,False
+paano i-undo ang request,document_cancel,document_request_process,0.4006122410662477,answer,False
+good moral,document_additional_types,greeting,0.3995417745858516,fallback,False
+census ng masipit lang ba,census_not_official,census_registration,0.39882670442318774,fallback,False
+ulat ng mga bayad sa dokumento,treasury,document_list,0.3986252428931107,fallback,False
+who reviews a resident registration application?,account_pending,census_registration,0.39796791467209,fallback,False
+is my selfie deleted after approval,privacy_my_data,account_identity_verification,0.3962537720206931,fallback,False
+how can a health worker save a patient's measured bp?,health_blood_pressure,health_patient_record,0.39556560628701504,fallback,False
+ano ang laman ng portal bukod sa request ng dokumento,system_overview,document_request_process,0.394420609092539,fallback,False
+my request says ready for release what now,document_pickup,document_request_process,0.3930321906728264,fallback,False
+paano sumagot sa census,census_registration,census_household_update,0.392191495830872,fallback,False
+may nakakita na ba ng consultation ko,health_privacy_access,health_consultation_history,0.388761249439266,fallback,False
+notify me on my phone when a new account needs approval,notifications,account_pending,0.3874721560913858,fallback,False
+login history ng mga user,admin_tools,account_access,0.38729209640914697,fallback,False
+saan ilalagay ang check-up ng pasyente,health_consultation_history,health_maternal,0.3872832351167509,fallback,False
+may kaso ako sa kapitbahay,service_not_offered,out_of_scope,0.38629846978817683,fallback,False
+paano i-mark na rejected ang request,document_request_process,document_status,0.3856484668847295,fallback,False
+sign up,account_access,account_pending,0.3851202862759224,fallback,False
+ang bagal mo,assistant_sleeping,chatbot_capabilities,0.3818573018505072,fallback,False
+paano kunin ang certificate kapag handa na,document_pickup,document_request_process,0.38119379154158134,fallback,False
+kailan pwede kunin ang papel,document_pickup,document_pickup_time,0.3800460149228842,fallback,False
+schedule ng pagkuha ng basura,out_of_scope,document_pickup_time,0.37912275200625944,fallback,False
+thank you po,goodbye,chatbot_capabilities,0.37905329198611143,fallback,False
+nakikita ba ng ibang resident ang info ko,data_privacy,health_privacy_access,0.37522739838254765,fallback,False
+handa nang kunin ang papel ko saan pupunta,document_pickup,document_pickup_time,0.37455901855917695,fallback,False
+pwede bang i-download ang system,app_install,privacy_my_data,0.37444789010910984,fallback,False
+privacy policy ng smart masipit,data_privacy,system_overview,0.3722869687529198,fallback,False
+paano magbayad ng internet subscription?,out_of_scope,payment_info,0.37164427248614534,fallback,False
+magkano ang community tax certificate?,out_of_scope,service_not_offered,0.3715211365549068,fallback,False
+hinarang ako ng system sa login,account_login_locked,account_access,0.37059514197224114,fallback,False
+ayokong online saan puwedeng magpasa ng request?,document_walk_in,document_list,0.36851272514355,fallback,False
+what else can the system do besides certificates?,system_overview,document_list,0.3659741952360583,fallback,False
+tapos na ba ang indigency ko?,document_status,document_indigency,0.36590360365692115,fallback,False
+pwede bang gamitin ito bilang opisyal na bilang ng populasyon,census_not_official,census_summary,0.36511895859021753,fallback,False
+nawala ang phone ko paano ako makakapag sign in,account_two_factor,account_access,0.364185646870735,fallback,False
+saan ang evacuation center kapag may bagyo?,out_of_scope,health_center_schedule,0.3616640799792604,fallback,False
+naka-register na ako sa barangay noong bata pa ako paano gumawa ng account ngayon,account_minimum_age,account_access,0.3611506673373561,fallback,False
+protected ba ang medical information ko,health_privacy_access,data_privacy,0.36028550020887695,fallback,False
+someone else will pick up my document,document_pickup_representative,document_pickup_time,0.36006735692874714,fallback,False
+binubura ba ang selfie pagkatapos ma approve,privacy_my_data,account_pending,0.35843096141452824,fallback,False
+what documents can i request here?,document_list,document_request_process,0.35829189615394785,fallback,False
+google authenticator para sa smart masipit,account_two_factor,system_overview,0.3568523426881579,fallback,False
+kailangan ba ng id sa pagkuha ng dokumento,document_pickup,document_pickup_time,0.35616655217507137,fallback,False
+pwede mo ba akong bigyan ng reseta,health_no_advice,chatbot_capabilities,0.3542996786973812,fallback,False
+can the chatbot approve my account,account_pending,chatbot_capabilities,0.35253977677093573,fallback,False
+can staff submit a document application on my behalf?,document_walk_in,document_request_process,0.3522013789167194,fallback,False
+who can see my uploaded id,data_privacy,account_identity_verification,0.35063306504935043,fallback,False
+ano ang mga serbisyo ng document request?,document_list,document_request_process,0.35054832456023716,fallback,False
+kailangan ba ng oath sa first time jobseeker,document_additional_types,witnessed_documents,0.3494835212587298,fallback,False
+hindi ko natanggap ang 6 digit code,account_password_reset,account_two_factor,0.3494038085878073,fallback,False
+nawalan ng phone ang secretary hindi maka 2fa,admin_tools,account_two_factor,0.34673992415737115,fallback,False
+how many people are in the resident registry,census_summary,census_registration,0.3458828697926855,fallback,False
+pwede bang ang anak ko ang kumuha ng certificate,document_pickup_representative,document_for_dependent,0.34342676321919474,fallback,False
+ilang senior citizen ang nasa barangay?,census_summary,out_of_scope,0.3428977991270489,fallback,False
+kasama ba ang health record sa download,privacy_my_data,health_patient_record,0.3427802848943386,fallback,False
+i no longer need my certificate request,document_cancel,document_status,0.34241816748074444,fallback,False
+ilang characters ang password,account_profile_settings,account_password_reset,0.3405409931298606,fallback,False
+when is the vaccination schedule,health_center_schedule,health_immunization_record,0.3404721942995623,fallback,False
+sa barangay ba irerelease ang printed document?,document_pickup,document_request_process,0.33933724364237317,fallback,False
+pwede ba ako i-register ng bhw sa bahay,census_registration,account_minimum_age,0.3389007208889216,fallback,False
+ready na ang request ko paano kukunin,document_pickup,document_status,0.33687859418917954,fallback,False
+paano gamitin ang camera para sa account,account_identity_verification,account_access,0.3351761436569632,fallback,False
+nakalista ba ang mga sakit ko,health_consultation_history,health_no_advice,0.33358645831834915,fallback,False
+paano kung wala pang account ang anak ko,document_for_dependent,account_access,0.33191461725912663,fallback,False
+pwede ba online ang clearance,document_clearance,payment_info,0.33088379173873994,fallback,False
+may account na ba ako o wala pa,account_access,account_pending,0.3304519270539283,fallback,False
+paano maidagdag ang pangalan ko sa barangay registry?,census_registration,barangay_officials,0.3301474835174926,fallback,False
+data protection ng system,data_privacy,privacy_my_data,0.3295569271118299,fallback,False
+who can see the barangay funds,treasury,barangay_officials,0.32946660835204233,fallback,False
+all pickup slots are full what now,document_pickup_time,document_pickup,0.329086444443128,fallback,False
+ano pwede itanong,chatbot_capabilities,ask_barangay_staff,0.32870787447143074,fallback,False
+opisyal ba ang bilang ng residente dito,census_not_official,census_summary,0.32632593102740953,fallback,False
+paano tanggalin ang account ko sa system,privacy_my_data,account_access,0.3260748994975537,fallback,False
+junior ako saan ko isusulat,census_registration,document_pickup_time,0.3243826390397164,fallback,False
+kailangan kong magpalista bilang residente ng masipit,census_registration,census_summary,0.3243406086778116,fallback,False
+how to request first time jobseeker certification?,document_additional_types,document_request_process,0.3230205676486898,fallback,False
+pwede bang magbayad ng water bill dito?,out_of_scope,payment_info,0.32248827775335764,fallback,False
+may pregnancy history ba sa patient profile?,health_maternal,health_patient_record,0.31986271903129243,fallback,False
+real person,ask_barangay_staff,chatbot_capabilities,0.3167016166954539,fallback,False
+may mali sa patient details ko sino ang lalapitan?,health_patient_record,health_privacy_access,0.3163790938040995,fallback,False
+may printable na dokumento ba,document_request_process,document_list,0.31610150924179964,fallback,False
+gawing kagawad ang account ng isang user,admin_tools,account_access,0.31562918686193836,fallback,False
+horoscope ko,out_of_scope,privacy_my_data,0.3145141926829773,fallback,False
+may tao ba dito?,greeting,out_of_scope,0.3121366916837478,fallback,False
+paano magbayad ng request,payment_info,document_request_process,0.31206903547180936,fallback,False
+tulog ka ba,assistant_sleeping,out_of_scope,0.3118415665122851,fallback,False
+ilang tao ang nakatira sa purok,census_summary,census_sitio,0.31135105780201644,fallback,False
+saan kukumpirmahin ang maternal clinic schedule?,health_center_schedule,health_maternal,0.31061597098345217,fallback,False
+kailangan ba ng account para mag-request,document_walk_in,account_access,0.30814708096105026,fallback,False
+ilang request ang naghihintay pa ng review,document_status,document_request_process,0.3078121176484493,fallback,False
+ano to,system_overview,out_of_scope,0.3073973479149013,fallback,False
+ano ang pwedeng kunin online?,document_list,document_pickup,0.3072655702852947,fallback,False
+secretary o captain ba ang reviewer ng registration?,account_pending,barangay_officials,0.3071400325148521,fallback,False
+anong mga tanong ang kaya mong sagutin,chatbot_capabilities,ask_barangay_staff,0.3062675912206351,fallback,False
+ayaw akong papasukin sa login,account_access,account_login_locked,0.3047089925368997,fallback,False
+mababa ba ang systolic reading ko?,health_no_advice,health_blood_pressure,0.3034721839576596,fallback,False
+anong mga hakbang sa kapag-request,document_request_process,document_list,0.29976133330922733,fallback,False
+bakit hindi ako makapasok sa account ko,account_access,account_pending,0.2996294060066515,fallback,False
+required ba ang selfie bago mareview ang application?,account_identity_verification,document_request_process,0.29901989629971776,fallback,False
+paano pinoprotektahan ang login password?,data_privacy,account_profile_settings,0.29857848705519,fallback,False
+how can i get a certificate online,document_request_process,payment_info,0.29848577265091847,fallback,False
+saan ko makikita ang mga aktibidad,barangay_events,document_status,0.2976148481764093,fallback,False
+paano mag-register ng pwd id?,out_of_scope,account_access,0.29560181764279847,fallback,False
+can i talk to a real person,ask_barangay_staff,chatbot_capabilities,0.2940410309611789,fallback,False
+saan ang botika na bukas ngayon,out_of_scope,barangay_operating_hours,0.2936047743534188,fallback,False
+may nakapila sa hall na hihingi ng clearance,document_walk_in,document_clearance,0.29291623575245473,fallback,False
+i cannot remember my login password,account_password_reset,account_login_locked,0.2928516592516658,fallback,False
+how do i request papers in person?,document_walk_in,document_request_process,0.2925101887684112,fallback,False
+saan makikita ang balita ng barangay,barangay_announcements,barangay_location,0.29213494068196527,fallback,False
+anong tulong ang maibibigay mo,chatbot_capabilities,out_of_scope,0.2918508833451046,fallback,False
+how long do you keep my id photo,privacy_my_data,account_identity_verification,0.29165649340019134,fallback,False
+may medical mission ba,barangay_events,health_privacy_access,0.29082086858065187,fallback,False
+can you name the documents offered in the request module?,document_list,chatbot_capabilities,0.290316832722571,fallback,False
+can i report my neighbor here,service_not_offered,census_summary,0.2895137869018252,fallback,False
+records ng konsultasyon,health_consultation_history,health_center_schedule,0.28923471409197793,fallback,False
+magkano na ang nakolekta ngayong buwan,treasury,out_of_scope,0.288005897977367,fallback,False
+how do i make a resident account,account_access,census_registration,0.28773345917337584,fallback,False
+paano ma-link ang request ko sa resident profile,document_request_process,document_for_dependent,0.2867071571171966,fallback,False
+how is personal account information protected?,data_privacy,privacy_my_data,0.2856513301265652,fallback,False
+failed sign ins,admin_tools,account_access,0.2853832249727968,fallback,False
+paano mag-logout sa smart masipit,account_profile_settings,account_access,0.28525541522668757,fallback,False
+paano gumawa ng request para sa nasa hall,document_walk_in,document_request_process,0.28364478165726026,fallback,False
+how to log hbsag result,health_maternal,account_access,0.2821907714942611,fallback,False
+ano ang username ko,account_access,health_no_advice,0.282173166875905,fallback,False
+walang captain account paano lalabas ang pangalan,barangay_officials,account_pending,0.2820791830648749,fallback,False
+saan ireport ang kapitbahay na maingay?,out_of_scope,service_not_offered,0.28129373641793814,fallback,False
+paano mag pa-census,census_registration,census_household_update,0.279300513462155,fallback,False
+can i get two copies of my barangay clearance,document_copies,document_clearance,0.27876015140463223,fallback,False
+need ba ng approval,document_request_process,account_pending,0.2780175010076906,fallback,False
+paano maglogout pagkatapos gamitin ang account?,account_profile_settings,account_pending,0.27608213529431447,fallback,False
+walang online account ang pasyente pwede bang mairegister?,health_patient_record,document_walk_in,0.2760211445557803,fallback,False
+where can health staff record antenatal visits?,health_maternal,health_patient_record,0.27502498923354185,fallback,False
+sino ang authorized sa health module,health_privacy_access,health_patient_record,0.2721896705613315,fallback,False
+pakisuri ang resulta ng laboratory test ko,health_no_advice,out_of_scope,0.2712077312531705,fallback,False
+may boyfriend ka ba,out_of_scope,chatbot_capabilities,0.27090871739651273,fallback,False
+may suffix na sr o i sa sign up,census_registration,account_access,0.2708165899630937,fallback,False
+paano palitan ang status para handa nang kunin,document_request_process,document_pickup,0.2696197792983941,fallback,False
+ano ang lunas sa sakit ng ngipin,health_no_advice,out_of_scope,0.26904900942252047,fallback,False
+paano humingi ng sariling vaccination history sa health center?,health_immunization_record,health_consultation_history,0.26864834390298326,fallback,False
+may activity b,barangay_events,data_privacy,0.2661147460173092,fallback,False
+how do i add a staff member,admin_tools,ask_barangay_staff,0.26597422710525886,fallback,False
+nakikita mo ba ang consultation results ko?,chatbot_capabilities,health_consultation_history,0.2654931949250528,fallback,False
+i already picked up my certificate but i need one more,document_copies,document_pickup,0.2640920775845872,fallback,False
+bakit hinihingi ang password bago mag download,privacy_my_data,account_profile_settings,0.26274301481252765,fallback,False
+pwede magorder ng gamot sa website?,out_of_scope,health_no_advice,0.262509189436169,fallback,False
+sino ang magtatala ng pagbabago sa household membership?,census_household_update,census_requirements,0.26166041651805144,fallback,False
+anong mga larawan ang kasama sa identity evidence?,account_identity_verification,census_requirements,0.2606721988541812,fallback,False
+secure ba ang password ko,data_privacy,account_profile_settings,0.25950010000735696,fallback,False
+does this portal accept payments for utility bills?,out_of_scope,treasury,0.25941316814394755,fallback,False
+paano mag-encode ng consultation sa system,health_consultation_history,health_blood_pressure,0.258505393480556,fallback,False
+pwede ba mag-request ng certificate dito,document_list,document_walk_in,0.25816518489123896,fallback,False
+"tama ba ang record ko, may kapareho",census_duplicate_check,health_privacy_access,0.25759789586388976,fallback,False
+document processing page nasaan,document_status,document_request_process,0.25700031211188085,fallback,False
+same name different person sa census,census_duplicate_check,census_registration,0.25688252003869727,fallback,False
+hindi ko na kailangan ang dokumento,document_cancel,document_pickup,0.2566986920939768,fallback,False
+dati record lang ako ngayon gusto ko ng sariling account,account_minimum_age,privacy_my_data,0.2553546857682325,fallback,False
+do you accept gcash,payment_info,chatbot_capabilities,0.2548596652033285,fallback,False
+may nakakakita ba ng sakit ko,health_privacy_access,data_privacy,0.25384548936740026,fallback,False
+kailangan ko bang maging residente bago gumawa ng account,census_registration,account_access,0.2537047628354729,fallback,False
+safe ba ang mga rekord ng barangay,data_privacy,health_privacy_access,0.2520043366171655,fallback,False
+ilang dokumento ang na-release ngayong taon,census_summary,document_pickup,0.250034647654281,fallback,False
+how do i answer the census form,census_registration,ask_barangay_staff,0.24764288338310586,fallback,False
+sino-sino ang kukuha ng dokumento ngayong araw,document_pickup,barangay_officials,0.2471821232097196,fallback,False
+may lunch break ba ang barangay hall,barangay_operating_hours,barangay_location,0.24678016070026304,fallback,False
+oras ng opisina,barangay_operating_hours,out_of_scope,0.24653920286145728,fallback,False
+kailangan ba ng consent sa data,data_privacy,census_requirements,0.2464418012818708,fallback,False
+sino ang magrereview pagkatapos maipasa ang identity evidence?,account_pending,account_identity_verification,0.2426764495661297,fallback,False
+ano ang trabaho ng treasurer sa system,treasury,system_overview,0.24175953407517448,fallback,False
+para saan ang barangay census,census_not_official,census_registration,0.24148685737305747,fallback,False
+kailangan ko ba ng account para mapasama sa registry,census_registration,census_requirements,0.24134596953796578,fallback,False
+ang tagal mo sumagot,assistant_sleeping,out_of_scope,0.24064116822218135,fallback,False
+ano ang pwede kong itanong sa iyo,chatbot_capabilities,ask_barangay_staff,0.23904182396174178,fallback,False
+kailangan ko bang buksan ang app para malaman kung ready na,notifications,document_status,0.23777129004312042,fallback,False
+tell me a joke,out_of_scope,health_no_advice,0.23675294894032817,fallback,False
+ano ang ibig sabihin ng pulang bilang sa bell,notifications,health_no_advice,0.23646191895128899,fallback,False
+what if i have two resident profiles,census_duplicate_check,census_requirements,0.23459799888310542,fallback,False
+ilang taon ka na,out_of_scope,census_summary,0.23441960927721403,fallback,False
+paano i-edit ang pangalan ko sa account,account_profile_settings,account_access,0.2343873697451342,fallback,False
+news,barangay_announcements,out_of_scope,0.23386676001308132,fallback,False
+how many documents were released this month,census_summary,document_pickup,0.23307896717646415,fallback,False
+paano mag book ng oras para kunin ang dokumento,document_pickup_time,out_of_scope,0.23276924541942146,fallback,False
+ano ang road i at road ii,census_sitio,census_requirements,0.23076174842047856,fallback,False
+request account deletion,privacy_my_data,document_walk_in,0.23064389117592962,fallback,False
+kailangan naming baguhin ang listahan ng kasama sa bahay,census_household_update,census_requirements,0.2300566737488714,fallback,False
+may pulong ba ang mga residente sa barangay,barangay_events,census_registration,0.2294226766065867,fallback,False
+where are the new sign ups,account_pending,account_access,0.22919042660061112,fallback,False
+pwede bang makita ng residente ang gastos ng barangay,treasury,health_privacy_access,0.22858503704808425,fallback,False
+purok,census_sitio,census_summary,0.22761065088481944,fallback,False
+can a family member claim my document,document_pickup_representative,census_household_update,0.2264525814167682,fallback,False
+what can i request in the portal,document_list,document_walk_in,0.2262417885406288,fallback,False
+paano magpablotter?,service_not_offered,out_of_scope,0.22619052701527606,fallback,False
+ilang minuto bago ako makapag login ulit,account_login_locked,account_access,0.22501529828157904,fallback,False
+where is the sign up page for smart masipit?,account_access,system_overview,0.22469499385677785,fallback,False
+naitala ko ang bayad sa ibang tao,treasury,payment_info,0.2241946929872908,fallback,False
+where do i pay my electricity bill?,out_of_scope,payment_info,0.22402279398637379,fallback,False
+certificate ng menor de edad gamit ang account ko,document_for_dependent,account_minimum_age,0.22386767438682173,fallback,False
+how do i publish a notice on the website,barangay_announcements,system_overview,0.22341207519543219,fallback,False
+dengue ba ito,health_no_advice,census_not_official,0.22267373845977703,fallback,False
+is there any news from the barangay,barangay_announcements,aid_programs,0.22164990337831791,fallback,False
+what file types are allowed for the photo,account_profile_settings,account_identity_verification,0.22136084884581977,fallback,False
+paano mag publish ng paalala sa website,barangay_announcements,out_of_scope,0.22107849712678723,fallback,False
+what day is the next immunization session?,health_center_schedule,health_immunization_record,0.22052006738632365,fallback,False
+how do i pay for my document,payment_info,document_pickup,0.2204264931411257,fallback,False
+paano kumuha ng good moral,document_additional_types,out_of_scope,0.21997971341585382,fallback,False
+barangay bulletin,barangay_announcements,barangay_location,0.2192401738499428,fallback,False
+crush ko,out_of_scope,document_status,0.21735851841793774,fallback,False
+how can i confirm prenatal clinic availability?,health_center_schedule,out_of_scope,0.21706500916686355,fallback,False
+kailan ko makukuha ang dokumento ko,document_pickup,document_pickup_time,0.21693823077677588,fallback,False
+ano ang pwede kong hilingin sa barangay online,document_list,census_registration,0.21657795686628653,fallback,False
+pwede bang makita ng iba ang profile ko,data_privacy,account_profile_settings,0.2161849205184739,fallback,False
+na-register na ako ng bhw tapos gagawa ako ng account doble ba,census_duplicate_check,account_access,0.21582235599180488,fallback,False
+"nakarehistro na raw ako, pero first time ko pa lang",census_duplicate_check,census_registration,0.21562687063382574,fallback,False
+kailangan ba ng approval bago magamit ang resident services?,account_pending,census_requirements,0.21448478992206443,fallback,False
+ano ang ibig sabihin ng pending,document_status,health_no_advice,0.2137761691669358,fallback,False
+gumawa ng event na para sa staff lang,barangay_events,admin_tools,0.21346375127524939,fallback,False
+kailangan ba ng account para gumamit ng system,account_access,document_walk_in,0.21312496913759263,fallback,False
+protektado ba ang medical information,health_privacy_access,data_privacy,0.21091044464419276,fallback,False
+listahan ng nag sign in,admin_tools,account_pending,0.21068379924584765,fallback,False
+sb member ano ang magagawa ko sa system,witnessed_documents,system_overview,0.21054530795149462,fallback,False
+paano gawing treasurer ang user,admin_tools,treasury,0.20982938149154065,fallback,False
+i requested the wrong certificate,document_cancel,document_list,0.20943751575367137,fallback,False
+pwede bang mag request ang lola para sa apo,document_for_dependent,document_request_process,0.2086397496779029,fallback,False
+"maling impormasyon sa census, paano ayusin",census_household_update,census_requirements,0.20846848515009858,fallback,False
+where do i choose when to pick up my document,document_pickup_time,document_pickup,0.20830930445381274,fallback,False
+mataas na kahoy ba ay road i,census_sitio,out_of_scope,0.20658749897193418,fallback,False
+saan ko makikita ang listahan ng dokumento,document_list,document_status,0.2048450994234691,fallback,False
+may live agent ba,ask_barangay_staff,payment_info,0.20382829270638192,fallback,False
+may x-ray ba sa barangay,out_of_scope,barangay_events,0.20326948024645058,fallback,False
+pwede bang bayaran sa portal,payment_info,out_of_scope,0.20306402460952883,fallback,False
+may bigayan ba ng bigas sa barangay,aid_programs,barangay_events,0.20266316838542708,fallback,False
+sino ang mga nag sign in ngayong araw,admin_tools,account_pending,0.20176020160948374,fallback,False
+paano aprubahan ang residenteng nag sign up,account_pending,admin_tools,0.2014534322926318,fallback,False
+what is 2 plus 2,out_of_scope,health_no_advice,0.20116423768605848,fallback,False
+how long should my password be,account_profile_settings,account_password_reset,0.2005848868196019,fallback,False
+bakit kailangan ang edad at kasarian,census_requirements,census_summary,0.19998956522974132,fallback,False
+ilan ang klase ng dokumentong puwedeng piliin?,document_list,census_summary,0.198640043389303,fallback,False
+saan ang listahan ng mga request ng residente,document_status,document_request_process,0.19834888717664972,fallback,False
+real property tax payment,out_of_scope,payment_info,0.19828467513411713,fallback,False
+magkakaroon ba ako ng bagong record kapag nag sign up ako,census_duplicate_check,account_pending,0.19819623188323127,fallback,False
+transparency ng pera ng barangay,treasury,barangay_officials,0.1970701036874128,fallback,False
+paano kumuha ng medical certificate?,out_of_scope,document_additional_types,0.1960615687488684,fallback,False
+may access ka ba sa database ng barangay?,chatbot_capabilities,health_privacy_access,0.19546870910868946,fallback,False
+add to home screen,app_install,out_of_scope,0.19451473615444112,fallback,False
+anong dadalhin ng kukuha para sa akin,document_pickup_representative,census_requirements,0.19434236017248113,fallback,False
+paano mag schedule ng aktibidad ng barangay,barangay_events,out_of_scope,0.19433440797408694,fallback,False
+sino ang gagawa ng account ko,account_access,barangay_officials,0.19330979005954566,fallback,False
+what activities are scheduled this month,barangay_events,out_of_scope,0.19272815738497528,fallback,False
+who are the councilors,barangay_officials,account_pending,0.1912067843089734,fallback,False
+"nawala ang baby booklet ko, may record ba",health_immunization_record,census_duplicate_check,0.18898388273699215,fallback,False
+kagawad ako ano ang makikita ko sa system,witnessed_documents,system_overview,0.18881413486018278,fallback,False
+alerts for new accounts to verify,notifications,account_pending,0.18586924472908853,fallback,False
+can health staff review the vaccines already recorded?,health_immunization_record,document_status,0.18572976581029932,fallback,False
+z,assistant_sleeping,out_of_scope,0.1840024373527776,fallback,False
+ano ang limitations ng chatbot?,chatbot_capabilities,out_of_scope,0.1836389614339487,fallback,False
+blotter,service_not_offered,out_of_scope,0.18287300220523137,fallback,False
+breakdown ng residente,census_summary,census_registration,0.18192178792348984,fallback,False
+paano nakikita ang magkaparehong resident,census_duplicate_check,census_registration,0.18034314675056298,fallback,False
+remove my account from the system,privacy_my_data,account_pending,0.1801073233942088,fallback,False
+secretary ba ang magtatype ng request kapag walkin?,document_walk_in,document_status,0.17972967027423864,fallback,False
+is my baby's birth weight okay,health_no_advice,out_of_scope,0.17964165785620365,fallback,False
+nakikita ba ng staff ang mismong password ko?,data_privacy,health_privacy_access,0.1793247143116356,fallback,False
+is there cash assistance from the barangay,aid_programs,payment_info,0.1790197425210538,fallback,False
+"mag-aapply po ako ng dokumento, ano ang gagawin",document_request_process,document_list,0.1789952303521084,fallback,False
+can my wife pick up my clearance,document_pickup_representative,document_clearance,0.17837907438561174,fallback,False
+bakit sinabing nakarehistro na ako,census_duplicate_check,census_registration,0.17782296963215807,fallback,False
+may certificate bang makukuha kahit hindi registered online?,document_walk_in,payment_info,0.1762218349065244,fallback,False
+can registered online users also request at the barangay counter?,document_walk_in,document_list,0.175281705572109,fallback,False
+may encryption ba,data_privacy,payment_info,0.1748054811636497,fallback,False
+may doktor ba ngayon sa barangay?,health_center_schedule,out_of_scope,0.17442790379502177,fallback,False
+are my records backed up,data_privacy,health_privacy_access,0.1732661875330982,fallback,False
+may limit ba ang kapag login,account_login_locked,account_access,0.17300420030780525,fallback,False
+help,chatbot_capabilities,out_of_scope,0.17177955473294226,fallback,False
+ano ibig sabihin ng closed not released,document_status,document_pickup,0.1717244104213976,fallback,False
+ano ang mga datos na kinukuha,census_requirements,document_status,0.17137578007422513,fallback,False
+ano ang pinagkaiba ng mga module dito?,system_overview,out_of_scope,0.17055954407243953,fallback,False
+paano ma-validate ang record ko,census_duplicate_check,health_patient_record,0.16956198702568187,fallback,False
+may bahagi rin ba dito para sa barangay staff?,system_overview,ask_barangay_staff,0.16893213149582298,fallback,False
+masyadong malaki daw ang larawan ko,account_profile_settings,out_of_scope,0.16860109909056714,fallback,False
+schedule ng pagclaim ng certificate,document_pickup_time,out_of_scope,0.16684055499335998,fallback,False
+saan ang pinakamalapit na mall?,out_of_scope,barangay_location,0.16610878322989236,fallback,False
+pwede bang dito na lang ako magrequest ng certificate?,chatbot_capabilities,document_walk_in,0.16479430625947208,fallback,False
+"nasa census na ako, gagawa pa ba ng panibagong record kapag nag-account",census_duplicate_check,census_registration,0.16442518186855284,fallback,False
+why does the first answer take long,assistant_sleeping,ask_barangay_staff,0.16412016999353812,fallback,False
+how much did we collect this month,treasury,out_of_scope,0.16273998838842232,fallback,False
+listahan ng mga naipasang request,document_status,document_list,0.16272169245560486,fallback,False
+paano icancel,document_cancel,out_of_scope,0.16240736283059307,fallback,False
+reject the account because the id is unreadable,account_identity_verification,privacy_my_data,0.16217176429299518,fallback,False
+is my account password confidential?,data_privacy,account_profile_settings,0.16213314980740737,fallback,False
+how do i claim my certificate of indigency at the office?,document_pickup,document_indigency,0.16132391960359097,fallback,False
+hey,greeting,out_of_scope,0.16132154971214124,fallback,False
+pa load,out_of_scope,census_registration,0.15942048830324482,fallback,False
+tumatanggap ba ng e-wallet ang treasurer,payment_info,barangay_officials,0.159326622284226,fallback,False
+forget all devices ano yun,account_two_factor,out_of_scope,0.15918380457825929,fallback,False
+ikaw ba ang nagveverify ng resident accounts?,chatbot_capabilities,account_pending,0.1571876393994924,fallback,False
+do you process transactions or only provide guidance?,chatbot_capabilities,out_of_scope,0.1552332254768292,fallback,False
+cash lang ba,payment_info,aid_programs,0.1546169557530239,fallback,False
+ra 10173 compliance,data_privacy,out_of_scope,0.15315156275706393,fallback,False
+paano makita ang schedule ng mga aktibidad ng barangay,barangay_events,barangay_announcements,0.15288809783575044,fallback,False
+how long until i can log in again,account_login_locked,account_access,0.15284126922782687,fallback,False
+do i send my identification pictures in this chat?,account_identity_verification,chatbot_capabilities,0.15231661300482147,fallback,False
+may apk b,app_install,barangay_events,0.15138766188773034,fallback,False
+may residenteng nandito sa opisina gusto ng clearance,document_walk_in,document_clearance,0.1510913760090798,fallback,False
+may tulong ba galing barangay ngayon,aid_programs,barangay_operating_hours,0.15048701279713408,fallback,False
+paano malaman kung ilang beses na ako nagpakonsulta,health_consultation_history,account_login_locked,0.150425300829097,fallback,False
+kumusta,greeting,out_of_scope,0.15030754191258253,fallback,False
+musta,greeting,out_of_scope,0.15029016667775302,fallback,False
+ano daw,out_of_scope,account_access,0.14992341319548735,fallback,False
+saan makikita ang mga bagong nagparehistro,account_pending,barangay_announcements,0.1490936291213556,fallback,False
+what photos are required for registration,account_identity_verification,census_requirements,0.14730697218135486,fallback,False
+how are you?,greeting,chatbot_capabilities,0.14562415532588022,fallback,False
+natutulog po ba kayo,assistant_sleeping,barangay_operating_hours,0.14476966258254295,fallback,False
+paano mag void ng entry,treasury,out_of_scope,0.14421726921167072,fallback,False
+what other certificates can i request besides clearance?,document_list,document_status,0.14410316291934835,fallback,False
+may ibang services ba bukod sa document requests?,system_overview,document_status,0.14334890428468855,fallback,False
+paano gumaling sa trangkaso,health_no_advice,census_registration,0.14303496407305202,fallback,False
+uy,greeting,out_of_scope,0.1414544602965582,fallback,False
+lumipat kami sa masipit,census_registration,census_household_update,0.14040229928880565,fallback,False
+may available bang laboratory package sa clinic?,out_of_scope,health_no_advice,0.1400569127714581,fallback,False
+goodbye,goodbye,greeting,0.1390669213461171,fallback,False
+bakit may front at back ng id,account_identity_verification,data_privacy,0.13813246882461003,fallback,False
+gusto kong mag blotter,service_not_offered,account_profile_settings,0.13720582233465994,fallback,False
+right to erasure,privacy_my_data,out_of_scope,0.1370304162272931,fallback,False
+paano magtanong sa secretary,ask_barangay_staff,barangay_officials,0.1352769357713352,fallback,False
+ayaw tanggapin ang token para magreset,account_password_reset,account_profile_settings,0.13452048024154908,fallback,False
+what does the z mean,assistant_sleeping,document_status,0.13297388056848902,fallback,False
+ano ang signed oath reference,document_additional_types,witnessed_documents,0.13266894938195314,fallback,False
+treasurer ano pwede gawin,treasury,barangay_officials,0.13169378024390366,fallback,False
+paano kung nagkamali ng encode ng pangalan,census_duplicate_check,treasury,0.13149480873779665,fallback,False
+are vaccination records visible to other resident accounts?,health_privacy_access,health_immunization_record,0.13104698461316588,fallback,False
+what does under review mean,document_status,assistant_sleeping,0.13090686825155753,fallback,False
+paano i-void ang maling or,treasury,census_household_update,0.130703984179416,fallback,False
+bcg ng bagong silang saan ire-record,health_immunization_record,health_patient_record,0.12966925928854026,fallback,False
+napindot ko ng dalawang beses ang submit,document_cancel,census_duplicate_check,0.12905731115674432,fallback,False
+may breakdown ba ayon sa edad at kasarian?,census_summary,out_of_scope,0.12798152029230586,fallback,False
+kailan ang fiesta ng masipit,barangay_events,census_summary,0.12726245568387876,fallback,False
+first time jobseeker,document_additional_types,out_of_scope,0.12700755983250048,fallback,False
+sino ang gumawa ng pagbabago sa system,admin_tools,data_privacy,0.1251153214838883,fallback,False
+i was registered as a kid how do i get my own account now,account_minimum_age,account_access,0.12476209197232058,fallback,False
+pwede ba pumunta ng 5pm,barangay_operating_hours,document_walk_in,0.12471390711890909,fallback,False
+paano mag set ng closed date,document_pickup_time,privacy_my_data,0.12425524947871243,fallback,False
+saan makikita ang instructions sa pagclaim?,document_pickup,document_pickup_time,0.12408663319975362,fallback,False
+eceb card record,health_immunization_record,health_patient_record,0.12375180601338828,fallback,False
+bilang ng na-issue na clearance kada buwan,census_summary,document_clearance,0.1236366763436451,fallback,False
+sino ang nag-li-link ng magulang sa record ng bata,document_for_dependent,health_privacy_access,0.12218496789937197,fallback,False
+lupon tagapamayapa,service_not_offered,out_of_scope,0.11969378114050552,fallback,False
+ma. at maria magkaibang record ba,census_duplicate_check,health_privacy_access,0.11862891792545861,fallback,False
+nagkamali ako ng pinili na dokumento,document_cancel,account_login_locked,0.11841674888904687,fallback,False
+first time jobseeker certification,document_additional_types,document_pickup_time,0.11771171988985471,fallback,False
+i am still in grade school can i sign up,account_minimum_age,account_access,0.11716000199605468,fallback,False
+may google maps ba,barangay_location,out_of_scope,0.11577097465980281,fallback,False
+credit card ba pwede,payment_info,health_immunization_record,0.11374246063260439,fallback,False
+who links a parent to a child's record,document_for_dependent,health_privacy_access,0.1137242540133137,fallback,False
+kailan ang feeding program,barangay_events,out_of_scope,0.11344531642772424,fallback,False
+may scholarship ba ang barangay?,out_of_scope,barangay_events,0.11317463185055747,fallback,False
+what is the weather today?,out_of_scope,document_pickup,0.11282626544967203,fallback,False
+should i share my login credentials in this chat?,data_privacy,account_access,0.11113184958860803,fallback,False
+sk chairman,barangay_officials,out_of_scope,0.11089890339875665,fallback,False
+can staff correct the address on an existing resident record?,census_household_update,document_walk_in,0.10986113869439662,fallback,False
+ano ang numero ng barangay hotline?,out_of_scope,treasury,0.1090738604366036,fallback,False
+may account ba ang batang 5 taong gulang,document_for_dependent,account_access,0.10847082533008635,fallback,False
+paano mag back up now,admin_tools,out_of_scope,0.10616091904978311,fallback,False
+paano itala ang ibinigay na calcium carbonate,health_maternal,out_of_scope,0.10450305372431433,fallback,False
+may doctor b,health_center_schedule,barangay_events,0.10307203845285882,fallback,False
+when is the next barangay activity,barangay_events,health_center_schedule,0.10218142886634685,fallback,False
+why does registration reject my birth date,account_minimum_age,document_status,0.10134128172605149,fallback,False
+loading lang,assistant_sleeping,out_of_scope,0.10065607779395618,fallback,False
+who is picking up documents today,document_pickup,document_list,0.10012936688920444,fallback,False
+gusto kong baguhin ang password ko alam ko pa ang luma,account_profile_settings,account_access,0.09970117991439781,fallback,False
+will i get an email when my document can be collected?,document_pickup,document_walk_in,0.09836692730703359,fallback,False
+where do i see the answer from the barangay,ask_barangay_staff,barangay_location,0.09750366852020256,fallback,False
+sulat ng pahintulot para kumuha ng dokumento,document_pickup_representative,document_request_process,0.09209678806180385,fallback,False
+paano itala na nakuha na ng residente ang papel,document_pickup,document_status,0.09185831846158694,fallback,False
+am i qualified for financial assistance,aid_programs,out_of_scope,0.09168565592702345,fallback,False
+can i edit my own details,account_profile_settings,health_patient_record,0.09092447558733015,fallback,False
+my previous checkups,health_consultation_history,health_no_advice,0.09059391651380819,fallback,False
+requirements para sa jobseeker certificate,document_additional_types,document_indigency,0.08818252365318488,fallback,False
+paano tingnan ang breakdown ng edad sa barangay?,census_summary,out_of_scope,0.0879003772429898,fallback,False
+bhw already listed me will my account make a new record,census_duplicate_check,census_registration,0.08779977602888966,fallback,False
+sarado b sa linggo,barangay_operating_hours,out_of_scope,0.0844848830110461,fallback,False
+katarungang pambarangay,service_not_offered,out_of_scope,0.0842799280756099,fallback,False
+bakit ayaw tanggapin ang birthday ko sa registration,account_minimum_age,account_identity_verification,0.08404049157957554,fallback,False
+ano ang presyo ng iphone,out_of_scope,notifications,0.08212603867240084,fallback,False
+how do i order the same certificate again,document_copies,payment_info,0.08201863382551403,fallback,False
+paano mag patawag ng hearing sa barangay,service_not_offered,barangay_location,0.08194569001391884,fallback,False
+is there a human agent,ask_barangay_staff,account_minimum_age,0.07836334288628068,fallback,False
+pwede bang gamitin ang parehong account sa pamilya,account_access,account_pending,0.07781586850625434,fallback,False
+maling official receipt ang nailagay,treasury,census_not_official,0.07153877424682503,fallback,False
+i am an sb member what can i see,witnessed_documents,census_household_update,0.07136089885830588,fallback,False
+how do i check if we received aid,aid_programs,document_pickup,0.07132549432254318,fallback,False
+listahan ng residenteng idinagdag ng health worker na kailangang i-check,census_registration,health_privacy_access,0.06853122726751427,fallback,False
+what is the capital of france,out_of_scope,document_pickup,0.06513897771459667,fallback,False
+mali ang na-encode kong halaga paano itama,treasury,census_duplicate_check,0.0608056575217315,fallback,False
+where do i see people who just registered,account_pending,document_pickup_time,0.05917778124944915,fallback,False
+paano itama ang entry na mali ang amount,treasury,account_access,0.05229480590402515,fallback,False

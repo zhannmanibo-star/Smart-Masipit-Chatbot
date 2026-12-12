@@ -41,9 +41,7 @@ paano i-undo ang ayuda na mali ang household,aid_programs
 how do i record relief distribution,aid_programs
 paano ako makakatanggap ng notif pag may bagong request,notifications
 i want alerts on my phone for new accounts to verify,notifications
-paano mag lagay ng bagong collection sa cashbook,treasury
 nagkamali ako ng amount sa entry pano ayusin,treasury
-how do i add a disbursement,treasury
 saan ko makikita yung mga oath na ako ang saksi,witnessed_documents
 kagawad po ako saan ko makikita ang witnessed,witnessed_documents
 saan ko sasagutin ang mga tanong ng residente,ask_barangay_staff
@@ -73,7 +71,6 @@ pickup settings,document_pickup_time
 add resident,census_registration
 duplicate na resident,census_duplicate_check
 approve account,account_pending
-cashbook,treasury
 backup,admin_tools
 audit log,admin_tools
 register patient,health_patient_record
@@ -104,3 +101,6 @@ paano mag record ng bakuna ng bata,health_immunization_record
 "paano itala ang bayad ng residente sa gcash",payment_info
 "saan makikita ang mga record na idinagdag ng bhw",census_registration
 "may doble na residente paano ayusin",census_duplicate_check
+"mali yung OR number na nailagay ko paano palitan",treasury
+"san makikita kabuuang nakolekta sa documents",treasury
+"void receipt treasurer",treasury
