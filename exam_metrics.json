@@ -1,7 +1,7 @@
 {
   "questions": 107,
   "in_scope": 95,
-  "answered_right": 0.9157894736842105,
+  "answered_right": 0.9263157894736842,
   "right_or_suggested": 0.9894736842105263,
   "not_answered": 0.010526315789473684,
   "wrong_answers": 1,
