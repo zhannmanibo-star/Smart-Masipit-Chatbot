@@ -162,11 +162,7 @@ def health():
     return {"status": "ok"}
 
 
-@app.post("/chat", response_model=ChatOutput)
-def chat(
-    body: ChatInput,
-    x_api_key: str | None = Header(default=None),
-):
+def check_key(x_api_key: str | None) -> None:
     if not secrets.compare_digest(
         (x_api_key or "").encode("utf-8"),
         app.state.api_key.encode("utf-8"),
@@ -175,6 +171,41 @@ def chat(
             status_code=401,
             detail="Unauthorized",
         )
+
+
+@app.get("/topics")
+def topics(x_api_key: str | None = Header(default=None)):
+    """
+    The topics the chatbot knows, with the labels of its suggestion
+    buttons, for SMART MASIPIT's "Ituro sa chatbot" (an admin picks the
+    right topic for a question it missed). Same API key as /chat.
+    """
+    check_key(x_api_key)
+
+    tags = sorted(app.state.engine.responses)
+    labels = {
+        "out_of_scope": ("Hindi sakop ng SMART MASIPIT", "Not about SMART MASIPIT"),
+        **SUGGESTION_LABELS,
+    }
+
+    return {
+        "topics": [
+            {
+                "tag": tag,
+                "fil": labels.get(tag, (tag, tag))[0],
+                "en": labels.get(tag, (tag, tag))[1],
+            }
+            for tag in [*tags, *(["out_of_scope"] if "out_of_scope" not in tags else [])]
+        ]
+    }
+
+
+@app.post("/chat", response_model=ChatOutput)
+def chat(
+    body: ChatInput,
+    x_api_key: str | None = Header(default=None),
+):
+    check_key(x_api_key)
 
     engine = app.state.engine
 

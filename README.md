@@ -92,6 +92,7 @@ Never commit `.env` or a key.
 | Endpoint | Use |
 |---|---|
 | `GET /health` | Returns `{"status": "ok"}`. No key needed. SMART MASIPIT calls it to wake the service. |
+| `GET /topics` | Needs header `X-API-Key`. The topics with the labels of their suggestion buttons, for "Teach the chatbot" in SMART MASIPIT. |
 | `POST /chat` | Needs header `X-API-Key`. Body: `message` (required); `intent` + `asked` when a suggestion or quick question was pressed; `lang`, `previous`, `context` for language and follow-ups; `staff_areas` for staff answers. Returns `reply`, `intent`, `suggestions`, `lang`, `answer_key`, `chosen_lang`, `context`. |
 
 `intent` is `unknown` (not understood or unsure) or `out_of_scope` when the
@@ -128,6 +129,28 @@ The interactive API docs are turned off on purpose.
 
 `train.py` gives the same model every time for the same data, so results can
 be compared fairly.
+
+## Teaching it from real missed questions
+
+In SMART MASIPIT, **Administration → Assistant Feedback**, an admin opens
+**Teach the chatbot** under a 🤔 or 👎 question, removes any name or number,
+picks the right topic and presses **Add**. **Download for the chatbot** gives
+`new_examples.json`. Put it in this folder and run:
+
+```powershell
+python add_from_feedback.py new_examples.json
+```
+
+It leaves out questions with an unknown topic, already in the training, or
+close to a test or exam question (and says which), masks emails and long
+numbers, then retrains and runs every test before and after. It keeps the new
+model only if no test got more wrong answers, the exam and the real questions
+did not go down, and the conversation checks pass; otherwise it puts every
+file back. If it was kept, commit and push. `python test_add_from_feedback.py`
+checks this script.
+
+The tests cannot catch every wrong topic, so look at the list before
+downloading.
 
 ## Tests and targets
 
