@@ -71,10 +71,10 @@ question,expected
 "saan makikita ang mga anunsyo ng barangay",barangay_announcements
 "may bagong announcement ba",barangay_announcements
 "where can i see barangay advisories",barangay_announcements
-"meron bang binibigay na tulong ang barangay ngayong linggo",aid_programs
-"pano malaman kung kasama kami sa ayuda",aid_programs
-"saan mag apply ng ayuda online",aid_programs
-"will the barangay give food packs this week",aid_programs
+"meron bang binibigay na tulong ang barangay ngayong linggo",out_of_scope
+"pano malaman kung kasama kami sa ayuda",out_of_scope
+"saan mag apply ng ayuda online",out_of_scope
+"will the barangay give food packs this week",out_of_scope
 "nasaan ang barangay hall ng masipit",barangay_location
 "how do i get to the barangay office",barangay_location
 "hanggang anong oras ang opisina ng barangay",barangay_operating_hours
@@ -188,8 +188,8 @@ census,census_registration
 pano magpa census,census_registration
 lumipat kami ng bahay pano update,census_household_update
 anong sitio namin,census_sitio
-ayuda,aid_programs
-may ayuda b ngaun,aid_programs
+ayuda,out_of_scope
+may ayuda b ngaun,out_of_scope
 events,barangay_events
 may event b this week,barangay_events
 announcement,barangay_announcements

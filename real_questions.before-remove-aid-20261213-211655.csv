@@ -1,0 +1,257 @@
+question,expected
+"hi there assistant",greeting
+"gud eve po",greeting
+"thank you so much po",goodbye
+"ok na po salamat sa info",goodbye
+"anu ba tong website na to",system_overview
+"ano ano ang features ng smart masipit",system_overview
+"what can you help me with",chatbot_capabilities
+"kaya mo bang i check kung approved na request ko",chatbot_capabilities
+"bot ka lang ba o tao",chatbot_capabilities
+"anong mga certificate pwede kong kunin dito",document_list
+"list of certificates available in the portal",document_list
+"need ko ng clearance sa brgy pano po",document_clearance
+"i need a barangay clearance for my job application",document_clearance
+"pwede ba ako mag request ng indigency para sa hospital bill",document_indigency
+"certificate of indigency requirements po",document_indigency
+"step by step pano mag request ng dokumento",document_request_process
+"how do i request a certificate here",document_request_process
+"musta na kaya yung pinasa kong request",document_status
+"ano ibig sabihin ng under review sa request",document_status
+"rejected yung request ko bakit kaya",document_status
+"libre lang ba kumuha ng certificate o may singil",payment_info
+"how much is the certificate of residency",payment_info
+"pwede ba magbayad thru gcash",payment_info
+"approved na pero hindi pa ready ano ibig sabihin",document_pickup
+"ready for release na request ko ano gagawin ko",document_pickup
+"what should i bring when i claim my document",document_pickup
+"paano pumili ng oras ng pagkuha ng dokumento",document_pickup_time
+"saan ko ilalagay kung kelan ko kukunin yung clearance",document_pickup_time
+"pwede ko bang palitan yung napili kong pickup time",document_pickup_time
+"puno na lahat ng oras sa pickup ano gagawin",document_pickup_time
+"how do i choose a pickup schedule",document_pickup_time
+"can i cancel my pickup time",document_pickup_time
+"pwede ba walk in na lang ako sa barangay",document_walk_in
+"wala akong account pwede pa rin ba kumuha ng cert",document_walk_in
+"saan ko makikita qr ng request ko",document_qr_code
+"need ko pa ba ipakita qr pag kukuha",document_qr_code
+"pwede ko ba ipag request ang anak ko ng certificate",document_for_dependent
+"my son is 10 can i get his certificate through my account",document_for_dependent
+"first time jobseeker cert pano po",document_additional_types
+"pano kumuha ng certificate of good moral",document_additional_types
+"pano gumawa ng account sa smart masipit",account_access
+"di ako maka login",account_access
+"how to sign up",account_access
+"pending pa rin account ko ilang araw na",account_pending
+"when will my account be approved",account_pending
+"di ko na maalala pw ko pano to",account_password_reset
+"forgot password paano",account_password_reset
+"hindi dumating yung code sa email ko para sa reset",account_password_reset
+"ilang minutes valid ang reset code",account_password_reset
+"pano magpalit ng password kung alam ko pa yung luma",account_profile_settings
+"pano palitan profile pic ko",account_profile_settings
+"where can i log out",account_profile_settings
+"bakit kailangan ng selfie na may id",account_identity_verification
+"ayaw gumana ng camera sa verification",account_identity_verification
+"grade 6 pa lang ako pwede na ba ako mag sign up",account_minimum_age
+"what is the age requirement for an account",account_minimum_age
+"ano ang two factor sa account ko",account_two_factor
+"bakit humihingi ng code galing sa authenticator app",account_two_factor
+"nawala phone ko paano mag login staff account may 2fa",account_two_factor
+"ano yung remember this device for 30 days",account_two_factor
+"how do i set up two factor authentication",account_two_factor
+"pwede ko bang i-install ang smart masipit sa phone",app_install
+"may app ba kayo sa playstore",app_install
+"how to add smart masipit to my home screen",app_install
+"wala akong makitang install button sa iphone",app_install
+"may mga event ba ang barangay ngayong buwan",barangay_events
+"saan makikita ang calendar ng barangay",barangay_events
+"are there upcoming events in masipit",barangay_events
+"kailan ang susunod na clean up drive",barangay_events
+"saan makikita ang mga anunsyo ng barangay",barangay_announcements
+"may bagong announcement ba",barangay_announcements
+"where can i see barangay advisories",barangay_announcements
+"meron bang binibigay na tulong ang barangay ngayong linggo",aid_programs
+"pano malaman kung kasama kami sa ayuda",aid_programs
+"saan mag apply ng ayuda online",aid_programs
+"will the barangay give food packs this week",aid_programs
+"nasaan ang barangay hall ng masipit",barangay_location
+"how do i get to the barangay office",barangay_location
+"hanggang anong oras ang opisina ng barangay",barangay_operating_hours
+"bukas ba barangay sa sabado",barangay_operating_hours
+"di ko alam kung anong sitio ilalagay ko sa form",census_sitio
+"list ng mga sitio dito sa masipit",census_sitio
+"magkaiba ba ang resident record at account",census_registration
+"bagong lipat ako sa masipit pano ako mairerecord",census_registration
+"ano ang kailangan para ma register sa resident registry",census_requirements
+"lumipat kami ng bahay paano i update household",census_household_update
+"duplicate daw ang pangalan ko sa registration",census_duplicate_check
+"ilan ang population ng masipit",census_summary
+"ito ba ang official na census ng psa",census_not_official
+"safe ba ang personal info ko dito",data_privacy
+"sino nakakakita ng mga data ko",data_privacy
+"pano magpa register sa health center bilang pasyente",health_patient_record
+"saan makikita ang record ng checkup ko",health_consultation_history
+"gusto ko makita mga bakuna na naibigay sa baby ko",health_immunization_record
+"kailan ang bakuna sa health center",health_center_schedule
+"may doktor ba sa health center bukas ng umaga",health_center_schedule
+"sino pwede makakita ng medical record ko",health_privacy_access
+"ano dapat inumin kung masakit ulo ko",health_no_advice
+"mataas ba ang 150 over 90 na bp",health_no_advice
+"paano i-record ang bp sa consultation",health_blood_pressure
+"may record ba para sa buntis",health_maternal
+"pre natal checkup record po",health_maternal
+"sino ang presidente ng pilipinas",out_of_scope
+"anong panahon bukas",out_of_scope
+"gawan mo ako ng essay",out_of_scope
+"who won the nba finals",out_of_scope
+"pautang naman",out_of_scope
+"magkano ang bayad sa kuryente",out_of_scope
+"kailan kukunin ang basura",out_of_scope
+"may dentista ba sa barangay",out_of_scope
+"qwrtyp zxcv",out_of_scope
+"pano po makakuha ng notif sa cp ko pag ready na yung clearance",notifications
+"wala pong dumarating na notification sa phone ko",notifications
+"iphone gamit ko di ko ma turn on yung phone notifications",notifications
+"will you remind me the day before i pick up my document",notifications
+"gusto ko i delete na account ko",privacy_my_data
+"paano makuha lahat ng info ko na nasa system nyo",privacy_my_data
+"hanggang kelan nyo itatabi yung picture ng id ko",privacy_my_data
+"i want to close my smart masipit account",privacy_my_data
+"sabi ng login too many attempts ano po gagawin",account_login_locked
+"na lock yung login ko kasi mali password ilang minuto po hihintayin",account_login_locked
+"it says try again in 45 seconds when i log in",account_login_locked
+"sino nakakakita ng pondo ng barangay",treasury
+"pwede ko ba makita kung saan napupunta ang pera ng barangay",treasury
+"sino ang witness sa oath ng first time jobseeker",witnessed_documents
+"pwede ko po bang makausap ang staff ng barangay dito",ask_barangay_staff
+"hindi mo alam sagot ko, pwede ipasa sa barangay",ask_barangay_staff
+"where will i see the reply of the barangay to my question",ask_barangay_staff
+"bakit po ang bagal ng sagot ng assistant",assistant_sleeping
+"tulog po ba yung robot",assistant_sleeping
+"why does it say waking up the assistant",assistant_sleeping
+"sino po ang kapitan natin ngayon",barangay_officials
+"sino po ang mga kagawad ng masipit",barangay_officials
+"who is the punong barangay of masipit",barangay_officials
+"sino po ang secretary ng barangay natin",barangay_officials
+"sino po yung treasurer ng masipit",barangay_officials
+"who is our barangay secretary",barangay_officials
+"anu-ano ang kaya mong itulong sa akin",chatbot_capabilities
+paano i-cancel ang pickup schedule ko,document_pickup_time
+di ako makakapunta sa pinili kong oras ng pagkuha,document_pickup_time
+can i move my pickup to another day,document_pickup_time
+ilang clearance na ang nailabas ng barangay ngayong taon,census_summary
+saan ako kukuha ng cedula,service_not_offered
+gusto ko magreport ng kapitbahay na maingay,service_not_offered
+pwede bang mag file ng blotter online,service_not_offered
+need ko ng barangay business clearance para sa tindahan,service_not_offered
+gusto ko i-cancel yung request ko kasi hindi ko na kailangan,document_cancel
+mali ang na-request ko pwede bang bawiin,document_cancel
+how do i cancel my document request,document_cancel
+pwede bang kapatid ko ang kumuha ng clearance ko,document_pickup_representative
+may authorization letter ba para sa pag-claim,document_pickup_representative
+can someone else claim my certificate for me,document_pickup_representative
+gusto kong palitan ang email ng account ko,account_change_email
+mali ang email na nailagay ko nung nag register,account_change_email
+how can i update my email address,account_change_email
+clearance requirements,document_clearance
+pano mag pa clearance online,document_clearance
+indigency,document_indigency
+need ko certificate of indigency pra sa scholarship,document_indigency
+residency cert,document_additional_types
+status ng request ko,document_status
+d2 ko b makikita kung ready na ung papel ko,document_status
+san ko makikita ang request ko,document_status
+ready na b,document_pickup
+pickup time,document_pickup_time
+pano pumili ng oras ng pag kuha,document_pickup_time
+qr code,document_qr_code
+nasan ung qr ng request ko,document_qr_code
+walk in,document_walk_in
+wla aq acc pde b mag walk in,document_walk_in
+anong documents pwede,document_list
+listahan ng papeles na pwede i-request,document_list
+para sa anak ko na menor,document_for_dependent
+pano mag register,account_access
+nag register na aq pero pending pa,account_pending
+bat d pa approve acc ko,account_pending
+nakalimutan pw ko pano na,account_password_reset
+nakalimutan q password ko,account_password_reset
+locked account,account_login_locked
+ayaw mag log in,account_access
+2fa,account_two_factor
+profile pic,account_profile_settings
+ilang taon pwede mag register,account_minimum_age
+id verification,account_identity_verification
+anong id ang tinatanggap,account_identity_verification
+census,census_registration
+pano magpa census,census_registration
+lumipat kami ng bahay pano update,census_household_update
+anong sitio namin,census_sitio
+ayuda,aid_programs
+may ayuda b ngaun,aid_programs
+events,barangay_events
+may event b this week,barangay_events
+announcement,barangay_announcements
+san po located ang brgy hall,barangay_location
+office hours,barangay_operating_hours
+bukas b kayo ng sabado,barangay_operating_hours
+health center,health_center_schedule
+bakuna ng baby,health_immunization_record
+prenatal checkup,health_maternal
+data privacy,data_privacy
+download my data,privacy_my_data
+notif,notifications
+ayaw lumabas ng notif sa phone ko,notifications
+install app,app_install
+ano kaya mong gawin,chatbot_capabilities
+ano tong system na to,system_overview
+bayad,payment_info
+magkano bayad sa indigency,payment_info
+pa cancel ng papel na ni request ko,document_cancel
+ipapakuha q sa kapatid ko,document_pickup_representative
+update email,account_change_email
+cedula,service_not_offered
+captain,barangay_officials
+cno ang kapitan d2,barangay_officials
+tulog b ang bot,assistant_sleeping
+sino ang pwedeng tumingin ng health record ko,health_privacy_access
+nakikita ba ng kapitbahay ko ang check up ko,health_privacy_access
+safe ba yung medical records ko,health_privacy_access
+magkano ang load ng globe,out_of_scope
+magkano ang kilo ng manok sa palengke,out_of_scope
+dito ba magbabayad ng amilyar,out_of_scope
+magkano ang barangay clearance,payment_info
+paano i-download lahat ng info ko,privacy_my_data
+gusto ko ng kopya ng data ko sa system,privacy_my_data
+protektado ba ang personal info ko dito,data_privacy
+saan pipili ng araw ng pagkuha,document_pickup_time
+paano ako makakakuha ng pickup slot,document_pickup_time
+ano dadalhin ko pag kukunin na ang certificate,document_pickup
+ikaw ba ay totoong tao,chatbot_capabilities
+gusto kong makausap ang staff mismo,ask_barangay_staff
+anong paborito mong pagkain,out_of_scope
+kakapanganak ko lang paano isama si baby sa household,census_household_update
+ayaw ko nang ituloy yung clearance na ni-request ko,document_cancel
+paano ko babawiin ang na-submit kong request,document_cancel
+nagkamali ako ng napiling dokumento,document_cancel
+anong ibang serbisyo ng smart masipit maliban sa certificate,system_overview
+anong mga dokumento ang pwede i-request,document_list
+pwede ko bang i-send dito ang selfie ko para sa verification,chatbot_capabilities
+paano kumuha ng business permit sa barangay,service_not_offered
+how do i get a business clearance,service_not_offered
+pano mag renew ng mayor's permit,out_of_scope
+may record ba ng panganganak ko sa health center,health_maternal
+naitatala ba ang postpartum checkup ko,health_maternal
+ano ang pwedeng vitamins sa nagbubuntis,health_no_advice
+normal ba ang timbang ng baby ko na 2.3 kg,health_no_advice
+"pwede ba dalawang kopya ng barangay clearance",document_copies
+"magkano po kung apat na kopya",document_copies
+"kailangan ko pa ng isang kopya ng residency na nakuha ko na",document_copies
+"how do i get an extra copy of my certificate",document_copies
+"ilang copies ang max sa online request",document_copies
+"pwede ba magbayad gcash sa barangay",payment_info
+"kailan po magbabayad ng fee",payment_info
+"pano po i cancel yung request ko kanina",document_cancel
+"bhw nag register sakin dati, pag gumawa ako account madodoble ba",census_duplicate_check
+"where do i put jr in my name when registering",census_registration

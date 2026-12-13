@@ -22,8 +22,6 @@ previous,question,expected
 "ano ang two factor","saan ko makikita recovery codes",account_two_factor
 "may event ba ang barangay","saan ko makikita",barangay_events
 "may event ba ang barangay","e yung mga announcement",barangay_announcements
-"may ayuda ba","pano malalaman kung kasama kami",aid_programs
-"may ayuda ba","kailan ang susunod",aid_programs
 "saan ang barangay hall","anong oras bukas",barangay_operating_hours
 "kailan ang bakuna sa health center","saan makikita record ng bakuna ng anak ko",health_immunization_record
 "kailan ang bakuna sa health center","may bayad ba",health_center_schedule

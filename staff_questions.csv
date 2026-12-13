@@ -35,10 +35,6 @@ paano ilipat ang member sa ibang household,census_household_update
 paano palitan ang head ng household,census_household_update
 paano magdagdag ng bagong residente sa registry,census_registration
 paano mag encode ng resident record,census_registration
-paano mag record ng ayuda,aid_programs
-paano gumawa ng programa ng relief,aid_programs
-paano i-undo ang ayuda na mali ang household,aid_programs
-how do i record relief distribution,aid_programs
 paano ako makakatanggap ng notif pag may bagong request,notifications
 i want alerts on my phone for new accounts to verify,notifications
 nagkamali ako ng amount sa entry pano ayusin,treasury

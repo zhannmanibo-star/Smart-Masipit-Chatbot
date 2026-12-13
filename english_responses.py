@@ -330,9 +330,9 @@ ENGLISH_RESPONSES = {
     ),
 
     "chatbot_capabilities": (
-        "I guide you in using SMART MASIPIT: accounts and verification, document requests and pickup times, walk-in services, the resident registry, health modules, ayuda, events, announcements, and phone notifications.\n"
+        "I guide you in using SMART MASIPIT: accounts and verification, document requests and pickup times, walk-in services, the resident registry, health modules, events, announcements, and phone notifications.\n"
         "\n"
-        "• Below the answer you see the status of your own document requests and the ayuda recorded for your household.\n"
+        "• Below the answer you see the status of your own document requests.\n"
         "• If I cannot answer, you can pass the question on with \"Ask barangay staff\".\n"
         "• I cannot see health records, and I do not submit, edit or approve records.\n"
         "\n"
@@ -427,14 +427,6 @@ ENGLISH_RESPONSES = {
         "General, Health, Event, Advisory and Emergency; pinned ones come "
         "first. The Barangay Secretary, Captain or administrator posts "
         "them. The latest notices are shown below, if there are any."
-    ),
-    "aid_programs": (
-        "Aid or relief distributions are recorded by authorized barangay staff "
-        "for each household, based on the resident registry. There is no online "
-        "application for aid. The aid recorded for your household is shown "
-        "below, if there is any. For schedules and who is included, contact the "
-        "barangay office or watch the Announcements. Do not send personal or "
-        "household details in the chat."
     ),
     "ask_barangay_staff": (
         "When I cannot answer your question, an \"Ask barangay staff\" button appears under the answer.\n"

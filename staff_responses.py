@@ -171,19 +171,6 @@ STAFF_RESPONSES = {
             "• Older doubles are listed under Possible duplicates."
         ),
     },
-    "aid_programs": {
-        "fil": (
-            "Buksan ang Ayuda tracker sa menu. Gumawa ng programa (pangalan, ayudang ibibigay at petsa), "
-            "tapos itala ang bawat household na nakatanggap at kung sino ang tumanggap. Isang beses lang "
-            "puwedeng mabigyan ang bawat household sa isang programa. Puwedeng i-undo na may dahilan, "
-            "i-close ang programa kapag tapos na, at i-download ang listahan."
-        ),
-        "en": (
-            "Open Ayuda tracker in the menu. Create a program (name, what is given and the date), then record "
-            "each household that received it and who received it. A household can be recorded once per "
-            "program. You can undo an entry with a reason, close the program when done, and download the list."
-        ),
-    },
     "notifications": {
         "fil": (
             "Sa My profile, sa Phone notifications, pindutin ang Turn on para makatanggap ng abiso sa phone o "
@@ -475,7 +462,6 @@ STAFF_AREAS = {
     "barangay_events": "events",
     "census_household_update": "households",
     "census_registration": "residents",
-    "aid_programs": "households",
     "notifications": "documents",
     "treasury": "treasury",
     "witnessed_documents": "witnessed",

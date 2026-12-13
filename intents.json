@@ -2211,7 +2211,7 @@
         "anong mga bagay ang alam mo"
       ],
       "responses": [
-        "Gabay ako sa paggamit ng SMART MASIPIT: accounts at verification, document requests at pickup time, walk-in services, resident registry, health modules, ayuda, events, announcements, at phone notifications.\n\n• Sa ibaba ng sagot, makikita ang status ng sarili mong document request at ang naitalang ayuda ng inyong household.\n• Kapag hindi ko masagot, puwede mong ipasa ang tanong gamit ang \"Itanong sa barangay staff\".\n• Hindi ko nakikita ang health records, at hindi ako nagsusumite, nag-eedit o nag-aapprove ng records.\n\nHuwag ipadala dito ang password, code, valid ID, selfie o clinical records."
+        "Gabay ako sa paggamit ng SMART MASIPIT: accounts at verification, document requests at pickup time, walk-in services, resident registry, health modules, events, announcements, at phone notifications.\n\n• Sa ibaba ng sagot, makikita ang status ng sarili mong document request.\n• Kapag hindi ko masagot, puwede mong ipasa ang tanong gamit ang \"Itanong sa barangay staff\".\n• Hindi ko nakikita ang health records, at hindi ako nagsusumite, nag-eedit o nag-aapprove ng records.\n\nHuwag ipadala dito ang password, code, valid ID, selfie o clinical records."
       ]
     },
     {
@@ -2694,65 +2694,6 @@
       ],
       "responses": [
         "Makikita ang mga abiso ng barangay sa landing page (Mga abiso ng barangay) at sa Announcements page. Nakaayos ang mga ito ayon sa kategorya: General, Health, Event, Advisory, at Emergency; nauuna ang mga naka-pin. Ang Barangay Secretary, Captain, o administrator ang nagpo-post ng announcements. Makikita sa ibaba ang mga pinakabagong abiso, kung mayroon."
-      ]
-    },
-    {
-      "tag": "aid_programs",
-      "patterns": [
-        "paano gumawa ng bagong ayuda program",
-        "paano itala ang household na nabigyan ng ayuda",
-        "mali ang naitala na household sa ayuda paano tanggalin",
-        "i-download ang listahan ng nabigyan ng ayuda",
-        "create a relief program",
-        "undo an ayuda entry",
-        "kailan ang bigay ng ayuda",
-        "paano mag apply ng ayuda",
-        "kasama ba kami sa ayuda",
-        "saan makikita kung nakatanggap na kami ng ayuda",
-        "may relief goods ba",
-        "may cash assistance ba ang barangay",
-        "bakit hindi kami nabigyan ng ayuda",
-        "paano malalaman kung qualified ako sa ayuda",
-        "ayuda para sa 4ps",
-        "ayuda para sa senior at pwd",
-        "may listahan ba ng ayuda online",
-        "sino ang nagbibigay ng ayuda",
-        "ayuda tracker",
-        "how do i apply for aid",
-        "is there any relief distribution",
-        "am i qualified for financial assistance",
-        "how do i check if we received aid",
-        "when is the next ayuda",
-        "is there cash assistance from the barangay",
-        "may ayuda ba ngayon",
-        "relief goods paano makakuha",
-        "may ayuda ba ngayong buwan",
-        "may relief goods ba ngayon",
-        "may bigayan ba ng bigas sa barangay",
-        "is there any relief this month",
-        "will there be ayuda next week",
-        "may tulong ba galing barangay ngayon",
-        "nagkamali ako ng household sa ayuda paano itama",
-        "paano burahin ang maling entry sa ayuda tracker",
-        "undo ng ayuda na naitala sa maling pamilya",
-        "how do i remove a wrong ayuda entry",
-        "relief",
-        "may relief b",
-        "ayuda program",
-        "nabigyan ng ayuda",
-        "listahan ng ayuda",
-        "ayuda sa household namin",
-        "may bigayan ba ng relief ngayon",
-        "may namimigay ba ng tulong ang brgy ngayon",
-        "kasama ba kami sa mga nabigyan ng relief goods",
-        "may food pack ba na ipapamigay ang barangay",
-        "is there any aid being given out this month",
-        "are we on the list for relief goods",
-        "natanggap na ba ng household namin ang tulong",
-        "paano itala ang relief na naibigay sa household"
-      ],
-      "responses": [
-        "Ang ayuda o relief distribution ay itinatala ng authorized barangay staff bawat household, batay sa resident registry. Walang online na pag-apply ng ayuda. Makikita sa ibaba ang naitalang ayuda ng inyong household, kung mayroon. Para sa schedule at kung sino ang kasama, makipag-ugnayan sa barangay office o abangan ang Announcements. Huwag ipadala sa chat ang personal o household details."
       ]
     },
     {

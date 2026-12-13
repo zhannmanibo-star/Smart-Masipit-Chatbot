@@ -3,11 +3,11 @@
   "threshold": 0.58,
   "max_suggestions": 2,
   "min_suggestion_probability": 0.1,
-  "model_only_answered_right": 0.5019676739283205,
-  "answered_right_directly": 0.5067463106113844,
-  "answered_right_or_suggested": 0.8561489810260013,
-  "wrong_direct_answers": 92.8,
-  "out_of_scope_answered": 0.07407407407407407,
+  "model_only_answered_right": 0.4981037567084079,
+  "answered_right_directly": 0.5028980322003578,
+  "answered_right_or_suggested": 0.8553130590339892,
+  "wrong_direct_answers": 92.6,
+  "out_of_scope_answered": 0.08,
   "python_version": "3.13.18",
   "sklearn_version": "1.9.1"
 }

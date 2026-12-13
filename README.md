@@ -11,7 +11,7 @@ or records. The model reads letter pieces (so typos and text-speak still match)
 and whole words. It answers only when at least 58% sure (`THRESHOLD` in
 `chatbot_engine.py`); below that it shows up to three topic buttons, and for a
 short unclear message it asks back what the question is about. SMART MASIPIT (Laravel) calls it and adds the live details under
-the answer (the user's own requests, ayuda, events, officials).
+the answer (the user's own requests, events, officials).
 
 ```
 Resident / staff ──► SMART MASIPIT (Railway) ──POST /chat + X-API-Key──► this service (Render)

@@ -1,7 +1,7 @@
 """
 Tests the assistant on staff_questions.csv: questions barangay staff ask
 about their own work (scanning QR codes, approving requests, posting
-announcements, recording ayuda), written separately from intents.json.
+announcements, treasury), written separately from intents.json.
 
 The questions are asked as a staff user who works in every area, so the
 staff answers from staff_responses.py are used.

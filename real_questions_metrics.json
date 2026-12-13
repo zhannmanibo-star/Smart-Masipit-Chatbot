@@ -1,9 +1,9 @@
 {
   "questions": 256,
-  "in_scope": 242,
-  "answered_right": 0.8760330578512396,
-  "right_or_suggested": 0.9917355371900827,
-  "not_answered": 0.004132231404958678,
+  "in_scope": 236,
+  "answered_right": 0.8813559322033898,
+  "right_or_suggested": 0.9915254237288136,
+  "not_answered": 0.00423728813559322,
   "wrong_answers": 1,
   "out_of_scope_refused": 1.0
 }
