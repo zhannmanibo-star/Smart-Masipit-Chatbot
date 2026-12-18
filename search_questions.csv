@@ -1,0 +1,45 @@
+question,expected
+may libreng bakuna ba sa sabado,ann:1
+kailan ang bakuna ng mga bata,ann:1
+saan pwede mag pabakuna anak ko sa polio,ann:1
+may vaccine ba for kids this week,ann:1
+wala bang tubig sa martes,ann:2
+bakit walang tubig sa centro,ann:2
+water interruption schedule,ann:2
+may brownout ba sa huwebes,ann:3
+kailan ang power outage,ann:3
+anong oras babalik kuryente,ann:3
+saan papabakunahan ang aso ko laban sa rabies,ann:4
+anti rabies vaccine schedule,ann:4
+kelan ang pension ng senior citizen,ann:5
+kailan makukuha social pension ng lola ko,ann:5
+saan ang evacuation center pag may bagyo,ann:6
+may typhoon advisory ba,ann:6
+bukas ba barangay hall sa pasko,ann:7
+office hours ngayong december,ann:7
+saan pwede magpa check ng blood pressure ng libre,ann:8
+libre ba ang blood sugar test,ann:8
+kailan kinokolekta ang basura,ann:9
+garbage collection schedule,ann:9
+paano mag apply ng scholarship sa barangay,ann:10
+anong requirements ng educational assistance,ann:10
+may clean up drive ba,event:21
+kailan ang barangay assembly,event:22
+paano magparehistro ng team sa basketball liga,event:23
+may check up ba para sa buntis,event:24
+kailan ang feeding program,event:25
+may christmas party ba ang barangay,event:26
+sino nanalo sa nba finals,
+ano ang capital ng france,
+paano gumawa ng adobo,
+magkano ang bitcoin ngayon,
+pwede ba ako mag loan sa barangay,
+may trabaho bang available sa barangay,
+paano palitan ang password ko,
+anong oras na,
+ilan ang populasyon ng pilipinas,
+may libreng wifi ba sa plaza,
+saan ang pinakamalapit na ospital,
+pwede ba mag rent ng covered court para sa kasal,
+may ayuda ba para sa mga pwd,
+paano mag apply ng building permit sa city hall,

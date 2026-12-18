@@ -1,0 +1,20 @@
+{
+  "tuning_set": {
+    "questions": 44,
+    "answerable": 30,
+    "found_right": 0.967,
+    "wrong_post": 1,
+    "missed": 0,
+    "no_post_refused": 1.0,
+    "false_hits": 0
+  },
+  "holdout_set": {
+    "questions": 34,
+    "answerable": 24,
+    "found_right": 0.833,
+    "wrong_post": 0,
+    "missed": 4,
+    "no_post_refused": 0.9,
+    "false_hits": 1
+  }
+}

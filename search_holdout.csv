@@ -1,0 +1,35 @@
+question,expected
+anong oras ang bakuna sa health station,ann:1
+pwede ba pabakunahan ang 2 years old ko,ann:1
+water interruption ba bukas,ann:2
+may pasok ba tubig sa pulapog sa martes,ann:2
+sino ang nagkukumpuni ng kuryente sa huwebes,ann:3
+mawawalan ba ng ilaw sa huwebes,ann:3
+libre ba ang rabies vaccine ng pusa,ann:4
+kailangan bang irehistro ang aso,ann:4
+kailan ang pamimigay ng pension,ann:5
+ano dadalhin sa social pension,ann:5
+saan pupunta pag may baha,ann:6
+may hotline ba pag lilikas,ann:6
+sarado ba ang barangay sa bagong taon,ann:7
+pwede ba magpa bp check tuwing miyerkules,ann:8
+kailangan ba mag fasting para sa fbs,ann:8
+anong araw ang hakot ng basura,ann:9
+bawal ba magtapon sa ilog,ann:9
+hanggang kailan ang pasa ng scholarship,ann:10
+anong dadalhin sa clean up,event:21
+saan ang barangay assembly,event:22
+kailan ang deadline ng registration sa liga,event:23
+may libreng vitamins ba sa buntis,event:24
+para kanino ang feeding program,event:25
+saan gaganapin ang christmas party,event:26
+paano mag renew ng passport,
+sino ang presidente ng pilipinas,
+paano magluto ng sinigang,
+magkano ang pamasahe papuntang maynila,
+may libreng sakay ba,
+paano mag reset ng password sa account ko,
+pwede ba mag request ng clearance online,
+ilan taon na si punong barangay,
+may tindahan ba ng gamot malapit,
+paano mag apply ng philhealth,

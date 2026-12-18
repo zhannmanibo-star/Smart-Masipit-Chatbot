@@ -1,0 +1,21 @@
+{
+  "about": "Sample public posts of a barangay, only for checking search.py (search_questions.csv). Not real announcements.",
+  "posts": [
+    {"id": "ann:1", "title": "Libreng bakuna para sa mga bata", "text": "May libreng bakuna laban sa tigdas at polio para sa mga batang 0 hanggang 5 taong gulang. Ito ay sa Sabado, 8:00 AM hanggang 12:00 PM, sa Barangay Health Station. Dalhin ang baby book o immunization card."},
+    {"id": "ann:2", "title": "Water interruption sa Sitio Centro at Pulapog", "text": "Walang tubig sa Martes mula 9:00 AM hanggang 4:00 PM dahil sa pagkukumpuni ng main line ng water district. Mag-ipon ng tubig bago ito."},
+    {"id": "ann:3", "title": "Scheduled power outage", "text": "Magkakaroon ng brownout sa buong Barangay Masipit sa Huwebes, 7:00 AM hanggang 3:00 PM, para sa maintenance ng ORMECO. Tanggalin sa saksakan ang mga appliances."},
+    {"id": "ann:4", "title": "Pagpaparehistro ng mga aso at anti-rabies vaccination", "text": "Libreng anti-rabies na bakuna para sa aso at pusa sa Lunes sa barangay hall, 8:00 AM. Dalhin ang alagang hayop na may tali. May pagpaparehistro rin ng mga aso."},
+    {"id": "ann:5", "title": "Senior citizens: pamamahagi ng social pension", "text": "Ang social pension ng mga senior citizen para sa ikatlong quarter ay ipamamahagi sa Biyernes sa covered court. Dalhin ang senior citizen ID at isang valid ID."},
+    {"id": "ann:6", "title": "Typhoon advisory: maghanda sa malakas na ulan", "text": "Inaasahan ang malakas na ulan at hangin ngayong linggo. Ang evacuation center ay ang Masipit Elementary School. Tumawag sa barangay hotline kung kailangan ng tulong sa paglikas."},
+    {"id": "ann:7", "title": "Bagong oras ng opisina tuwing Disyembre", "text": "Mula Disyembre 22 hanggang Enero 2, bukas ang barangay hall mula 8:00 AM hanggang 12:00 PM lamang. Sarado sa Disyembre 25 at Enero 1."},
+    {"id": "ann:8", "title": "Libreng check-up ng presyon at blood sugar", "text": "May libreng pagkuha ng blood pressure at blood sugar para sa mga 40 taong gulang pataas tuwing Miyerkules sa Barangay Health Station. Mag-fasting ng 8 oras para sa FBS."},
+    {"id": "ann:9", "title": "Garbage collection schedule", "text": "Ang basura ay kinokolekta tuwing Martes at Biyernes ng umaga. Ihiwalay ang nabubulok at di-nabubulok. Bawal magtapon ng basura sa ilog."},
+    {"id": "ann:10", "title": "Scholarship para sa mga estudyante sa kolehiyo", "text": "Bukas ang aplikasyon para sa barangay educational assistance ng mga estudyante sa kolehiyo. Ipasa ang certificate of enrollment, grades at barangay clearance hanggang Nobyembre 30."},
+    {"id": "event:21", "title": "Clean-up drive sa tabing-ilog", "text": "Clean-up drive · Sabado, 6:00 AM · Tabing-ilog ng Sitio Pulapog. Magdala ng sako, guwantes at walis tingting. Bukas sa lahat ng residente at kabataan."},
+    {"id": "event:22", "title": "Barangay assembly", "text": "Meeting / session · Linggo, 2:00 PM · Covered court. Pag-uulat ng Punong Barangay tungkol sa mga proyekto at budget ng barangay."},
+    {"id": "event:23", "title": "Liga ng basketball ng kabataan", "text": "Sports / youth · Simula sa Disyembre 27, 4:00 PM · Covered court. Pagpaparehistro ng mga team sa SK hanggang Disyembre 20."},
+    {"id": "event:24", "title": "Prenatal check-up day", "text": "Health · Huwebes, 8:00 AM · Barangay Health Station. Para sa mga buntis: check-up, tetanus toxoid, at libreng vitamins."},
+    {"id": "event:25", "title": "Feeding program", "text": "Health · Tuwing Sabado ng Enero, 9:00 AM · Day care center. Para sa mga batang kulang sa timbang na nakalista ng BHW."},
+    {"id": "event:26", "title": "Christmas party ng barangay", "text": "General · Disyembre 23, 5:00 PM · Covered court. May palaro, raffle at libreng pagkain para sa mga residente."}
+  ]
+}

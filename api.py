@@ -17,6 +17,7 @@ from chatbot_engine import (
 )
 from suggestion_labels import SUGGESTION_LABELS
 from forecast import Series, forecast as run_forecast, MAX_HORIZON
+from search import Post, search as run_search
 
 
 # ---- Log of questions the chatbot could not answer ----------------------
@@ -263,6 +264,30 @@ def forecast(body: ForecastInput, x_api_key: str | None = Header(default=None)):
         series.append(Series(item.key, starts, [w.count for w in item.weeks]))
 
     return {"horizon": body.horizon, "series": run_forecast(series, body.horizon)}
+
+
+class SearchPost(BaseModel):
+    id: str = Field(pattern=r"^[a-z]{1,20}:[0-9]{1,12}$")
+    title: str = Field(min_length=1, max_length=200)
+    text: str = Field(default="", max_length=4000)
+
+
+class SearchInput(BaseModel):
+    question: str = Field(min_length=1, max_length=MAX_MESSAGE_LENGTH)
+    posts: list[SearchPost] = Field(max_length=300)
+
+
+@app.post("/search")
+def search_posts(body: SearchInput, x_api_key: str | None = Header(default=None)):
+    """
+    The barangay's public posts (announcements, calendar events) that answer
+    a question the chatbot has no topic for (search.py). SMART MASIPIT sends
+    only posts the public can already see. Same API key as /chat.
+    """
+    check_key(x_api_key)
+
+    posts = [Post(p.id, p.title, p.text) for p in body.posts]
+    return {"results": run_search(body.question, posts)}
 
 
 @app.post("/chat", response_model=ChatOutput)
