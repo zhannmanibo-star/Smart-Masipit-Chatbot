@@ -16,6 +16,7 @@ from chatbot_engine import (
     MAX_MESSAGE_LENGTH,
 )
 from suggestion_labels import SUGGESTION_LABELS
+from forecast import Series, forecast as run_forecast, MAX_HORIZON
 
 
 # ---- Log of questions the chatbot could not answer ----------------------
@@ -227,6 +228,43 @@ def answers(tags: str = "", x_api_key: str | None = Header(default=None)):
     return {"answers": found}
 
 
+class ForecastWeek(BaseModel):
+    start: str = Field(pattern=r"^\d{4}-\d{2}-\d{2}$")
+    count: int = Field(ge=0, le=10000)
+
+
+class ForecastSeries(BaseModel):
+    key: str = Field(pattern=r"^[a-z0-9_]{1,60}$")
+    weeks: list[ForecastWeek] = Field(min_length=1, max_length=156)
+
+
+class ForecastInput(BaseModel):
+    horizon: int = Field(default=8, ge=1, le=MAX_HORIZON)
+    series: list[ForecastSeries] = Field(min_length=1, max_length=20)
+
+
+@app.post("/forecast")
+def forecast(body: ForecastInput, x_api_key: str | None = Header(default=None)):
+    """
+    Weekly forecast of document requests for SMART MASIPIT's Insights page
+    (forecast.py). Only counts per week are sent, no personal details.
+    Weeks must be one week apart. Same API key as /chat.
+    """
+    check_key(x_api_key)
+
+    series = []
+    for item in body.series:
+        try:
+            starts = [datetime.strptime(w.start, "%Y-%m-%d").date() for w in item.weeks]
+        except ValueError:
+            raise HTTPException(status_code=422, detail=f"{item.key}: invalid date.")
+        if any((b - a).days != 7 for a, b in zip(starts, starts[1:])):
+            raise HTTPException(status_code=422, detail=f"{item.key}: weeks must be one week apart.")
+        series.append(Series(item.key, starts, [w.count for w in item.weeks]))
+
+    return {"horizon": body.horizon, "series": run_forecast(series, body.horizon)}
+
+
 @app.post("/chat", response_model=ChatOutput)
 def chat(
     body: ChatInput,
@@ -288,4 +326,4 @@ def chat(
         answer_key=result.key,
         chosen_lang=result.chosen_lang,
         context=next_context(body, result),
-    )
+    )
