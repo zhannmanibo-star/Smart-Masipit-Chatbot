@@ -95,6 +95,11 @@ def main():
     check("nonsense is not answered from context", noise.source == "model:not_understood")
     same = engine.get_response("paano kumuha ng barangay clearance", context="kailan ang bakuna")
     check("a full question ignores the context", same.intent == engine.get_response("paano kumuha ng barangay clearance").intent)
+    # A follow-up that alone points elsewhere keeps the answer and offers that topic too.
+    req = engine.get_response("requirements", context="nasaan na ang request ko")
+    check("'requirements' after a status question offers census requirements too", req.intent == "document_status" and req.also == ("census_requirements",) and not req.suggestions)
+    check("...and the answer key has no extra buttons", req.key == "intent:document_status")
+    check("a follow-up that alone agrees offers nothing more", engine.get_response("pwede ko ba palitan", context="paano pumili ng pickup time").also == ())
 
     # Staff get answers about their own pages, only for parts they work in.
     resident_qr = engine.get_response("paano gamitin ang qr code")
@@ -133,6 +138,10 @@ def main():
             check("API: old clients still work", old.status_code == 200)
             ctx = client.post("/chat", json={"message": "pano kung puno na lahat", "context": "paano pumili ng pickup time"}, headers=headers).json()
             check("API: context is used", ctx["intent"] == "document_pickup_time")
+            check("API: no other topics when the follow-up agrees", ctx["also"] == [] and ctx["suggestions"] == [])
+            also = client.post("/chat", json={"message": "papel", "context": "nasaan na ang request ko"}, headers=headers).json()
+            check("API: other topics with labels", also["intent"] == "document_status" and also["suggestions"] == []
+                  and [a["intent"] for a in also["also"]] == ["document_list"] and also["also"][0]["label"])
             staff = client.post("/chat", json={"message": "paano gamitin ang qr code", "staff_areas": ["documents"]}, headers=headers).json()
             check("API: staff answer", "Scan QR" in staff["reply"])
             treasurer = client.post("/chat", json={"message": "paano i-void ang maling OR", "staff_areas": ["treasury"]}, headers=headers).json()

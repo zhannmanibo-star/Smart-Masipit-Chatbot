@@ -142,6 +142,10 @@ class ChatOutput(BaseModel):
     chosen_lang: Literal["fil", "en"] | None = None
     # Send this back as "context" with the next message.
     context: str = ""
+    # A follow-up answered with the previous question: other topics the
+    # follow-up alone points to ("O ito ba ang ibig mong sabihin?"). Unlike
+    # suggestions, the answer above them is a real answer.
+    also: list[Suggestion] = []
 
 
 def next_context(body: ChatInput, result) -> str:
@@ -395,4 +399,9 @@ def chat(
         answer_key=result.key,
         chosen_lang=result.chosen_lang,
         context=next_context(body, result),
+        also=[
+            Suggestion(intent=tag, label=SUGGESTION_LABELS[tag][language])
+            for tag in result.also
+            if tag in SUGGESTION_LABELS
+        ],
     )

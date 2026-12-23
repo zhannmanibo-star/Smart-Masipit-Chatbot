@@ -260,6 +260,12 @@ FOLLOWUP_WORDS = {
 CONTEXT_AGREE_MIN = 0.25
 CONTEXT_ALONE_MIN = 0.15
 
+# A follow-up read with the previous question ("nasaan na ang request ko"
+# -> "requirements") also offers the topics the follow-up alone points to,
+# when they are this likely: up to ALSO_MAX buttons.
+ALSO_MIN = 0.25
+ALSO_MAX = 2
+
 
 def looks_like_followup(message: str) -> bool:
     """Short messages (up to 4 words), or up to 7 words with a word like "naman"/"kung"."""
@@ -307,6 +313,10 @@ class ChatResult:
     key: str = ""
     # Set only when the user asked for a language ("english please").
     chosen_lang: str | None = None
+    # A follow-up answered with the previous question: other topics the
+    # follow-up alone points to, offered as "O ito ba ang ibig mong
+    # sabihin?" under the answer (the answer itself stays).
+    also: tuple[str, ...] = ()
 
 
 def smalltalk_response(message: str) -> ChatResult | None:
@@ -765,15 +775,18 @@ class BaseChatbotEngine:
         intent = str(self.model.classes_[best])
         confidence = float(probabilities[best])
 
+        topics = [str(tag) for tag in self.model.classes_]
+        alone = self.model.predict_proba([self.prepare(message)])[0].copy()
+
+        if "out_of_scope" in topics:
+            alone[topics.index("out_of_scope")] = 0
+
         if confidence < THRESHOLD or intent == "out_of_scope":
             # Still accept a weaker topic when the follow-up alone already
             # leaned the same way ("magkano naman" -> payments).
-            topics = [str(tag) for tag in self.model.classes_]
-            alone = self.model.predict_proba([self.prepare(message)])[0].copy()
             together = probabilities.copy()
 
             if "out_of_scope" in topics:
-                alone[topics.index("out_of_scope")] = 0
                 together[topics.index("out_of_scope")] = 0
 
             best = int(together.argmax())
@@ -788,11 +801,18 @@ class BaseChatbotEngine:
             intent = topics[best]
             confidence = float(together[best])
 
+        also = tuple(
+            topics[index]
+            for index in alone.argsort()[::-1][:ALSO_MAX]
+            if alone[index] >= ALSO_MIN and topics[index] != intent and topics[index] in self.responses
+        )
+
         return ChatResult(
             reply=self.responses[intent][0],
             intent=intent,
             confidence=confidence,
             source="model:context",
+            also=also,
         )
 
 from english_responses import ENGLISH_RESPONSES, ENGLISH_SPECIAL
