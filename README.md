@@ -43,7 +43,8 @@ Resident / staff ──► SMART MASIPIT (Railway) ──POST /chat + X-API-Key�
 | `staff_responses.py` | Answers for staff about their own pages, and the staff area each one needs |
 | `suggestion_labels.py` | Button labels for "Ito ba ang ibig mong sabihin?" |
 | `chatbot_engine.py` | Text clean-up, rules (greeting, language switch), the model, suggestions, follow-ups |
-| `api.py` | The web service (`/health`, `/chat`) |
+| `api.py` | The web service (`/health`, `/chat`, `/followup-priority`, …) |
+| `followup_priority.py` | Who to visit first on the BP & blood sugar list: rules, and a logistic regression model checked against them |
 | `train.py` | Trains the model, writes `intent_model.joblib`, `responses.json`, `training_metrics.json` |
 | `intent_model.joblib`, `responses.json` | The trained model and answers the service loads (commit them) |
 | `real_questions.csv`, `staff_questions.csv`, `followup_questions.csv` | Test questions (never used for training) |
@@ -95,6 +96,8 @@ Never commit `.env` or a key.
 | `GET /topics` | Needs header `X-API-Key`. The topics with the labels of their suggestion buttons, for "Teach the chatbot" in SMART MASIPIT. |
 | `GET /answers?tags=a,b` | Needs header `X-API-Key`. The usual resident answers (Filipino and English) of up to 20 topics, for the offline pack SMART MASIPIT keeps on residents' phones. |
 | `POST /chat` | Needs header `X-API-Key`. Body: `message` (required); `intent` + `asked` when a suggestion or quick question was pressed; `lang`, `previous`, `context` for language and follow-ups; `staff_areas` for staff answers. Returns `reply`, `intent`, `suggestions`, `lang`, `answer_key`, `chosen_lang`, `context`. |
+
+| `POST /followup-priority` | Needs header `X-API-Key`. Numbers only, no names: `patients` (a random `key` with latest BP, FBS, RBS, `days_since`, `systolic_change`, `age`, `risks`) and `history` (the same numbers for past readings with `high_next`). Returns `method` (`model` or `rules`), `note`, `check` (AUC of the model and of the rules) and `patients` from first to visit, each with `score`, `level` and `reasons` as codes. |
 
 `intent` is `unknown` (not understood or unsure) or `out_of_scope` when the
 question was not answered; SMART MASIPIT then offers "Itanong sa barangay staff".
@@ -162,6 +165,7 @@ downloading.
 | `test_exam.py` | Held-out exam written December 12, 2026 before the strengthening; never add these questions to training → `exam_metrics.json` |
 | `test_followups.py` | Short follow-ups ("magkano naman?") alone and with the previous question |
 | `test_conversation.py` | Rules, language switch, the API (key, validation, staff answers) |
+| `test_followup_priority.py` | Cut-offs of the follow-up priority rules, when the model is used, and `POST /followup-priority` |
 | `train.py` / `evaluate_assistant.py` | Cross-validation of the model, and of the whole assistant with suggestions |
 | `confusion_report.py` | Which topics the model mixes up most, with example questions → `confusion_report.csv` |
 | `review_feedback.py` | Turns the Assistant Feedback CSV from SMART MASIPIT into a list for a person to label |

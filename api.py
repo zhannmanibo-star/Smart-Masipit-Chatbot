@@ -18,6 +18,7 @@ from chatbot_engine import (
 from suggestion_labels import SUGGESTION_LABELS
 from forecast import Series, forecast as run_forecast, MAX_HORIZON
 from search import Post, search as run_search
+from followup_priority import Features, prioritize
 
 
 # ---- Log of questions the chatbot could not answer ----------------------
@@ -264,6 +265,49 @@ def forecast(body: ForecastInput, x_api_key: str | None = Header(default=None)):
         series.append(Series(item.key, starts, [w.count for w in item.weeks]))
 
     return {"horizon": body.horizon, "series": run_forecast(series, body.horizon)}
+
+
+class PriorityNumbers(BaseModel):
+    systolic: int | None = Field(default=None, ge=40, le=300)
+    diastolic: int | None = Field(default=None, ge=20, le=200)
+    fbs: float | None = Field(default=None, ge=10, le=1000)
+    rbs: float | None = Field(default=None, ge=10, le=1000)
+    days_since: int | None = Field(default=None, ge=0, le=36500)
+    systolic_change: int | None = Field(default=None, ge=-260, le=260)
+    age: int | None = Field(default=None, ge=0, le=130)
+    risks: int = Field(default=0, ge=0, le=10)
+
+
+class PriorityPatient(PriorityNumbers):
+    # A random key per request: SMART MASIPIT keeps which patient it is.
+    key: str = Field(pattern=r"^[A-Za-z0-9]{8,40}$")
+
+
+class PriorityPast(PriorityNumbers):
+    high_next: bool
+
+
+class PriorityInput(BaseModel):
+    patients: list[PriorityPatient] = Field(max_length=2000)
+    history: list[PriorityPast] = Field(default_factory=list, max_length=5000)
+
+
+def features(item: PriorityNumbers) -> Features:
+    return Features(**item.model_dump(include=set(Features.__dataclass_fields__)))
+
+
+@app.post("/followup-priority")
+def followup_priority(body: PriorityInput, x_api_key: str | None = Header(default=None)):
+    """
+    Which patients on the BP & blood sugar list to visit first
+    (followup_priority.py). Numbers only, no names. Same API key as /chat.
+    """
+    check_key(x_api_key)
+
+    return prioritize(
+        [(p.key, features(p)) for p in body.patients],
+        [(features(h), h.high_next) for h in body.history],
+    )
 
 
 class SearchPost(BaseModel):
